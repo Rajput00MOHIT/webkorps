@@ -154,9 +154,9 @@ export const IndustriesHero: React.FC = () => {
         <h1
           id="industries-hero-heading"
           className="wk-industries-hero__title"
-          aria-label="Tech solutions driving transformation across industries"
+          aria-label="Technology Solutions That Drive Transformation Across Industries"
         >
-          {/* Line 1: T[bulb]ch solutions driving */}
+          {/* Line 1: T[bulb]chnology Solutions That */}
           <span className="wk-industries-hero__title-line">
             <span ref={addWordRef} className="wk-industries-hero__tech-word">
               T
@@ -168,19 +168,19 @@ export const IndustriesHero: React.FC = () => {
                   <path d="M21.3083 8.87224C20.2287 8.37464 19.0719 8.119 17.9039 8.11988C12.9863 8.11988 9 12.5691 9 18.0578C9 21.2338 10.3351 24.0621 12.4128 25.8813C12.5659 26.5644 12.7355 27.2428 12.9214 27.9156C13.0822 28.4991 13.5164 28.9229 14.0606 28.9866C14.7902 29.0714 16.0205 29.1649 17.9039 29.1649C19.7873 29.1649 21.0176 29.0714 21.7472 28.9866C22.2914 28.9229 22.7256 28.4991 22.8859 27.9151C23.0362 27.3696 23.2263 26.6407 23.395 25.8813C24.717 24.7249 25.7199 23.1757 26.2882 21.4116" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1A87C8" />
                 </svg>
               </span>
-              ch
+              chnology
             </span>{' '}
-            <span ref={addWordRef}>solutions</span>{' '}
-            <span ref={addWordRef}>driving</span>
+            <span ref={addWordRef}>Solutions</span>{' '}
+            <span ref={addWordRef}>That</span>
           </span>
 
-          {/* Line 2: transformation across */}
+          {/* Line 2: Drive Transformation */}
           <span className="wk-industries-hero__title-line">
-            <span ref={addWordRef}>transformation</span>{' '}
-            <span ref={addWordRef}>across</span>
+            <span ref={addWordRef}>Drive</span>{' '}
+            <span ref={addWordRef}>Transformation</span>
           </span>
 
-          {/* Line 3: [hero ind element.png] industries [cursor] */}
+          {/* Line 3: [hero ind element.png] Across Industries [cursor] */}
           <span className="wk-industries-hero__title-line">
             <span
               ref={addWordRef}
@@ -196,7 +196,8 @@ export const IndustriesHero: React.FC = () => {
                 loading="eager"
               />
             </span>{' '}
-            <span ref={addWordRef}>industries</span>
+            <span ref={addWordRef}>Across</span>{' '}
+            <span ref={addWordRef}>Industries</span>
             {/* Black Circular Pointer Cursor */}
             <span
               ref={cursorWrapRef}
@@ -265,7 +266,8 @@ export const IndustriesHero: React.FC = () => {
 
         {/* Centered Subtitle */}
         <p ref={subtitleRef} className="wk-industries-hero__subtitle">
-          Explore how we've helped organizations innovate, optimize operations, and achieve growth through technology.
+          We help businesses overcome industry-specific challenges through innovative digital
+          solutions, streamlined operations, and scalable technology built for long-term growth.
         </p>
       </div>
     </section>

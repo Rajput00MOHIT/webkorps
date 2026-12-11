@@ -34,83 +34,66 @@ interface IndustryItem {
 
 const INDUSTRIES_DATA: IndustryItem[] = [
   {
-    id: 'banking-finance',
-    name: 'Banking & Finance',
-    description: 'Secure and scalable solutions for modern financial systems.',
-    image: bankingImg,
-    imageAlt: '3D upward crystal blue chart arrow representing Banking and Finance solutions',
-    href: '/industries/fintech',
+    id: 'logistics',
+    name: 'Logistics',
+    description:
+      'Streamline logistics operations with real-time tracking, connected platforms, and smarter supply chain management solutions.',
+    image: logisticsImg,
+    imageAlt: '3D real-time tracking interface dial representing Logistics solutions',
+    href: '/industries/logistics',
   },
   {
     id: 'healthcare',
     name: 'Healthcare',
-    description: 'Smart systems to improve care, efficiency, and data management.',
+    description:
+      'Transform healthcare operations with smart digital solutions that improve patient experiences, streamline workflows, and simplify data management.',
     image: healthcareImg,
     imageAlt: '3D translucent blue medical wave curve representing Healthcare technology',
     href: '/industries/healthcare',
   },
   {
-    id: 'retail-ecommerce',
-    name: 'Retail & E-Commerce',
-    description: 'Digital commerce solutions that enhance sales and customer experience.',
-    image: retailImg,
-    imageAlt: '3D modern digital storefront with sales charts representing Retail and E-Commerce',
-    href: '/industries/retail-ecommerce',
-  },
-  {
-    id: 'manufacturing',
-    name: 'Manufacturing',
-    description: 'Automation and systems to improve productivity and operations.',
-    image: manufacturingImg,
-    imageAlt: '3D automated digital production cubes representing Manufacturing systems',
-    href: '/industries/manufacturing',
-  },
-  {
-    id: 'logistics-supply-chain',
-    name: 'Logistics & Supply Chain',
-    description: 'Real-time tracking and smarter operational workflows.',
-    image: logisticsImg,
-    imageAlt: '3D real-time tracking interface dial representing Logistics and Supply Chain',
-    href: '/industries/logistics',
-  },
-  {
-    id: 'education-elearning',
-    name: 'Education & E-Learning',
-    description: 'Scalable platforms for modern digital learning experiences.',
-    image: educationImg,
-    imageAlt: '3D digital curriculum documents on glowing platform representing Education and E-Learning',
-    href: '/industries/education',
+    id: 'fintech',
+    name: 'Fintech',
+    description:
+      'Build secure and scalable financial solutions that simplify transactions, improve operational efficiency, and enhance digital banking experiences.',
+    image: bankingImg,
+    imageAlt: '3D upward crystal blue chart arrow representing Fintech solutions',
+    href: '/industries/fintech',
   },
   {
     id: 'real-estate',
     name: 'Real Estate',
-    description: 'Tech-driven platforms for better property management and sales.',
+    description:
+      'Simplify property management and sales with digital platforms that improve business operations and customer experiences.',
     image: realEstateImg,
     imageAlt: '3D architectural digital screen on circular pedestal representing Real Estate technology',
     href: '/industries/real-estate',
   },
   {
+    id: 'retail',
+    name: 'Retail',
+    description:
+      'Create seamless shopping experiences with digital commerce platforms that improve customer engagement, simplify operations, and drive sales.',
+    image: retailImg,
+    imageAlt: '3D modern digital storefront with sales charts representing Retail solutions',
+    href: '/industries/retail-ecommerce',
+  },
+  {
     id: 'travel-hospitality',
     name: 'Travel & Hospitality',
-    description: 'Solutions that improve bookings, operations, and customer experience.',
+    description:
+      'Enhance customer experiences and simplify business operations with digital booking, management, and hospitality solutions.',
     image: travelImg,
     imageAlt: '3D structural architectural steps with glass accents representing Travel and Hospitality',
     href: '/industries/travel-hospitality',
   },
   {
-    id: 'automotive-mobility',
-    name: 'Automotive & Mobility',
-    description: 'Smart solutions for connected and efficient mobility systems.',
-    image: automotiveImg,
-    imageAlt: '3D glowing stacked blue modular cubes representing Automotive and Mobility',
-    href: '/industries/automotive',
-  },
-  {
-    id: 'warehouse-fulfillment',
-    name: 'Warehouse & Fulfillment',
-    description: 'Autonomous robotics, dynamic slotting, and smart inventory fulfillment.',
-    image: logisticsImg,
-    imageAlt: '3D warehouse automation and fulfillment systems',
+    id: 'warehouse',
+    name: 'Warehouse',
+    description:
+      'Streamline warehouse operations with smarter inventory tracking, automated workflows, and improved operational efficiency.',
+    image: manufacturingImg,
+    imageAlt: '3D automated warehouse and inventory systems illustration',
     href: '/industries/warehouse',
   },
 ];
@@ -213,7 +196,8 @@ export const IndustriesList: React.FC = () => {
             <span className="wk-industries-list__title--blue">Industries</span> We Empower
           </h2>
           <p className="wk-industries-list__subtitle">
-            We deliver industry-focused solutions that solve real business challenges.
+            We combine industry knowledge with technology expertise to build digital solutions that
+            solve real business challenges and create measurable business value.
           </p>
         </div>
 

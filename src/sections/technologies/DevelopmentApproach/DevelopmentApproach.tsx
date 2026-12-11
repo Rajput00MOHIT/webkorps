@@ -214,7 +214,20 @@ const PROCESS_STEPS: ProcessStep[] = [
   },
 ];
 
-export const DevelopmentApproach: React.FC = () => {
+export interface DevelopmentApproachProps {
+  subtitle?: string;
+  stepOverrides?: Array<{ title: string; description: string }>;
+}
+
+export const DevelopmentApproach: React.FC<DevelopmentApproachProps> = ({
+  subtitle = 'Our process ensures speed, quality, and long-term maintainability.',
+  stepOverrides,
+}) => {
+  const resolvedSteps = PROCESS_STEPS.map((step, index) => ({
+    ...step,
+    title: stepOverrides?.[index]?.title || step.title,
+    description: stepOverrides?.[index]?.description || step.description,
+  }));
   const sectionRef = useRef<HTMLElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const headerRef = useRef<HTMLDivElement>(null);
@@ -379,9 +392,7 @@ export const DevelopmentApproach: React.FC = () => {
           <h2 id="dev-approach-heading" className="wk-dev-appr__title">
             <span className="wk-dev-appr__title-blue">Development</span> Approach
           </h2>
-          <p className="wk-dev-appr__subtitle">
-            Our process ensures speed, quality, and long-term maintainability.
-          </p>
+          <p className="wk-dev-appr__subtitle">{subtitle}</p>
         </div>
 
         {/* Desktop & Tablet Timeline View */}
@@ -422,7 +433,7 @@ export const DevelopmentApproach: React.FC = () => {
 
           {/* 6 Steps Columns */}
           <div className="wk-dev-appr__grid" role="list">
-            {PROCESS_STEPS.map((step) => {
+            {resolvedSteps.map((step) => {
               const isActive = activeStep >= step.stepNumber;
               return (
                 <div
@@ -480,7 +491,7 @@ export const DevelopmentApproach: React.FC = () => {
         {/* Mobile Vertical Process Flow (< 768px) */}
         <div className="wk-dev-appr__mobile-list" role="list">
           <div className="wk-dev-appr__mobile-spine" aria-hidden="true" />
-          {PROCESS_STEPS.map((step) => {
+          {resolvedSteps.map((step) => {
             const isActive = activeStep >= step.stepNumber;
             return (
               <div
