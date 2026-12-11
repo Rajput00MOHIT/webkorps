@@ -1,0 +1,1 @@
+export { useHeroWordReveal } from './useHeroWordReveal';

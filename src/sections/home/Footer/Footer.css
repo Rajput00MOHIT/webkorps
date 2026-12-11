@@ -33,7 +33,7 @@
 
 .wk-footer__top {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   gap: clamp(2rem, 4vw, 4.5rem);
 }
@@ -144,6 +144,7 @@
 
 /* Contact & Social Card */
 .wk-footer__card-col {
+  width: 100%;
   flex-shrink: 0;
 }
 

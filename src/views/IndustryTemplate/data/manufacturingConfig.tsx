@@ -1,7 +1,7 @@
 import React from 'react';
 import type { IndustryPageConfig } from '../IndustryDetailView';
 
-import mfgHeroImg from '../../../assets/industries/page img/Manufacturing.png';
+import mfgHeroImg from '../../../assets/industries/hero-visuals/Manufacturing.png';
 import mfg3dImg from '../../../assets/industries/manufacturing.png';
 import mfgIllustImg from '../../../assets/industries/manufacturing-illustration.png';
 import stage1Img from '../../../assets/industries/manufacturing/ecosystem/stage-1.png';

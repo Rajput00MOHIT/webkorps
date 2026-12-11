@@ -7,9 +7,12 @@ import { BrandTrustStrip } from '../../sections/about/BrandTrustStrip/BrandTrust
 import { AboutOverview } from '../../sections/about/AboutOverview/AboutOverview';
 import { TrustedPartner } from '../../sections/about/TrustedPartner/TrustedPartner';
 import { HowWeWork } from '../../sections/about/HowWeWork/HowWeWork';
+import { FlexibleEngagementModels } from '../../sections/about/FlexibleEngagementModels/FlexibleEngagementModels';
 import { AboutInsights } from '../../sections/about/AboutInsights/AboutInsights';
 import { ClientTestimonials } from '../../sections/about/ClientTestimonials/ClientTestimonials';
+import { GlobalPresence } from '../../sections/contact/GlobalPresence/GlobalPresence';
 import { FAQ } from '../../sections/home/FAQ/FAQ';
+import { FAQItemData } from '../../sections/home/FAQ/faqData';
 import { Milestones } from '../../sections/about/Milestones/Milestones';
 import { OurValues } from '../../sections/about/OurValues/OurValues';
 import { AboutCTA } from '../../sections/about/AboutCTA/AboutCTA';
@@ -19,11 +22,43 @@ import { updateSEOMetadata } from '../../lib/seo/meta';
 import { getOrganizationSchema, getWebSiteSchema } from '../../lib/structured-data/schema';
 import './AboutUsPage.css';
 
+const ABOUT_FAQ_ITEMS: FAQItemData[] = [
+  {
+    id: 'about-faq-founded',
+    question: 'When was Webkorps founded?',
+    answer:
+      'Webkorps was founded with a vision to deliver excellence in IT services. We have been empowering businesses with innovative solutions for over 10 years.',
+    isApproved: true,
+  },
+  {
+    id: 'about-faq-offices',
+    question: "Where are Webkorps' offices located?",
+    answer:
+      'Our headquarters is in Indore, India. We also have offices in Pune and Bengaluru, India, as well as international locations in Frisco, TX, and Sheridan, WY, USA.',
+    isApproved: true,
+  },
+  {
+    id: 'about-faq-mission',
+    question: "What is Webkorps' mission?",
+    answer:
+      'Our mission is to empower businesses worldwide with cutting-edge technology solutions that drive growth, efficiency, and digital transformation.',
+    isApproved: true,
+  },
+  {
+    id: 'about-faq-team-size',
+    question: 'How large is the Webkorps team?',
+    answer:
+      'We have a dedicated team of over 250+ skilled IT professionals, including developers, designers, project managers, and quality analysts.',
+    isApproved: true,
+  },
+];
+
 export const AboutUsPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
       title: 'About Us | Webkorps - Engineering Digital Transformation',
-      description: 'Explore the milestones, achievements, and moments that define the WebKorps journey. Turning technology into growth opportunities for your business.',
+      description:
+        'At Webkorps, we transform ideas into digital solutions that help businesses innovate, overcome challenges, and unlock new growth opportunities.',
       canonicalUrl: 'https://www.webkorps.com/about-us'
     });
   }, []);
@@ -65,14 +100,18 @@ export const AboutUsPage: React.FC = () => {
         <OurValues />
         {/* 7. How We Work Interactive Wizard */}
         <HowWeWork />
-        {/* 8. Our Insights */}
+        {/* 8. Flexible Engagement Models */}
+        <FlexibleEngagementModels />
+        {/* 9. Our Insights */}
         <AboutInsights />
         {/* 9. Trusted Technology Brands Strip */}
         <BrandTrustStrip />
         {/* 10. Client Testimonials 3-Row Infinite Marquee */}
-        <ClientTestimonials />
-        {/* 11. Frequently Asked Questions */}
-        <FAQ />
+        <ClientTestimonials subtitle="Our strongest partnerships are built on trust, shared ambition, and a common vision for progress. Together, we tackle complex business challenges, streamline workflows, embrace new possibilities, and create smarter digital experiences that deliver lasting value." />
+        {/* 11. Webkorps Office Locations */}
+        <GlobalPresence />
+        {/* 12. Frequently Asked Questions */}
+        <FAQ items={ABOUT_FAQ_ITEMS} />
       </main>
 
       {/* Global Footer */}

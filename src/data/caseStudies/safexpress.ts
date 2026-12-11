@@ -19,21 +19,21 @@ export const SAFEXPRESS_CASE_STUDY: CaseStudyData = {
   heroMetrics: [
     {
       value: '42%',
-      label: 'Hub Turnaround Reduction',
+      label: 'Faster Fleet Dispatch',
       baseline: 'From 78 mins avg to 45 mins',
       timeframe: '6 months post-deployment',
       source: 'Internal Hub Operations Audit',
     },
     {
       value: '< 850ms',
-      label: 'Telemetry Ingestion Latency',
+      label: 'Telemetry Latency',
       baseline: '15-20 min batch delay',
       timeframe: 'Sustained peak volume',
       source: 'AWS CloudWatch Metrics',
     },
     {
       value: '10M+',
-      label: 'Daily Telemetry Events',
+      label: 'Data Points/Day',
       baseline: 'Zero dropped pings',
       timeframe: 'Across 10,000+ vehicles',
       source: 'Kafka Cluster Analytics',
@@ -42,13 +42,13 @@ export const SAFEXPRESS_CASE_STUDY: CaseStudyData = {
 
   // Section 02 — Project at a Glance
   atAGlance: [
-    { label: 'Industry', value: 'Express Logistics & Multimodal Supply Chain' },
-    { label: 'Client Profile', value: 'Safexpress (1,000+ Hubs, 10,000+ Fleet Vehicles)' },
-    { label: 'Region', value: 'Pan-India Gateway & Transshipment Network' },
-    { label: 'Services Delivered', value: 'Custom Software, IoT Telematics Engine, Cloud Modernization' },
-    { label: 'Engagement Model', value: 'Dedicated Engineering Squad (Full Product Lifecycle)' },
-    { label: 'Duration', value: '8 Months (Phased Multi-Gateway Rollout)' },
-    { label: 'Core Team', value: '12 Engineers (Solutions Architect, Go/Full-Stack, DevOps, QA)' },
+    { label: 'Industry', value: 'Logistics & Multimodal Supply Chain' },
+    { label: 'Client Profile', value: 'Safexpress (Express Logistics Leader)' },
+    { label: 'Network Scale', value: '1,000+ Hubs • 10,000+ Fleet Vehicles' },
+    { label: 'Services Delivered', value: 'Custom Software & IoT Telematics Platform' },
+    { label: 'Engagement Model', value: 'Dedicated Engineering Squad (Full Lifecycle)' },
+    { label: 'Duration', value: '8 Months to Multi-Gateway Production' },
+    { label: 'Core Team', value: '12 Engineers (Architect, Go, DevOps, QA)' },
     { label: 'Tech Stack', value: 'Next.js, Go (Golang), Apache Kafka, PostgreSQL, AWS EKS, Redis' },
     { label: 'Status', value: 'Live in Production Across All Regional Hubs' },
   ],

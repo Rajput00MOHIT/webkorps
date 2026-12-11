@@ -1,9 +1,9 @@
 'use client';
 
 import React from 'react';
-import healthcareImg from '../../../assets/Real world ai result/AI health care.png';
-import paymentImg from '../../../assets/Real world ai result/Ai payment solution.png';
-import wellnessImg from '../../../assets/Real world ai result/AI mental welness.png';
+import healthcareImg from '../../../assets/real-world-ai-results/AI health care.png';
+import paymentImg from '../../../assets/real-world-ai-results/Ai payment solution.png';
+import wellnessImg from '../../../assets/real-world-ai-results/AI mental welness.png';
 import { getImgSrc } from '../../../utils/image';
 import './RealWorldAIResults.css';
 

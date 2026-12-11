@@ -7,7 +7,7 @@ import checkoutImg from '../../assets/industries/retail/ecosystem/Frictionless C
 import fulfillmentImg from '../../assets/industries/retail/ecosystem/Multi-Hub Inventory Fulfillment.png';
 import lastMileImg from '../../assets/industries/retail/ecosystem/Last-Mile Delivery & Dispatch.png';
 import cartImg from '../../assets/industries/logistics/ecosystem_cart.png';
-import retailHeroImg from '../../assets/industries/page img/Retail ecom.png';
+import retailHeroImg from '../../assets/industries/hero-visuals/Retail ecom.png';
 
 import type { CapabilityItem } from '../../components/ServiceCapabilities';
 import type { OutcomeItem } from '../../components/ServiceOutcomes';

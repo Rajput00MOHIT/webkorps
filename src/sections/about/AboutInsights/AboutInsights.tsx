@@ -47,80 +47,29 @@ export const AboutInsights: React.FC<AboutInsightsProps> = ({ id }) => {
         {/* Section Header */}
         <div className="wk-about-insights__header">
           <h2 id="about-insights-heading" className="wk-about-insights__title">
-            Our <span className="wk-about-insights__title-accent">Insights</span>
+            Curious Minds. Bold Ideas.{' '}
+            <span className="wk-about-insights__title-accent">One Shared Vision</span>
           </h2>
           <p className="wk-about-insights__subtitle">
-            Get to know who we are, what we do, and the journey that shapes our vision.
+            Behind every great technology solution are the people, passion, and ideas that make it
+            possible. Get to know the minds that drive Webkorps, the culture that brings us
+            together, the values that shape how we work, and the expertise and infrastructure that
+            turn ambitious ideas into meaningful digital experiences.
           </p>
         </div>
 
         {/* Asymmetrical 2-Row Grid */}
         <div className="wk-about-insights__grid">
-          {/* Row 1: Inclusive Culture (39%) + Our Leadership (61%) */}
+          {/* Row 1: Infrastructure (39% small) + Inclusive Culture (61% big) */}
           <div className="wk-about-insights__row wk-about-insights__row--top">
-            {/* Card 1: Inclusive Culture */}
-            <article className="wk-about-insights__card wk-about-insights__card--culture">
-              <div className="wk-about-insights__card-content">
-                <h3 className="wk-about-insights__card-title">Inclusive Culture</h3>
-                <p className="wk-about-insights__card-desc">
-                  Every voice is valued, respected, and included.
-                </p>
-              </div>
-
-              <div className="wk-about-insights__card-visual" aria-hidden="true">
-                <img
-                  src={getImgSrc(inclusiveCultureImg)}
-                  alt="Inclusive Culture puzzle collaboration"
-                  className="wk-about-insights__img wk-about-insights__img--culture"
-                  loading="lazy"
-                />
-              </div>
-
-              <a
-                href="/careers"
-                className="wk-about-insights__arrow-btn"
-                aria-label="Explore Inclusive Culture"
-              >
-                <ArrowIcon />
-              </a>
-            </article>
-
-            {/* Card 2: Our Leadership */}
-            <article className="wk-about-insights__card wk-about-insights__card--leadership">
-              <div className="wk-about-insights__card-content">
-                <h3 className="wk-about-insights__card-title">Our Leadership</h3>
-                <p className="wk-about-insights__card-desc">
-                  Leadership That Drives Innovation short, professional, and modern.
-                </p>
-              </div>
-
-              <div className="wk-about-insights__card-visual" aria-hidden="true">
-                <img
-                  src={getImgSrc(ourLeadershipImg)}
-                  alt="Webkorps executive leadership team"
-                  className="wk-about-insights__img wk-about-insights__img--leadership"
-                  loading="lazy"
-                />
-              </div>
-
-              <a
-                href="/insights"
-                className="wk-about-insights__arrow-btn"
-                aria-label="Explore Our Leadership"
-              >
-                <ArrowIcon />
-              </a>
-            </article>
-          </div>
-
-          {/* Row 2: Infrastructure (59%) + CSR (39%) */}
-          <div className="wk-about-insights__row wk-about-insights__row--bottom">
-            {/* Card 3: Infrastructure */}
+            {/* Card 1: Infrastructure */}
             <article className="wk-about-insights__card wk-about-insights__card--infrastructure">
               <div className="wk-about-insights__card-content">
                 <h3 className="wk-about-insights__card-title">Infrastructure</h3>
                 <p className="wk-about-insights__card-desc">
-                  Skilled developers and designers who understand real business needs.
+                  Where great ideas get the tools to take shape. Take a look inside the technology,
+                  development environments, and engineering capabilities that power our work,
+                  strengthen collaboration, and help us deliver reliable, scalable solutions.
                 </p>
               </div>
 
@@ -142,12 +91,80 @@ export const AboutInsights: React.FC<AboutInsightsProps> = ({ id }) => {
               </a>
             </article>
 
+            {/* Card 2: Inclusive Culture */}
+            <article className="wk-about-insights__card wk-about-insights__card--culture">
+              <div className="wk-about-insights__card-content">
+                <h3 className="wk-about-insights__card-title">Inclusive Culture</h3>
+                <p className="wk-about-insights__card-desc">
+                  Great ideas don&apos;t come from thinking alike; they come from bringing different
+                  perspectives together. At Webkorps, we foster an inclusive workplace culture built
+                  on diversity, mutual respect, open communication, and equal opportunities. By
+                  encouraging collaboration, continuous learning, and individual expression, we
+                  create an environment where people feel valued, empowered, and confident to
+                  contribute their best while growing together.
+                </p>
+              </div>
+
+              <div className="wk-about-insights__card-visual" aria-hidden="true">
+                <img
+                  src={getImgSrc(inclusiveCultureImg)}
+                  alt="Inclusive Culture puzzle collaboration"
+                  className="wk-about-insights__img wk-about-insights__img--culture"
+                  loading="lazy"
+                />
+              </div>
+
+              <a
+                href="/careers"
+                className="wk-about-insights__arrow-btn"
+                aria-label="Explore Inclusive Culture"
+              >
+                <ArrowIcon />
+              </a>
+            </article>
+          </div>
+
+          {/* Row 2: Our Leadership (61% big) + Corporate Social Responsibility (39% small) */}
+          <div className="wk-about-insights__row wk-about-insights__row--bottom">
+            {/* Card 3: Our Leadership */}
+            <article className="wk-about-insights__card wk-about-insights__card--leadership">
+              <div className="wk-about-insights__card-content">
+                <h3 className="wk-about-insights__card-title">Our Leadership</h3>
+                <p className="wk-about-insights__card-desc">
+                  Strong leadership turns possibilities into progress. Meet the leaders guiding
+                  Webkorps&apos; vision, empowering our teams, and bringing together strategic
+                  insight, technical expertise, and execution excellence to drive innovation and
+                  technology-led business advancement.
+                </p>
+              </div>
+
+              <div className="wk-about-insights__card-visual" aria-hidden="true">
+                <img
+                  src={getImgSrc(ourLeadershipImg)}
+                  alt="Webkorps executive leadership team"
+                  className="wk-about-insights__img wk-about-insights__img--leadership"
+                  loading="lazy"
+                />
+              </div>
+
+              <a
+                href="/insights"
+                className="wk-about-insights__arrow-btn"
+                aria-label="Explore Our Leadership"
+              >
+                <ArrowIcon />
+              </a>
+            </article>
+
             {/* Card 4: Corporate Social Responsibility */}
             <article className="wk-about-insights__card wk-about-insights__card--csr">
               <div className="wk-about-insights__card-content">
                 <h3 className="wk-about-insights__card-title">Corporate Social Responsibility</h3>
                 <p className="wk-about-insights__card-desc">
-                  Committed to making a difference beyond business success.
+                  Building a better future goes beyond building great technology. We believe in
+                  creating an impact that reaches beyond business, through responsible practices,
+                  meaningful community initiatives, and a commitment to making a positive difference
+                  wherever we can.
                 </p>
               </div>
 

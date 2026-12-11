@@ -1,9 +1,9 @@
-import mobileDevImg from '../../assets/services/services page/Mobile_app_development.png';
-import mobileAppCustomImg from '../../assets/services/Custom software development /Mobile application development.png';
+import mobileDevImg from '../../assets/services/services-overview/Mobile_app_development.png';
+import mobileAppCustomImg from '../../assets/services/custom-software-capabilities/Mobile application development.png';
 import serviceMobileImg from '../../assets/services/service-mobile.png';
-import enterpriseImg from '../../assets/services/Custom software development /Enterprise software & platforms.png';
-import integrationsImg from '../../assets/services/Custom software development /Integrations, APIs & legacy modernization.png';
-import cloudDevopsImg from '../../assets/services/Custom software development /Cloud & DevOps solutions.png';
+import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
+import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
+import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';

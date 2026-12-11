@@ -26,14 +26,23 @@ export const AboutOverview: React.FC = () => {
         {/* Section Header */}
         <div className="wk-about-overview__header">
           <h2 id="about-overview-heading" className="wk-about-overview__title">
-            About <span className="wk-about-overview__title-brand">Webkorps</span>
+            Turning Technology Into
+            <br />
+            <span className="wk-about-overview__title-brand">Business Momentum</span>
           </h2>
           <p className="wk-about-overview__description">
-            WebKorps is a trusted IT software services and digital solutions company, recognized with
-            ISO 9001:2016 and ISO 27001:2026 certifications. With 10+ years of industry experience, we
-            help businesses turn ideas into scalable technology solutions across web, mobile, cloud, AI,
-            and enterprise platforms. Our focus on quality, security, innovation, and customer success
-            enables us to deliver reliable digital products that support real business growth.
+            WebKorps is an IT consulting and software development company helping businesses turn
+            ideas into practical, scalable, and future-ready technology solutions. We partner with
+            organizations to solve complex business challenges, accelerate digital transformation,
+            and create lasting value through technology.
+          </p>
+          <p className="wk-about-overview__description" style={{ marginTop: '14px' }}>
+            Our expertise spans custom software development, web and mobile application
+            development, artificial intelligence and machine learning, Forward Deployed Engineering,
+            cloud solutions, data engineering, Salesforce, digital engineering, and technology
+            staffing. Through our Forward Deployed Engineering capabilities, we bring AI into real
+            business operations, while our Industry 4.0, Digital Twin, and intelligent automation
+            solutions help businesses build smarter, more connected, and efficient operations.
           </p>
         </div>
 

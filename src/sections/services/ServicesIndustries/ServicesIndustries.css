@@ -97,6 +97,12 @@
 /* ========================================================
    Responsive Breakpoints
    ======================================================== */
+@media (min-width: 961px) {
+  .wk-services-industries__card:last-child:nth-child(3n + 1) {
+    grid-column: 2;
+  }
+}
+
 @media (max-width: 960px) {
   .wk-services-industries__grid {
     grid-template-columns: repeat(2, 1fr);

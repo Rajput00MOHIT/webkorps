@@ -19,46 +19,46 @@ interface WorkflowStep {
 
 const WORKFLOW_STEPS: WorkflowStep[] = [
   {
-    id: 'product-vision',
-    title: 'Product Vision',
+    id: 'discovery-strategy',
+    title: '01. Discovery and Strategy',
     description:
-      'Clearly define what needs to be built and the business outcome. If this is unclear, everything downstream becomes waste.',
+      'We understand your business objectives, requirements, target audience, and challenges to define a clear project strategy.',
   },
   {
-    id: 'backlog-creation',
-    title: 'Backlog Creation',
+    id: 'design-prototyping',
+    title: '02. Design and Prototyping',
     description:
-      'Break down requirements into prioritized, high-impact user stories with clear acceptance criteria and technical scope.',
+      'Our team creates a structured roadmap and intuitive designs that align with your business goals and user expectations.',
   },
   {
-    id: 'sprint-planning',
-    title: 'Sprint Planning',
+    id: 'development-integration',
+    title: '03. Development and Integration',
     description:
-      'Align team capacity with sprint goals, estimating effort and committing to deliverable milestones with zero ambiguity.',
+      'We build scalable, reliable digital solutions using the right technologies and integrate them seamlessly with your existing systems.',
   },
   {
-    id: 'development-testing',
-    title: 'Development + Testing',
+    id: 'testing-qa',
+    title: '04. Testing and Quality Assurance',
     description:
-      'Execute rapid, continuous development cycles paired with automated testing to maintain velocity without sacrificing quality.',
+      'We conduct comprehensive testing to ensure functionality, security, performance, and a consistent user experience.',
   },
   {
-    id: 'sprint-review',
-    title: 'Sprint Review',
+    id: 'deployment-launch',
+    title: '05. Deployment and Launch',
     description:
-      'Demonstrate working increments to stakeholders, gather actionable feedback, and validate deliverables against business goals.',
+      'We manage the deployment process, configure the required environments, and ensure a smooth and successful launch.',
   },
   {
-    id: 'retrospective',
-    title: 'Retrospective',
+    id: 'ongoing-support',
+    title: '06. Ongoing Support and Maintenance',
     description:
-      'Analyze sprint outcomes, identify operational friction, and implement immediate process improvements for the next iteration.',
+      'We provide continuous support, updates, and optimizations to keep your solution secure, efficient, and ready to grow with your business.',
   },
 ];
 
 export const AgileWorkflow: React.FC = () => {
-  // Product Vision open by default per Figma reference
-  const [openId, setOpenId] = useState<string | null>('product-vision');
+  // First step open by default per Figma reference
+  const [openId, setOpenId] = useState<string | null>('discovery-strategy');
   const sectionRef = useRef<HTMLElement>(null);
   const headerRef = useRef<HTMLDivElement>(null);
   const visualRef = useRef<HTMLDivElement>(null);
@@ -148,12 +148,14 @@ export const AgileWorkflow: React.FC = () => {
         {/* Section Header */}
         <div ref={headerRef} className="wk-agile-workflow__header">
           <h2 id="agile-workflow-heading" className="wk-agile-workflow__title">
-            <span className="wk-agile-workflow__title-blue">Agile workflows</span> that deliver
-            real results
+            Our <span className="wk-agile-workflow__title-blue">Agile Development Process</span>
+            <br />
+            That Deliver Real Results
           </h2>
           <p className="wk-agile-workflow__subtitle">
-            We streamline planning, execution, and iteration to help teams ship faster with fewer
-            blockers.
+            We follow an agile development approach that brings clarity, collaboration, and
+            continuous improvement to every stage of your project. Our structured process helps
+            teams move faster, adapt to change, and deliver measurable outcomes.
           </p>
         </div>
 

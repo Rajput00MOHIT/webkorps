@@ -2,12 +2,12 @@
 
 import React from 'react';
 import Link from 'next/link';
-import genAiImg from '../../../assets/AI solution/Generative AI & Enterprise LLMs.png';
-import agenticImg from '../../../assets/AI solution/Agentic AI & Autonomous.png';
-import predictiveImg from '../../../assets/AI solution/Predictive Analytics & Machine Learning.png';
-import visionImg from '../../../assets/AI solution/Computer Vision & Multimodal AI.png';
-import saasImg from '../../../assets/AI solution/SaaS AI Modernization & Copilots.png';
-import governanceImg from '../../../assets/AI solution/Enterprise AI Governance & MLOps.png';
+import genAiImg from '../../../assets/ai-solutions/Generative AI & Enterprise LLMs.png';
+import agenticImg from '../../../assets/ai-solutions/Agentic AI & Autonomous.png';
+import predictiveImg from '../../../assets/ai-solutions/Predictive Analytics & Machine Learning.png';
+import visionImg from '../../../assets/ai-solutions/Computer Vision & Multimodal AI.png';
+import saasImg from '../../../assets/ai-solutions/SaaS AI Modernization & Copilots.png';
+import governanceImg from '../../../assets/ai-solutions/Enterprise AI Governance & MLOps.png';
 import { getImgSrc } from '../../../utils/image';
 import './EnterpriseAISolutions.css';
 

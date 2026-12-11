@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import hiringIllustration from '../../../assets/Career /our_hiring.png';
+import hiringIllustration from '../../../assets/careers/our_hiring.png';
 import { getImgSrc } from '../../../utils/image';
 import './OurHiringProcess.css';
 

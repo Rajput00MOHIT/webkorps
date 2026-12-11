@@ -1,7 +1,7 @@
 import React from 'react';
 import type { IndustryPageConfig } from '../IndustryDetailView';
 
-import travelHeroImg from '../../../assets/industries/page img/Travel.png';
+import travelHeroImg from '../../../assets/industries/hero-visuals/Travel.png';
 import stage1Img from '../../../assets/industries/travel-hospitality/ecosystem/stage-1.png';
 import stage2Img from '../../../assets/industries/travel-hospitality/ecosystem/stage-2.png';
 import stage3Img from '../../../assets/industries/travel-hospitality/ecosystem/stage-3.png';

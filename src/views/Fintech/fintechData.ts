@@ -10,10 +10,10 @@ import wealthImg from '../../assets/industries/fintech/ecosystem/Wealth & Algori
 import openBankingImg from '../../assets/industries/fintech/ecosystem/Open Banking & Partner APIs.png';
 
 // Shared visuals
-import fintechHeroImg from '../../assets/industries/page img/Banking.png';
+import fintechHeroImg from '../../assets/industries/hero-visuals/Banking.png';
 import banking3dHero from '../../assets/industries/fintech.png';
-import aiPreviewImg from '../../assets/services/Custom software development /Enterprise software & platforms.png';
-import partnerVisualImg from '../../assets/services/Custom software development /Cloud & DevOps solutions.png';
+import aiPreviewImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
+import partnerVisualImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
 
 import type { CapabilityItem } from '../../components/ServiceCapabilities';
 import type { OutcomeItem } from '../../components/ServiceOutcomes';

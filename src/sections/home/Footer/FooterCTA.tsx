@@ -4,44 +4,7 @@ import { FOOTER_SOCIAL_LINKS } from './footerData';
 export const FooterCTA: React.FC = () => {
   return (
     <div className="wk-footer__top">
-      {/* Left: Ready to get started Callout */}
-      <div className="wk-footer__cta-col">
-        <h3 className="wk-footer__cta-title">Ready to get started?</h3>
-        <p className="wk-footer__cta-desc">
-          Create an account instantly, or contact us to design a custom package for your business.
-        </p>
-        <div className="wk-footer__cta-actions">
-          <a
-            href="/contact-us"
-            className="wk-footer__btn wk-footer__btn--outline"
-            aria-label="Contact Sales team"
-          >
-            Contact Sales
-          </a>
-          <a
-            href="/contact-us"
-            className="wk-footer__btn wk-footer__btn--primary"
-            aria-label="Start Now with Webkorps"
-          >
-            <span>Start Now</span>
-            <svg
-              className="wk-footer__btn-arrow"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <line x1="7" y1="17" x2="17" y2="7" />
-              <polyline points="7 7 17 7 17 17" />
-            </svg>
-          </a>
-        </div>
-      </div>
-
-      {/* Right: Contact Information & Social Card */}
+      {/* Contact Information & Social Card */}
       <div className="wk-footer__card-col">
         <div className="wk-footer__contact-card">
           <div className="wk-footer__contact-info">

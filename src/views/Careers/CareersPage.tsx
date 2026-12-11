@@ -8,7 +8,7 @@ import { InsightsQuote } from '../../sections/insights/InsightsQuote/InsightsQuo
 import { OurHiringProcess } from '../../sections/careers/OurHiringProcess/OurHiringProcess';
 import { WhyWebkorps } from '../../sections/careers/WhyWebkorps/WhyWebkorps';
 import { WomenInLeadership } from '../../sections/insights/WomenInLeadership/WomenInLeadership';
-import businessImg from '../../assets/Career /busniess.png';
+import businessImg from '../../assets/careers/busniess.png';
 import { OurInsights } from '../../sections/insights/OurInsights/OurInsights';
 import { BrandTrustStrip } from '../../sections/about/BrandTrustStrip/BrandTrustStrip';
 import { ClientTestimonials } from '../../sections/about/ClientTestimonials/ClientTestimonials';

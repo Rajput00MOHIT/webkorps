@@ -235,11 +235,13 @@ export const Milestones: React.FC = () => {
         {/* Section Header */}
         <div className="wk-milestones__header">
           <h2 id="milestones-heading" className="wk-milestones__title">
-            Our <span className="wk-milestones__title-brand">Milestones</span>
+            Our Journey of{' '}
+            <span className="wk-milestones__title-brand">Growth and Innovation</span>
           </h2>
           <p className="wk-milestones__subtitle">
-            We Are A trusted Technology &amp; Services Partner Supporting Businesses{' '}
-            <span className="wk-milestones__highlight">Across The Globe</span>
+            Every milestone reflects our commitment to continuous improvement, stronger
+            partnerships, and delivering meaningful digital solutions to businesses{' '}
+            <span className="wk-milestones__highlight">around the world.</span>
           </p>
         </div>
 

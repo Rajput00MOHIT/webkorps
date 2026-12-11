@@ -1,7 +1,7 @@
 import React from 'react';
 import type { IndustryPageConfig } from '../IndustryDetailView';
 
-import realEstateHeroImg from '../../../assets/industries/page img/Real state.png';
+import realEstateHeroImg from '../../../assets/industries/hero-visuals/Real state.png';
 import realEstate3dImg from '../../../assets/industries/realestate.png';
 import stage1Img from '../../../assets/industries/real-estate/ecosystem/stage-1.png';
 import stage2Img from '../../../assets/industries/real-estate/ecosystem/stage-2.png';

@@ -1,135 +1,18 @@
 'use client';
 
-import React, { useEffect, useRef } from 'react';
-import gsap from 'gsap';
+import React from 'react';
 import { HeroCursor } from '../../about/AboutHero/HeroCursor';
 import { HeroBackground } from '../../../components/HeroBackground';
+import { useHeroWordReveal } from '../../../hooks';
 import './ServicesHero.css';
 
 /**
  * Services Landing Page Hero Section
  * Source of Truth: Figma node 2222-10618 & service.pdf
- * Reuses the same architectural grid guide background as About Us Hero
- * Features GSAP page-load reveal: word-by-word blur+10px heading reveal,
- * supporting copy blur+10px reveal, and cursor graphic entrance from the right.
  */
 export const ServicesHero: React.FC = () => {
-  const heroRef = useRef<HTMLElement>(null);
-  const badgeRef = useRef<HTMLDivElement>(null);
-  const wordsRef = useRef<HTMLSpanElement[]>([]);
-  const cursorWrapRef = useRef<HTMLSpanElement>(null);
-  const cursorSvgRef = useRef<HTMLDivElement>(null);
-  const subtitleRef = useRef<HTMLParagraphElement>(null);
-
-  useEffect(() => {
-    if (!heroRef.current) return;
-
-    const prefersReducedMotion =
-      typeof window !== 'undefined' &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    const ctx = gsap.context(() => {
-      if (prefersReducedMotion) {
-        // Accessibility: show all elements instantly with zero motion
-        gsap.set([badgeRef.current, wordsRef.current, subtitleRef.current], {
-          opacity: 1,
-          y: 0,
-          filter: 'blur(0px)',
-        });
-        if (cursorSvgRef.current) {
-          gsap.set(cursorSvgRef.current, { opacity: 1, x: 0 });
-        }
-        return;
-      }
-
-      // Initial state
-      gsap.set(badgeRef.current, { opacity: 0, y: 10 });
-      gsap.set(wordsRef.current, {
-        opacity: 0,
-        y: 10,
-        filter: 'blur(6px)',
-      });
-      gsap.set(subtitleRef.current, {
-        opacity: 0,
-        y: 10,
-        filter: 'blur(6px)',
-      });
-
-      // Calculate offscreen distance for cursor graphic
-      let cursorStartX = 600;
-      if (cursorWrapRef.current) {
-        const wrapRect = cursorWrapRef.current.getBoundingClientRect();
-        cursorStartX = Math.max(window.innerWidth - wrapRect.left + 80, 500);
-      }
-      if (cursorSvgRef.current) {
-        gsap.set(cursorSvgRef.current, {
-          x: cursorStartX,
-          opacity: 0,
-        });
-      }
-
-      const tl = gsap.timeline({
-        defaults: { ease: 'power2.out' },
-      });
-
-      // 1. Badge reveals first
-      tl.to(badgeRef.current, {
-        opacity: 1,
-        y: 0,
-        duration: 0.45,
-      });
-
-      // 2. Heading: Word-by-word staggered reveal (from y: 10, blur: 6px)
-      tl.to(
-        wordsRef.current,
-        {
-          opacity: 1,
-          y: 0,
-          filter: 'blur(0px)',
-          duration: 0.55,
-          stagger: 0.045,
-          ease: 'power2.out',
-        },
-        '-=0.2'
-      );
-
-      // 3. Cursor Graphic: Enters horizontally from right to exact position
-      if (cursorSvgRef.current) {
-        tl.to(
-          cursorSvgRef.current,
-          {
-            x: 0,
-            opacity: 1,
-            duration: 0.95,
-            ease: 'power3.out',
-            clearProps: 'transform', // Preserves CSS hover translation on complete
-          },
-          0.35 // Starts smoothly as the first line of heading finishes
-        );
-      }
-
-      // 4. Supporting text: blur-to-clear transition with 10px upward movement
-      tl.to(
-        subtitleRef.current,
-        {
-          opacity: 1,
-          y: 0,
-          filter: 'blur(0px)',
-          duration: 0.65,
-          ease: 'power2.out',
-        },
-        '-=0.3'
-      );
-    }, heroRef);
-
-    return () => ctx.revert();
-  }, []);
-
-  const addWordRef = (el: HTMLSpanElement | null) => {
-    if (el && !wordsRef.current.includes(el)) {
-      wordsRef.current.push(el);
-    }
-  };
+  const { heroRef, badgeRef, cursorWrapRef, cursorSvgRef, subtitleRef, addWordRef } =
+    useHeroWordReveal();
 
   return (
     <section ref={heroRef} className="wk-services-hero" aria-labelledby="services-hero-heading">
@@ -146,17 +29,17 @@ export const ServicesHero: React.FC = () => {
         <h1
           id="services-hero-heading"
           className="wk-services-hero__title"
-          aria-label="Powering your business with digital services built for growth and innovation"
+          aria-label="Powering Your Business with Digital Solutions Built for Growth and Innovation"
         >
           <span className="wk-services-hero__title-line">
             <span ref={addWordRef} className="wk-services-hero__word">
               Powering
             </span>{' '}
             <span ref={addWordRef} className="wk-services-hero__word">
-              your
+              Your
             </span>{' '}
             <span ref={addWordRef} className="wk-services-hero__word">
-              business
+              Business
             </span>
             <span ref={cursorWrapRef} className="wk-services-hero__cursor-wrap" aria-hidden="true">
               <span ref={cursorSvgRef} className="wk-services-hero__cursor-anim">
@@ -170,13 +53,13 @@ export const ServicesHero: React.FC = () => {
               with
             </span>{' '}
             <span ref={addWordRef} className="wk-services-hero__word">
-              digital
+              Digital
             </span>{' '}
             <span ref={addWordRef} className="wk-services-hero__word">
-              services
+              Solutions
             </span>{' '}
             <span ref={addWordRef} className="wk-services-hero__word">
-              built
+              Built
             </span>
           </span>
 
@@ -188,7 +71,7 @@ export const ServicesHero: React.FC = () => {
               ref={addWordRef}
               className="wk-services-hero__word wk-services-hero__growth-word"
             >
-              gr
+              Gr
               <span className="wk-services-hero__growth-arrow-wrap" aria-hidden="true">
                 <svg
                   viewBox="18.5 16 39 39"
@@ -209,16 +92,15 @@ export const ServicesHero: React.FC = () => {
               and
             </span>{' '}
             <span ref={addWordRef} className="wk-services-hero__word">
-              innovation
+              Innovation
             </span>
           </span>
         </h1>
 
         {/* Supporting Copy */}
         <p ref={subtitleRef} className="wk-services-hero__subtitle">
-          Explore the milestones, achievements, and moments that{' '}
-          <br className="wk-services-hero__br-desktop" />
-          define the WebKorps journey.
+          We design bespoke technology and artificial intelligence solutions that improve business
+          processes, elevate the customer journey, and support further digital development.
         </p>
       </div>
     </section>

@@ -39,18 +39,18 @@ export const Footer: React.FC = () => {
     >
       <Container size="normal">
         <div className="wk-footer__wrapper">
-          {/* Layer 1: Final CTA & Contact/Social Card */}
-          <FooterCTA />
-
-          <hr className="wk-footer__divider" />
-
-          {/* Layer 2: 5-Column Global Navigation */}
+          {/* Layer 1: 5-Column Global Navigation */}
           <FooterNav />
 
           <hr className="wk-footer__divider" />
 
-          {/* Layer 3: 5-Column Office Locations */}
+          {/* Layer 2: 5-Column Office Locations */}
           <FooterLocations />
+
+          <hr className="wk-footer__divider" />
+
+          {/* Layer 3: Contact & Social Card */}
+          <FooterCTA />
 
           <hr className="wk-footer__divider" />
 

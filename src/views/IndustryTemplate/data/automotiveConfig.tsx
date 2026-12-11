@@ -1,7 +1,7 @@
 import React from 'react';
 import type { IndustryPageConfig } from '../IndustryDetailView';
 
-import automotiveHeroImg from '../../../assets/industries/page img/Automation.png';
+import automotiveHeroImg from '../../../assets/industries/hero-visuals/Automation.png';
 import stage1Img from '../../../assets/industries/automotive/ecosystem/stage-1.png';
 import stage2Img from '../../../assets/industries/automotive/ecosystem/stage-2.png';
 import stage3Img from '../../../assets/industries/automotive/ecosystem/stage-3.png';

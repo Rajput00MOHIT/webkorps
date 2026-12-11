@@ -1,9 +1,9 @@
-import hospitalImg from '../../../assets/services/indrusties /hospital.png';
-import logisticImg from '../../../assets/services/indrusties /logistic.png';
-import fintechImg from '../../../assets/services/indrusties /fintech.png';
-import ecomImg from '../../../assets/services/indrusties /e-com.png';
-import educationImg from '../../../assets/services/indrusties /education.png';
-import manufacturingImg from '../../../assets/services/indrusties /manufacting.png';
+import hospitalImg from '../../../assets/services/industries/hospital.png';
+import logisticImg from '../../../assets/services/industries/logistic.png';
+import fintechImg from '../../../assets/services/industries/fintech.png';
+import ecomImg from '../../../assets/services/industries/e-com.png';
+import educationImg from '../../../assets/services/industries/education.png';
+import manufacturingImg from '../../../assets/services/industries/manufacting.png';
 
 export interface IndustrySolutionItem {
   id: string;

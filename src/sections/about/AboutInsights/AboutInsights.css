@@ -61,7 +61,7 @@
 }
 
 .wk-about-insights__row--bottom {
-  grid-template-columns: 59fr 41fr;
+  grid-template-columns: 61fr 39fr;
 }
 
 /* Card Visuals & Layout */
@@ -87,9 +87,14 @@
 .wk-about-insights__card-content {
   position: relative;
   z-index: 2;
-  padding: 38px 38px 0 38px;
-  max-width: 360px;
+  padding: 36px 36px 0 36px;
+  max-width: 100%;
   pointer-events: none;
+}
+
+.wk-about-insights__card--culture .wk-about-insights__card-content,
+.wk-about-insights__card--leadership .wk-about-insights__card-content {
+  max-width: 440px;
 }
 
 .wk-about-insights__card-title {
@@ -159,9 +164,9 @@
   position: absolute;
   right: 0;
   bottom: 0;
-  width: 75%;
+  width: 82%;
   height: auto;
-  max-height: 88%;
+  max-height: 55%;
   object-fit: contain;
   object-position: bottom right;
 }
@@ -171,9 +176,9 @@
   position: absolute;
   right: 0;
   bottom: 0;
-  width: 62%;
+  width: 56%;
   height: auto;
-  max-height: 85%;
+  max-height: 52%;
   object-fit: contain;
   object-position: bottom right;
 }

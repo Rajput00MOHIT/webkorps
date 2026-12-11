@@ -18,54 +18,49 @@ interface IndustryCardItem {
 
 const INDUSTRIES_DATA: IndustryCardItem[] = [
   {
-    id: 'banking-finance',
-    titlePart1: 'Banking &',
-    titlePart2: 'Finance',
-    description: 'Secure and scalable solutions for modern financial systems.',
+    id: 'logistics-supply-chain',
+    titlePart1: 'Logistics &',
+    titlePart2: 'Supply Chain',
+    description:
+      'Streamline supply chain operations with real-time tracking, connected systems, and smarter workflow management.',
   },
   {
     id: 'healthcare',
     titlePart1: 'Healthcare',
-    description: 'Smart systems to improve care, efficiency, and data management.',
+    description:
+      'Improve care delivery and operational efficiency with digital healthcare solutions that support better patient experiences and data management.',
   },
   {
-    id: 'retail-ecommerce',
-    titlePart1: 'Retail &',
-    titlePart2: 'E-Commerce',
-    description: 'Digital commerce solutions that enhance sales and customer experience.',
-  },
-  {
-    id: 'manufacturing',
-    titlePart1: 'Manufacturing',
-    description: 'Automation and systems to improve productivity and operations.',
-  },
-  {
-    id: 'logistics-supply-chain',
-    titlePart1: 'Logistics &',
-    titlePart2: 'Supply Chain',
-    description: 'Real-time tracking and smarter operational workflows.',
-  },
-  {
-    id: 'education-elearning',
-    titlePart1: 'Education &',
-    titlePart2: 'E-Learning',
-    description: 'Scalable platforms for modern digital learning experiences.',
+    id: 'banking-finance',
+    titlePart1: 'Banking &',
+    titlePart2: 'Finance',
+    description:
+      'Build secure, scalable financial platforms that simplify transactions, strengthen data protection, and improve digital banking experiences.',
   },
   {
     id: 'real-estate',
     titlePart1: 'Real Estate',
-    description: 'Tech-driven platforms for better property management and sales.',
+    description:
+      'Simplify property management, sales, and customer interactions with technology-driven real estate platforms.',
+  },
+  {
+    id: 'retail-ecommerce',
+    titlePart1: 'Retail &',
+    titlePart2: 'E-commerce',
+    description:
+      'Create seamless digital shopping experiences with scalable e-commerce platforms that improve customer engagement and support business growth.',
   },
   {
     id: 'travel-hospitality',
     titlePart1: 'Travel & Hospitality',
-    description: 'Solutions that improve bookings, operations, and customer experience.',
+    description:
+      'Enhance guest experiences and operational efficiency with digital booking, management, and customer engagement solutions.',
   },
   {
-    id: 'automotive-mobility',
-    titlePart1: 'Automotive &',
-    titlePart2: 'Mobility',
-    description: 'Smart solutions for connected and efficient mobility systems.',
+    id: 'warehouse',
+    titlePart1: 'Warehouse',
+    description:
+      'Streamline warehouse operations with smarter inventory tracking, automated workflows, and improved operational efficiency.',
   },
 ];
 
@@ -144,7 +139,8 @@ export const ServicesIndustries: React.FC = () => {
             <span className="wk-services-industries__title-blue">Industries</span> We Empower
           </h2>
           <p className="wk-services-industries__subtitle">
-            We deliver industry-focused solutions that solve real business challenges.
+            We combine technology expertise with industry understanding to build solutions that
+            address real business challenges and create lasting value.
           </p>
         </div>
 

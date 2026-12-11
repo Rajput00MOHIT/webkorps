@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import talkToUseImg from '../../../assets/AI solution/talk to use.png';
+import talkToUseImg from '../../../assets/ai-solutions/talk to use.png';
 import { getImgSrc } from '../../../utils/image';
 import './SmarterProjectsBanner.css';
 

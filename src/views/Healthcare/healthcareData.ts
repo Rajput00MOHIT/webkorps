@@ -4,9 +4,9 @@ import type { StaticImageData } from 'next/image';
 import ehrImg from '../../assets/industries/healthcare/ecosystem/Patient Intake & EHR.png';
 import clinicalImg from '../../assets/industries/healthcare/ecosystem/Clinical Diagnostics & Telehealth.png';
 import pharmacyImg from '../../assets/industries/healthcare/ecosystem/Smart Pharmacy & Dispensing.png';
-import aiHealthImg from '../../assets/Real world ai result/AI health care.png';
-import hospitalImg from '../../assets/services/indrusties /hospital.png';
-import healthcareHeroImg from '../../assets/industries/page img/Healthcare.png';
+import aiHealthImg from '../../assets/real-world-ai-results/AI health care.png';
+import hospitalImg from '../../assets/services/industries/hospital.png';
+import healthcareHeroImg from '../../assets/industries/hero-visuals/Healthcare.png';
 
 import type { CapabilityItem } from '../../components/ServiceCapabilities';
 import type { OutcomeItem } from '../../components/ServiceOutcomes';

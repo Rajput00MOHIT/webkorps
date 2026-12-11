@@ -1,7 +1,7 @@
 import React from 'react';
 import type { IndustryPageConfig } from '../IndustryDetailView';
 
-import eduHeroImg from '../../../assets/industries/page img/Education.png';
+import eduHeroImg from '../../../assets/industries/hero-visuals/Education.png';
 import edu3dImg from '../../../assets/industries/education.png';
 import eduIllustImg from '../../../assets/industries/education-illustration.png';
 import stage1Img from '../../../assets/industries/education/ecosystem/stage-1.png';

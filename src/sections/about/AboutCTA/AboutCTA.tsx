@@ -34,12 +34,13 @@ export const AboutCTA: React.FC = () => {
           {/* Foreground Content */}
           <div className="wk-about-cta__content">
             <h2 id="about-cta-heading" className="wk-about-cta__title">
-              Ready to Build What’s Next?
+              Ready to Make Technology Do the Heavy Lifting?
             </h2>
 
             <p className="wk-about-cta__description">
-              Partner with WebKorps to turn your ideas into scalable, reliable, and future-ready
-              digital solutions.
+              Turn ambitious ideas into scalable digital solutions with a technology partner that
+              understands your business goals. Let&apos;s build smarter, solve bigger challenges, and
+              leave outdated technology in the past.
             </p>
 
             <div className="wk-about-cta__action">

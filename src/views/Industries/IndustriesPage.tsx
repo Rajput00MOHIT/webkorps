@@ -5,7 +5,6 @@ import { Header } from '../../sections/home/Header/Header';
 import { IndustriesHero } from '../../sections/industries/IndustriesHero/IndustriesHero';
 import { IndustriesList } from '../../sections/industries/IndustriesList/IndustriesList';
 import { DevelopmentApproach } from '../../sections/technologies/DevelopmentApproach/DevelopmentApproach';
-import { TechnologyExpertise } from '../../sections/technologies/TechnologyExpertise/TechnologyExpertise';
 import { NeedPartnerCallout } from '../../sections/home/NeedPartnerCallout/NeedPartnerCallout';
 import { Footer } from '../../sections/home/Footer/Footer';
 import { BottomNavigation } from '../../components/BottomNavigation';
@@ -66,7 +65,6 @@ export const IndustriesPage: React.FC = () => {
         <IndustriesHero />
         <IndustriesList />
         <DevelopmentApproach />
-        <TechnologyExpertise />
         <NeedPartnerCallout />
       </main>
 

@@ -6,16 +6,16 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { getImgSrc } from '../../../utils/image';
 
-// 9 High-Resolution 3D Visuals from src/assets/industries/page img/
-import bankingImg from '../../../assets/industries/page img/Banking.png';
-import healthcareImg from '../../../assets/industries/page img/Healthcare.png';
-import retailImg from '../../../assets/industries/page img/Retail ecom.png';
-import manufacturingImg from '../../../assets/industries/page img/Manufacturing.png';
-import logisticsImg from '../../../assets/industries/page img/Logistic.png';
-import educationImg from '../../../assets/industries/page img/Education.png';
-import realEstateImg from '../../../assets/industries/page img/Real state.png';
-import travelImg from '../../../assets/industries/page img/Travel.png';
-import automotiveImg from '../../../assets/industries/page img/Automation.png';
+// 9 High-Resolution 3D Visuals from src/assets/industries/hero-visuals/
+import bankingImg from '../../../assets/industries/hero-visuals/Banking.png';
+import healthcareImg from '../../../assets/industries/hero-visuals/Healthcare.png';
+import retailImg from '../../../assets/industries/hero-visuals/Retail ecom.png';
+import manufacturingImg from '../../../assets/industries/hero-visuals/Manufacturing.png';
+import logisticsImg from '../../../assets/industries/hero-visuals/Logistic.png';
+import educationImg from '../../../assets/industries/hero-visuals/Education.png';
+import realEstateImg from '../../../assets/industries/hero-visuals/Real state.png';
+import travelImg from '../../../assets/industries/hero-visuals/Travel.png';
+import automotiveImg from '../../../assets/industries/hero-visuals/Automation.png';
 
 import './IndustriesList.css';
 

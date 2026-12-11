@@ -19,28 +19,28 @@ const STATS_DATA: StatConfig[] = [
     id: 'years',
     target: 10,
     suffix: '+',
-    label: 'Years\nin Business',
+    label: 'Years of\nIndustry Experience',
     delayMs: 0,
   },
   {
     id: 'projects',
     target: 500,
     suffix: '+',
-    label: 'Projects\nDelivered',
+    label: 'Projects\nDelivered Successfully',
     delayMs: 140,
   },
   {
     id: 'countries',
     target: 30,
     suffix: '+',
-    label: 'Countries\nServed',
+    label: 'Countries\nServed Worldwide',
     delayMs: 280,
   },
   {
     id: 'team',
     target: 250,
     suffix: '+',
-    label: 'Professional\nDevelopment Team',
+    label: 'Professionals\nAcross Development Team',
     delayMs: 420,
   },
 ];
@@ -122,11 +122,12 @@ export const TrustedPartner: React.FC = () => {
         {/* Section Header */}
         <div className="wk-stats-partner__header">
           <h2 id="partner-stats-heading" className="wk-stats-partner__title">
-            Trusted Technology Partner
+            A Trusted Technology Partner
           </h2>
           <p className="wk-stats-partner__subtitle">
-            We Are A trusted Technology &amp; Services Partner Supporting Businesses{' '}
-            <span className="wk-stats-partner__highlight">Across The Globe</span>
+            Empowering businesses worldwide with technology expertise, reliable delivery, and
+            digital solutions designed for{' '}
+            <span className="wk-stats-partner__highlight">long-term growth.</span>
           </p>
         </div>
 

@@ -24,7 +24,7 @@ const VALUES_DATA: ValueItem[] = [
     id: 'customer-centric',
     title: 'Customer-Centric Approach',
     description:
-      'We listen closely to client needs and understand their business challenges. Our solutions are tailored to create real value and long-term growth.',
+      'We prioritize our clients’ success by understanding their unique challenges and delivering tailored, high-impact solutions that drive long-term business momentum.',
     image: customerCentricImg,
     imageAlt: 'Customer-Centric Approach circular technology illustration',
     imagePosition: 'right',
@@ -33,7 +33,7 @@ const VALUES_DATA: ValueItem[] = [
     id: 'innovation-excellence',
     title: 'Innovation & Excellence',
     description:
-      'We use modern technologies and smart practices to build better solutions. Our focus is on creating scalable, future-ready digital products.',
+      'Embracing emerging technologies and industry best practices, we continuously push boundaries to create cutting-edge, scalable, and future-ready solutions.',
     image: innovationExcellenceImg,
     imageAlt: 'Innovation and Excellence layered geometric illustration',
     imagePosition: 'left',
@@ -42,7 +42,7 @@ const VALUES_DATA: ValueItem[] = [
     id: 'integrity-transparency',
     title: 'Integrity & Transparency',
     description:
-      'We believe in honest communication and clear processes. This helps us build trust, accountability, and lasting partnerships.',
+      'Honesty, ethics, and openness guide our work, fostering trust, accountability, and lasting relationships with clients, partners, and stakeholders.',
     image: integrityImg,
     imageAlt: 'Integrity and Transparency symmetrical diamond illustration',
     imagePosition: 'right',
@@ -51,7 +51,7 @@ const VALUES_DATA: ValueItem[] = [
     id: 'collaboration-teamwork',
     title: 'Collaboration & Teamwork',
     description:
-      'We work together with clients, teams, and partners at every step. Strong teamwork helps us solve problems faster and deliver better results.',
+      'We thrive on teamwork, creating a supportive and inclusive environment where diverse ideas fuel innovation and creative problem-solving.',
     image: collaborationImg,
     imageAlt: 'Collaboration and Teamwork interconnected circular forms illustration',
     imagePosition: 'left',
@@ -60,7 +60,7 @@ const VALUES_DATA: ValueItem[] = [
     id: 'continuous-learning',
     title: 'Continuous Learning & Growth',
     description:
-      'We keep learning, improving, and adapting to new technologies. This helps us stay ahead in a fast-changing digital world.',
+      'We continuously strengthen our expertise through learning, research, and technological innovation, staying future-ready in an ever-changing digital landscape.',
     image: learningGrowthImg,
     imageAlt: 'Continuous Learning and Growth ascending steps with upward arrow illustration',
     imagePosition: 'right',
@@ -69,7 +69,7 @@ const VALUES_DATA: ValueItem[] = [
     id: 'commitment-quality',
     title: 'Commitment to Quality',
     description:
-      'We follow strong standards to deliver reliable and efficient solutions. Our goal is to create work that performs well and exceeds expectations.',
+      'Excellence is at our core - we follow rigorous standards to deliver reliable, efficient, and impactful solutions that exceed expectations.',
     image: commitmentImg,
     imageAlt: 'Commitment to Quality precise architectural blocks illustration',
     imagePosition: 'left',
@@ -114,7 +114,9 @@ export const OurValues: React.FC = () => {
             <span className="wk-our-values__title-brand">Foundation</span>
           </h2>
           <p className="wk-our-values__subtitle">
-            The values that drive our culture, decisions, and commitment to excellence.
+            Our values go beyond words; they shape our mindset, fuel collaboration, guide every
+            decision, and turn the way we work into the way we deliver meaningful impact for our
+            clients.
           </p>
         </div>
 

@@ -8,7 +8,6 @@ import { DevelopmentApproach } from '../../sections/technologies/DevelopmentAppr
 import { OurOfferings } from '../../sections/technologies/OurOfferings/OurOfferings';
 import { TechnologyExpertise } from '../../sections/technologies/TechnologyExpertise/TechnologyExpertise';
 import { NeedPartnerCallout } from '../../sections/home/NeedPartnerCallout/NeedPartnerCallout';
-import { ServicesIndustries } from '../../sections/services/ServicesIndustries/ServicesIndustries';
 import { BrandTrustStrip } from '../../sections/about/BrandTrustStrip/BrandTrustStrip';
 import { ClientTestimonials } from '../../sections/about/ClientTestimonials/ClientTestimonials';
 import { FAQ } from '../../sections/home/FAQ/FAQ';
@@ -68,9 +67,6 @@ export const TechnologiesPage: React.FC = () => {
 
         {/* Big Ideas Deserve Better Technology Callout */}
         <NeedPartnerCallout />
-
-        {/* Industries We Empower Section */}
-        <ServicesIndustries />
 
         {/* Reused: Trusted by Fast Growing */}
         <BrandTrustStrip variant="services" />

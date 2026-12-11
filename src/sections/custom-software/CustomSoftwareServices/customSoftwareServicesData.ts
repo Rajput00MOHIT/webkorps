@@ -1,9 +1,9 @@
-import discoveryImg from '../../../assets/services/Custom software development /Product discovery & strategy.png';
-import webAppsImg from '../../../assets/services/Custom software development /Custom web applications.png';
-import mobileAppsImg from '../../../assets/services/Custom software development /Mobile application development.png';
-import enterpriseImg from '../../../assets/services/Custom software development /Enterprise software & platforms.png';
-import cloudDevopsImg from '../../../assets/services/Custom software development /Cloud & DevOps solutions.png';
-import integrationsImg from '../../../assets/services/Custom software development /Integrations, APIs & legacy modernization.png';
+import discoveryImg from '../../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
+import webAppsImg from '../../../assets/services/custom-software-capabilities/Custom web applications.png';
+import mobileAppsImg from '../../../assets/services/custom-software-capabilities/Mobile application development.png';
+import enterpriseImg from '../../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
+import cloudDevopsImg from '../../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
+import integrationsImg from '../../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
 
 export interface CustomSoftwareServiceItem {
   id: string;

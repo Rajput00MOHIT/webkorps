@@ -1,9 +1,9 @@
-import webAppsImg from '../../assets/services/Custom software development /Custom web applications.png';
-import enterpriseImg from '../../assets/services/Custom software development /Enterprise software & platforms.png';
-import webDevImg from '../../assets/services/services page/web development.png';
-import discoveryImg from '../../assets/services/Custom software development /Product discovery & strategy.png';
-import integrationsImg from '../../assets/services/Custom software development /Integrations, APIs & legacy modernization.png';
-import cloudDevopsImg from '../../assets/services/Custom software development /Cloud & DevOps solutions.png';
+import webAppsImg from '../../assets/services/custom-software-capabilities/Custom web applications.png';
+import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
+import webDevImg from '../../assets/services/services-overview/web development.png';
+import discoveryImg from '../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
+import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
+import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';

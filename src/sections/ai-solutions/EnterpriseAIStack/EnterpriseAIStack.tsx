@@ -1,10 +1,10 @@
 'use client';
 
 import React, { useState } from 'react';
-import chatgptImg from '../../../assets/AI solution/AI cloud stack/image 399.png';
-import claudeImg from '../../../assets/AI solution/AI cloud stack/image 400.png';
-import perplexityImg from '../../../assets/AI solution/AI cloud stack/image 401.png';
-import notebooklmImg from '../../../assets/AI solution/AI cloud stack/image 402.png';
+import chatgptImg from '../../../assets/ai-solutions/ai-cloud-stack/image 399.png';
+import claudeImg from '../../../assets/ai-solutions/ai-cloud-stack/image 400.png';
+import perplexityImg from '../../../assets/ai-solutions/ai-cloud-stack/image 401.png';
+import notebooklmImg from '../../../assets/ai-solutions/ai-cloud-stack/image 402.png';
 import { getImgSrc } from '../../../utils/image';
 import './EnterpriseAIStack.css';
 
