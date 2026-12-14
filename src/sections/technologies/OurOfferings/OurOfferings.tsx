@@ -28,7 +28,8 @@ const OFFERINGS: OfferingItem[] = [
     id: 'full-stack-engineering',
     number: '01',
     title: 'Full-Stack Engineering',
-    description: 'End-to-end development across frontend, backend, and databases.',
+    description:
+      'Build end-to-end applications with integrated frontend, backend, and database development tailored to your business needs.',
     image: fullStackImg,
     alt: '3D blue technology shield on a glowing pedestal representing Full-Stack Engineering',
   },
@@ -36,7 +37,8 @@ const OFFERINGS: OfferingItem[] = [
     id: 'cloud-solutions',
     number: '02',
     title: 'Cloud Solutions',
-    description: 'Scalable cloud infrastructure built for reliability and performance.',
+    description:
+      'Develop scalable and secure cloud infrastructure that improves flexibility, performance, and business continuity.',
     image: cloudSolutionsImg,
     alt: '3D translucent blue cloud illustration representing Cloud Solutions',
   },
@@ -44,7 +46,8 @@ const OFFERINGS: OfferingItem[] = [
     id: 'api-development',
     number: '03',
     title: 'API Development',
-    description: 'Secure and seamless integrations connecting platforms and services.',
+    description:
+      'Connect applications, platforms, and services through secure, reliable, and high-performing APIs.',
     image: apiDevImg,
     alt: '3D server rack tower with clouds representing API Development',
   },
@@ -52,7 +55,8 @@ const OFFERINGS: OfferingItem[] = [
     id: 'technology-consulting',
     number: '04',
     title: 'Technology Consulting',
-    description: 'Strategic guidance to select, optimize, and scale the right technologies.',
+    description:
+      'Get expert guidance to choose the right technologies, modernize existing systems, and build a scalable technology roadmap.',
     image: techConsultingImg,
     alt: '3D robot with headset working on laptop representing Technology Consulting',
   },
@@ -138,10 +142,14 @@ export const OurOfferings: React.FC = () => {
         {/* Section Header (Left-aligned) */}
         <header ref={headerRef} className="wk-our-offerings__header">
           <h2 id="our-offerings-heading" className="wk-our-offerings__title">
-            Our <span className="wk-our-offerings__title-blue">Offerings</span>
+            <span className="wk-our-offerings__title-blue">Technology Solutions</span> Built to
+            Solve
+            <br />
+            Complex Business Challenges
           </h2>
           <p className="wk-our-offerings__subtitle">
-            Technology solutions built to solve complex business challenges.
+            We combine technical expertise and strategic thinking to deliver solutions that improve
+            performance, simplify operations, and support digital transformation.
           </p>
         </header>
 

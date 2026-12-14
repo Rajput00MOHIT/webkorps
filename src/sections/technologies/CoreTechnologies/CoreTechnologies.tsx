@@ -31,63 +31,72 @@ const TECHNOLOGIES_DATA: TechnologyCardItem[] = [
   {
     id: 'ror',
     title: 'ROR',
-    description: 'Building scalable and robust web applications using Ruby on Rails',
+    description:
+      'Build scalable and robust web applications with Ruby on Rails, enabling faster development and maintainable software architecture.',
     logo: railsLogo,
     alt: 'Ruby on Rails logo',
   },
   {
     id: 'java',
-    title: 'Java',
-    description: 'Delivering enterprise-grade solutions powered by Java',
+    title: 'JAVA',
+    description:
+      "Develop secure, high-performance, and enterprise-grade applications powered by Java's flexibility and reliability.",
     logo: javaLogo,
     alt: 'Java logo',
   },
   {
     id: 'android',
     title: 'Android',
-    description: 'Creating seamless and intuitive Android user experiences',
+    description:
+      'Create intuitive and feature-rich Android applications that deliver seamless experiences across mobile devices.',
     logo: androidLogo,
     alt: 'Android logo',
   },
   {
     id: 'ios',
-    title: 'IOS',
-    description: 'Transforming ideas into high-quality native iOS applications',
+    title: 'iOS',
+    description:
+      'Transform your ideas into powerful iOS applications designed for performance, usability, and engaging user experiences.',
     logo: iosLogo,
     alt: 'iOS Apple logo',
   },
   {
     id: 'python',
     title: 'Python',
-    description: 'Building scalable and efficient applications with Python',
+    description:
+      'Build intelligent, scalable, and efficient applications using Python for web development, automation, data processing, and AI-driven solutions.',
     logo: pythonLogo,
     alt: 'Python logo',
   },
   {
     id: 'dotnet',
-    title: '.NET',
-    description: 'Developing secure and enterprise-ready applications with .NET',
+    title: '.Net',
+    description:
+      'Develop secure and enterprise-ready applications with .NET, designed for performance, scalability, and seamless integrations.',
     logo: dotNetLogo,
     alt: '.NET logo',
   },
   {
     id: 'react-native',
     title: 'React Native',
-    description: 'Accelerating cross-platform mobile app development with React Native',
+    description:
+      'Accelerate mobile app development with cross-platform solutions that deliver consistent experiences across iOS and Android.',
     logo: reactLogo,
     alt: 'React Native logo',
   },
   {
     id: 'php',
     title: 'PHP',
-    description: 'Building high-performance and scalable web applications with PHP',
+    description:
+      'Create dynamic, flexible, and high-performance web applications using PHP and modern development frameworks.',
     logo: phpLogo,
     alt: 'PHP logo',
   },
   {
     id: 'angular',
     title: 'Angular',
-    description: 'Building high-performance and scalable web applications with PHP',
+    description:
+      "Build responsive, scalable, and feature-rich web applications with Angular's structured development framework.",
     logo: angularLogo,
     alt: 'AngularJS logo',
   },
@@ -224,10 +233,11 @@ export const CoreTechnologies: React.FC = () => {
         {/* Centered Section Header */}
         <div ref={headerRef} className="wk-core-tech__header">
           <h2 id="core-tech-heading" className="wk-core-tech__title">
-            <span className="wk-core-tech__title-blue">Core Technologies</span> We Work With
+            <span className="wk-core-tech__title-blue">Technologies</span> We Work With
           </h2>
           <p className="wk-core-tech__subtitle">
-            We use modern, battle-tested technologies to build reliable and scalable solutions.
+            We use modern, reliable, and proven technologies to develop scalable applications,
+            streamline business operations, and solve complex technology challenges.
           </p>
         </div>
 

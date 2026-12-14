@@ -20,7 +20,8 @@ export const TECHNOLOGY_CATEGORIES: TechCategory[] = [
     id: 'frontend',
     name: 'Frontend Technologies',
     panelTitle: 'Frontend Technologies',
-    description: 'Creating fast, responsive, and engaging user experiences across web platforms.',
+    description:
+      'Create responsive, intuitive, and engaging user interfaces that deliver seamless digital experiences across devices.',
     technologies: [
       {
         id: 'html5',
@@ -128,7 +129,8 @@ export const TECHNOLOGY_CATEGORIES: TechCategory[] = [
     id: 'backend',
     name: 'Backend Technologies',
     panelTitle: 'Backend Technologies',
-    description: 'Robust, scalable server-side architectures engineered for high performance and reliability.',
+    description:
+      'Build secure and scalable backend systems that power applications, manage business logic, and support complex operations.',
     technologies: [
       {
         id: 'python',
@@ -274,7 +276,8 @@ export const TECHNOLOGY_CATEGORIES: TechCategory[] = [
     id: 'mobile',
     name: 'Mobile Development Platforms',
     panelTitle: 'Mobile Development Platforms',
-    description: 'High-impact native and cross-platform mobile apps for iOS and Android ecosystems.',
+    description:
+      'Develop high-performing mobile applications that provide seamless experiences across Android and iOS platforms.',
     technologies: [
       {
         id: 'ios',
@@ -376,7 +379,8 @@ export const TECHNOLOGY_CATEGORIES: TechCategory[] = [
     id: 'dev-tools',
     name: 'Development Tools',
     panelTitle: 'Development Tools',
-    description: 'Modern toolchains accelerating agile workflows, continuous integration, and delivery.',
+    description:
+      'Leverage modern development tools to streamline workflows, improve collaboration, and accelerate software delivery.',
     technologies: [
       {
         id: 'git',
@@ -493,7 +497,8 @@ export const TECHNOLOGY_CATEGORIES: TechCategory[] = [
     id: 'qa-tools',
     name: 'Quality Assurance Tools',
     panelTitle: 'Quality Assurance Tools',
-    description: 'Automated testing and QA pipelines ensuring bug-free, high-stability software releases.',
+    description:
+      'Maintain software reliability through comprehensive testing, automation, and quality validation.',
     technologies: [
       {
         id: 'selenium',
@@ -600,7 +605,8 @@ export const TECHNOLOGY_CATEGORIES: TechCategory[] = [
     id: 'databases',
     name: 'Database Solutions',
     panelTitle: 'Database Solutions',
-    description: 'Scalable relational and distributed databases architected for data integrity, low latency, and speed.',
+    description:
+      'Design and manage secure, scalable databases that support efficient data storage, access, and management.',
     technologies: [
       {
         id: 'postgresql',
@@ -718,7 +724,8 @@ export const TECHNOLOGY_CATEGORIES: TechCategory[] = [
     id: 'ui-ux',
     name: 'UI/UX Design',
     panelTitle: 'UI/UX Design',
-    description: 'User-centric interfaces and design systems crafted for intuitive, engaging digital interaction.',
+    description:
+      'Create user-focused designs that improve usability, simplify interactions, and enhance customer engagement.',
     technologies: [
       {
         id: 'figma',
@@ -841,7 +848,8 @@ export const TECHNOLOGY_CATEGORIES: TechCategory[] = [
     id: 'cloud',
     name: 'Cloud Solutions',
     panelTitle: 'Cloud Solutions',
-    description: 'Elastic cloud infrastructure, serverless compute, and resilient container orchestration.',
+    description:
+      'Leverage modern cloud platforms to build flexible, scalable, and reliable digital infrastructure.',
     technologies: [
       {
         id: 'aws',
@@ -957,7 +965,8 @@ export const TECHNOLOGY_CATEGORIES: TechCategory[] = [
     id: 'integrations',
     name: 'Integration Capabilities',
     panelTitle: 'Integration Capabilities',
-    description: 'Secure APIs, microservices, and event streaming connecting platforms and enterprise services.',
+    description:
+      'Connect business applications, third-party platforms, and enterprise systems to create seamless workflows.',
     technologies: [
       {
         id: 'rest-api',

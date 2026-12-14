@@ -215,11 +215,13 @@ const PROCESS_STEPS: ProcessStep[] = [
 ];
 
 export interface DevelopmentApproachProps {
+  title?: React.ReactNode;
   subtitle?: string;
   stepOverrides?: Array<{ title: string; description: string }>;
 }
 
 export const DevelopmentApproach: React.FC<DevelopmentApproachProps> = ({
+  title,
   subtitle = 'Our process ensures speed, quality, and long-term maintainability.',
   stepOverrides,
 }) => {
@@ -390,7 +392,11 @@ export const DevelopmentApproach: React.FC<DevelopmentApproachProps> = ({
         {/* Section Heading & Subtitle */}
         <div ref={headerRef} className="wk-dev-appr__header">
           <h2 id="dev-approach-heading" className="wk-dev-appr__title">
-            <span className="wk-dev-appr__title-blue">Development</span> Approach
+            {title || (
+              <>
+                <span className="wk-dev-appr__title-blue">Development</span> Approach
+              </>
+            )}
           </h2>
           <p className="wk-dev-appr__subtitle">{subtitle}</p>
         </div>

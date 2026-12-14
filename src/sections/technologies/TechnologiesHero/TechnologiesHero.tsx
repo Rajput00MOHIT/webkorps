@@ -151,28 +151,11 @@ export const TechnologiesHero: React.FC = () => {
         <h1
           id="technologies-hero-heading"
           className="wk-tech-hero__title"
-          aria-label="Developing High-Performance Systems Powered by Modern Tech Stacks"
+          aria-label="Building High-Performance Digital Solutions with Modern Technologies"
         >
-          {/* Line 1: Devel< >ping High-Performance */}
+          {/* Line 1: Building High-Performance */}
           <span className="wk-tech-hero__title-line">
-            <span ref={addWordRef} className="wk-tech-hero__developing-word">
-              Devel
-              <span className="wk-tech-hero__code-icon-wrap" aria-hidden="true">
-                <svg
-                  viewBox="0 0 38 38"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="wk-tech-hero__code-icon"
-                >
-                  <rect width="38" height="38" rx="19" fill="white" />
-                  <path
-                    d="M14.2 27L7 19.5L14.2 12L15.91 13.7813L10.39 19.5312L15.88 25.25L14.2 27ZM23.8 27L22.09 25.2188L27.61 19.4688L22.12 13.75L23.8 12L31 19.5L23.8 27Z"
-                    fill="#1887C9"
-                  />
-                </svg>
-              </span>
-              ping
-            </span>{' '}
+            <span ref={addWordRef}>Building</span>{' '}
             <span ref={addWordRef}>High-Performance</span>
             <span ref={cursorWrapRef} className="wk-tech-hero__cursor-wrap" aria-hidden="true">
               <svg
@@ -232,15 +215,14 @@ export const TechnologiesHero: React.FC = () => {
             </span>
           </span>
 
-          {/* Line 2: Systems Powered by Modern */}
+          {/* Line 2: Digital Solutions with */}
           <span className="wk-tech-hero__title-line">
-            <span ref={addWordRef}>Systems</span>{' '}
-            <span ref={addWordRef}>Powered</span>{' '}
-            <span ref={addWordRef}>by</span>{' '}
-            <span ref={addWordRef}>Modern</span>
+            <span ref={addWordRef}>Digital</span>{' '}
+            <span ref={addWordRef}>Solutions</span>{' '}
+            <span ref={addWordRef}>with</span>
           </span>
 
-          {/* Line 3: [Hero_img.png] Tech Stacks */}
+          {/* Line 3: [Hero_img.png] Modern Techn[<>]logies */}
           <span className="wk-tech-hero__title-line wk-tech-hero__title-line--last">
             <span ref={addWordRef} className="wk-tech-hero__stack-img-wrap" aria-hidden="true">
               <img
@@ -252,16 +234,42 @@ export const TechnologiesHero: React.FC = () => {
                 loading="eager"
               />
             </span>
-            <span ref={addWordRef}>Tech Stacks</span>
+            <span ref={addWordRef}>Modern</span>{' '}
+            <span ref={addWordRef} className="wk-tech-hero__developing-word">
+              Techn
+              <span className="wk-tech-hero__code-icon-wrap" aria-hidden="true">
+                <svg
+                  viewBox="0 0 38 38"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  className="wk-tech-hero__code-icon"
+                >
+                  <rect width="38" height="38" rx="19" fill="white" />
+                  <path
+                    d="M14.2 27L7 19.5L14.2 12L15.91 13.7813L10.39 19.5312L15.88 25.25L14.2 27ZM23.8 27L22.09 25.2188L27.61 19.4688L22.12 13.75L23.8 12L31 19.5L23.8 27Z"
+                    fill="#1887C9"
+                  />
+                </svg>
+              </span>
+              logies
+            </span>
           </span>
         </h1>
 
         {/* Supporting Copy */}
         <p ref={subtitleRef} className="wk-tech-hero__subtitle">
-          End-to-end development from frontend to backend and cloud,
-          <br className="wk-tech-hero__br-desktop" />
-          built on scalable and maintainable tech stacks.
+          From frontend experiences to backend systems and cloud infrastructure, we leverage modern
+          technologies to build secure, scalable, and future-ready digital solutions that support
+          business growth.
         </p>
+
+        {/* Primary CTA */}
+        <div className="wk-tech-hero__cta-wrap">
+          <a href="#tech-expertise" className="wk-tech-hero__cta">
+            <span>Explore Our Technology Expertise</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
       </div>
     </section>
   );
