@@ -36,7 +36,6 @@ export const HowWeWork: React.FC = () => {
 
   const activeStepConfig = STEPS_CONFIG[wizardState.currentStep - 1] || STEPS_CONFIG[0];
 
-  // Check whether current step has required selection
   const isStepValid = (stepNum: number): boolean => {
     switch (stepNum) {
       case 1:
@@ -50,7 +49,7 @@ export const HowWeWork: React.FC = () => {
       case 5:
         return wizardState.qualityPriorities.length > 0;
       case 6:
-        return wizardState.postLaunchSupport.length > 0;
+        return wizardState.isSubmitted;
       default:
         return false;
     }
@@ -58,11 +57,9 @@ export const HowWeWork: React.FC = () => {
 
   const canContinue = isStepValid(wizardState.currentStep);
 
-  // Toggle multi-select array helper
   const toggleArrayValue = (arr: string[], value: string): string[] =>
     arr.includes(value) ? arr.filter((item) => item !== value) : [...arr, value];
 
-  // Primary option selection handler per step
   const handleSelectOption = (option: string) => {
     setWizardState((prev) => {
       switch (prev.currentStep) {
@@ -76,23 +73,12 @@ export const HowWeWork: React.FC = () => {
           return { ...prev, techCapabilities: toggleArrayValue(prev.techCapabilities, option) };
         case 5:
           return { ...prev, qualityPriorities: toggleArrayValue(prev.qualityPriorities, option) };
-        case 6:
-          return { ...prev, postLaunchSupport: toggleArrayValue(prev.postLaunchSupport, option) };
         default:
           return prev;
       }
     });
   };
 
-  // Secondary design preference toggle (Step 3)
-  const handleToggleDesignPref = (pref: string) => {
-    setWizardState((prev) => ({
-      ...prev,
-      designPreferences: toggleArrayValue(prev.designPreferences, pref),
-    }));
-  };
-
-  // Check if an option is selected in the active step
   const isOptionSelected = (option: string): boolean => {
     switch (wizardState.currentStep) {
       case 1:
@@ -105,75 +91,22 @@ export const HowWeWork: React.FC = () => {
         return wizardState.techCapabilities.includes(option);
       case 5:
         return wizardState.qualityPriorities.includes(option);
-      case 6:
-        return wizardState.postLaunchSupport.includes(option);
       default:
         return false;
     }
   };
 
-  // Contextual text input value & updater per step
-  const getStepTextValue = (): string => {
-    switch (wizardState.currentStep) {
-      case 1:
-        return wizardState.ideaDescription;
-      case 2:
-        return wizardState.planNotes;
-      case 3:
-        return wizardState.designNotes;
-      case 4:
-        return wizardState.customTech;
-      default:
-        return '';
-    }
-  };
-
-  const handleStepTextChange = (val: string) => {
-    setWizardState((prev) => {
-      switch (prev.currentStep) {
-        case 1:
-          return { ...prev, ideaDescription: val };
-        case 2:
-          return { ...prev, planNotes: val };
-        case 3:
-          return { ...prev, designNotes: val };
-        case 4:
-          return { ...prev, customTech: val };
-        default:
-          return prev;
-      }
-    });
-  };
-
-  // Navigation handlers
   const handleContinue = () => {
-    if (!canContinue) return;
-
-    if (wizardState.currentStep < 6) {
-      const nextStep = wizardState.currentStep + 1;
-      setWizardState((prev) => ({
-        ...prev,
-        currentStep: nextStep,
-        highestStepReached: Math.max(prev.highestStepReached, nextStep),
-      }));
-    } else {
-      setWizardState((prev) => ({
-        ...prev,
-        isReviewMode: true,
-      }));
-    }
+    if (!canContinue || wizardState.currentStep >= 6) return;
+    const nextStep = wizardState.currentStep + 1;
+    setWizardState((prev) => ({
+      ...prev,
+      currentStep: nextStep,
+      highestStepReached: Math.max(prev.highestStepReached, nextStep),
+    }));
   };
 
   const handleBack = () => {
-    if (wizardState.isReviewMode) {
-      setWizardState((prev) => ({
-        ...prev,
-        isReviewMode: false,
-        currentStep: 6,
-      }));
-      return;
-    }
-
     if (wizardState.currentStep > 1) {
       setWizardState((prev) => ({
         ...prev,
@@ -187,12 +120,10 @@ export const HowWeWork: React.FC = () => {
       setWizardState((prev) => ({
         ...prev,
         currentStep: targetStep,
-        isReviewMode: false,
       }));
     }
   };
 
-  // Contact field change handler
   const handleContactChange = (field: keyof ContactDetails, value: string) => {
     setWizardState((prev) => ({
       ...prev,
@@ -207,7 +138,6 @@ export const HowWeWork: React.FC = () => {
     if (submitError) setSubmitError(null);
   };
 
-  // Validate contact fields before API submission
   const validateContact = (): boolean => {
     const { fullName, email, phone, companyName } = wizardState.contact;
     const errs: ContactErrors = {};
@@ -230,7 +160,6 @@ export const HowWeWork: React.FC = () => {
     return Object.keys(errs).length === 0;
   };
 
-  // Submit Project Brief to Webkorps Contact API
   const handleSubmitBrief = async (e: React.FormEvent) => {
     e.preventDefault();
     if (isSubmitting) return;
@@ -251,16 +180,10 @@ export const HowWeWork: React.FC = () => {
           message: wizardState.contact.message.trim(),
           brief: {
             productType: wizardState.productType,
-            ideaDescription: wizardState.ideaDescription.trim(),
             capabilities: wizardState.capabilities,
-            planNotes: wizardState.planNotes.trim(),
             designDirection: wizardState.designDirection,
-            designPreferences: wizardState.designPreferences,
-            designNotes: wizardState.designNotes.trim(),
             techCapabilities: wizardState.techCapabilities,
-            customTech: wizardState.customTech.trim(),
             qualityPriorities: wizardState.qualityPriorities,
-            postLaunchSupport: wizardState.postLaunchSupport,
           },
         }),
       });
@@ -273,7 +196,7 @@ export const HowWeWork: React.FC = () => {
         return;
       }
 
-      setWizardState((prev) => ({ ...prev, isSubmitted: true, isReviewMode: false }));
+      setWizardState((prev) => ({ ...prev, isSubmitted: true }));
       setShowModal(true);
     } catch {
       setSubmitError('Network error while submitting your project brief. Please try again.');
@@ -301,7 +224,7 @@ export const HowWeWork: React.FC = () => {
     }
   };
 
-  const progressWidth = wizardState.isReviewMode
+  const progressWidth = wizardState.isSubmitted
     ? 100
     : Math.min(100, ((wizardState.currentStep - 1) / (STEPS_CONFIG.length - 1)) * 78 + 22);
 
@@ -324,7 +247,6 @@ export const HowWeWork: React.FC = () => {
           role="tablist"
           aria-label="How We Work Progress Steps"
         >
-          {/* Smooth Fade Progress Gradient Fill */}
           <div
             className="wk-how-we-work__tracker-progress-bg"
             style={{ width: `${progressWidth}%` }}
@@ -333,10 +255,8 @@ export const HowWeWork: React.FC = () => {
 
           <div className="wk-how-we-work__tracker-track">
             {STEPS_CONFIG.map((s) => {
-              const isCompleted =
-                (s.step < wizardState.currentStep && isStepValid(s.step)) ||
-                (wizardState.isReviewMode && isStepValid(s.step));
-              const isActive = s.step === wizardState.currentStep && !wizardState.isReviewMode;
+              const isCompleted = s.step < wizardState.currentStep && isStepValid(s.step);
+              const isActive = s.step === wizardState.currentStep;
               const isClickable = s.step <= wizardState.highestStepReached;
 
               return (
@@ -369,9 +289,10 @@ export const HowWeWork: React.FC = () => {
 
         {/* Master Two-Column Wizard Area */}
         <div className="wk-how-we-work__wizard-grid">
-          {/* Left Column: Six-Step Interactive Controls */}
+          {/* Left Column: Steps 1-5 Options OR Step 6 Contact Form */}
           <div className="wk-how-we-work__controls-col">
-            <div className="wk-how-we-work__step-panel" key={wizardState.currentStep}>
+            {wizardState.currentStep < 6 ? (
+              <div className="wk-how-we-work__step-panel" key={wizardState.currentStep}>
                 <div className="wk-how-we-work__badge">{activeStepConfig.badge}</div>
                 <h3 className="wk-how-we-work__step-title">{activeStepConfig.title}</h3>
                 <p className="wk-how-we-work__step-desc">{activeStepConfig.description}</p>
@@ -379,10 +300,9 @@ export const HowWeWork: React.FC = () => {
                   {activeStepConfig.selectionHint}
                 </span>
 
-                {/* Options Grid */}
                 <div
                   className={`wk-how-we-work__options-list ${
-                    activeStepConfig.selectionMode === 'multiple' ? 'is-multi' : ''
+                    activeStepConfig.options.length >= 6 ? 'is-multi' : ''
                   }`}
                   role={activeStepConfig.selectionMode === 'multiple' ? 'group' : 'radiogroup'}
                   aria-label={activeStepConfig.title}
@@ -410,57 +330,6 @@ export const HowWeWork: React.FC = () => {
                   })}
                 </div>
 
-                {/* Secondary Design Preferences (Step 3) */}
-                {activeStepConfig.secondaryOptions && (
-                  <div className="wk-how-we-work__secondary-group">
-                    <span className="wk-how-we-work__input-label">
-                      {activeStepConfig.secondaryLabel}
-                    </span>
-                    <div
-                      className="wk-how-we-work__pref-chips"
-                      role="group"
-                      aria-label={activeStepConfig.secondaryLabel}
-                    >
-                      {activeStepConfig.secondaryOptions.map((pref) => {
-                        const active = wizardState.designPreferences.includes(pref);
-                        return (
-                          <button
-                            key={pref}
-                            type="button"
-                            aria-pressed={active}
-                            onClick={() => handleToggleDesignPref(pref)}
-                            className={`wk-how-we-work__pref-btn ${active ? 'is-selected' : ''}`}
-                          >
-                            {active ? '✓ ' : '+ '}
-                            {pref}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-                )}
-
-                {/* Contextual Input Field (Steps 1-4) */}
-                {activeStepConfig.inputLabel && (
-                  <div className="wk-how-we-work__contextual-field">
-                    <label
-                      htmlFor={`hww-step-input-${activeStepConfig.step}`}
-                      className="wk-how-we-work__input-label"
-                    >
-                      {activeStepConfig.inputLabel}
-                    </label>
-                    <textarea
-                      id={`hww-step-input-${activeStepConfig.step}`}
-                      rows={2}
-                      value={getStepTextValue()}
-                      onChange={(e) => handleStepTextChange(e.target.value)}
-                      placeholder={activeStepConfig.inputPlaceholder}
-                      className="wk-how-we-work__textarea"
-                    />
-                  </div>
-                )}
-
-                {/* Navigation Actions */}
                 <div className="wk-how-we-work__nav-actions">
                   {wizardState.currentStep > 1 && (
                     <button
@@ -478,196 +347,163 @@ export const HowWeWork: React.FC = () => {
                     onClick={handleContinue}
                     className="wk-how-we-work__continue-btn"
                   >
-                    <span>
-                      {wizardState.currentStep === 6
-                        ? 'Review My Project Brief'
-                        : 'Continue'}
-                    </span>
+                    <span>Continue</span>
                     <span className="wk-how-we-work__btn-arrow" aria-hidden="true">
                       →
                     </span>
                   </button>
                 </div>
               </div>
+            ) : (
+              /* Step 6 — Deliver: Inline Contact Form */
+              <form
+                className="wk-how-we-work__step-panel"
+                onSubmit={handleSubmitBrief}
+                noValidate
+              >
+                <div className="wk-how-we-work__badge">{activeStepConfig.badge}</div>
+                <h3 className="wk-how-we-work__step-title">{activeStepConfig.title}</h3>
+                <p className="wk-how-we-work__step-desc">{activeStepConfig.description}</p>
+
+                <div className="wk-how-we-work__contact-grid">
+                  <div className="wk-how-we-work__field">
+                    <label htmlFor="hww-full-name" className="wk-how-we-work__input-label">
+                      Full Name <span className="wk-how-we-work__req">*</span>
+                    </label>
+                    <input
+                      id="hww-full-name"
+                      type="text"
+                      required
+                      value={wizardState.contact.fullName}
+                      onChange={(e) => handleContactChange('fullName', e.target.value)}
+                      placeholder="John Doe"
+                      className={`wk-how-we-work__input ${
+                        contactErrors.fullName ? 'has-error' : ''
+                      }`}
+                    />
+                    {contactErrors.fullName && (
+                      <span className="wk-how-we-work__error-text">{contactErrors.fullName}</span>
+                    )}
+                  </div>
+
+                  <div className="wk-how-we-work__field">
+                    <label htmlFor="hww-email" className="wk-how-we-work__input-label">
+                      Business Email <span className="wk-how-we-work__req">*</span>
+                    </label>
+                    <input
+                      id="hww-email"
+                      type="email"
+                      required
+                      value={wizardState.contact.email}
+                      onChange={(e) => handleContactChange('email', e.target.value)}
+                      placeholder="john@company.com"
+                      className={`wk-how-we-work__input ${contactErrors.email ? 'has-error' : ''}`}
+                    />
+                    {contactErrors.email && (
+                      <span className="wk-how-we-work__error-text">{contactErrors.email}</span>
+                    )}
+                  </div>
+
+                  <div className="wk-how-we-work__field">
+                    <label htmlFor="hww-phone" className="wk-how-we-work__input-label">
+                      Phone Number <span className="wk-how-we-work__req">*</span>
+                    </label>
+                    <input
+                      id="hww-phone"
+                      type="tel"
+                      required
+                      value={wizardState.contact.phone}
+                      onChange={(e) => handleContactChange('phone', e.target.value)}
+                      placeholder="+1 (555) 000-0000"
+                      className={`wk-how-we-work__input ${contactErrors.phone ? 'has-error' : ''}`}
+                    />
+                    {contactErrors.phone && (
+                      <span className="wk-how-we-work__error-text">{contactErrors.phone}</span>
+                    )}
+                  </div>
+
+                  <div className="wk-how-we-work__field">
+                    <label htmlFor="hww-company" className="wk-how-we-work__input-label">
+                      Company Name <span className="wk-how-we-work__req">*</span>
+                    </label>
+                    <input
+                      id="hww-company"
+                      type="text"
+                      required
+                      value={wizardState.contact.companyName}
+                      onChange={(e) => handleContactChange('companyName', e.target.value)}
+                      placeholder="Acme Corp"
+                      className={`wk-how-we-work__input ${
+                        contactErrors.companyName ? 'has-error' : ''
+                      }`}
+                    />
+                    {contactErrors.companyName && (
+                      <span className="wk-how-we-work__error-text">
+                        {contactErrors.companyName}
+                      </span>
+                    )}
+                  </div>
+                </div>
+
+                <div className="wk-how-we-work__contextual-field">
+                  <label htmlFor="hww-final-message" className="wk-how-we-work__input-label">
+                    Additional Notes or Message (optional)
+                  </label>
+                  <textarea
+                    id="hww-final-message"
+                    rows={2}
+                    value={wizardState.contact.message}
+                    onChange={(e) => handleContactChange('message', e.target.value)}
+                    placeholder="Share your target timeline, budget range, or any other context..."
+                    className="wk-how-we-work__textarea"
+                  />
+                </div>
+
+                {submitError && (
+                  <div className="wk-how-we-work__submit-error" role="alert">
+                    {submitError}
+                  </div>
+                )}
+
+                <div className="wk-how-we-work__nav-actions">
+                  <button
+                    type="button"
+                    onClick={handleBack}
+                    disabled={isSubmitting}
+                    className="wk-how-we-work__back-btn"
+                  >
+                    ← Back
+                  </button>
+
+                  <button
+                    type="submit"
+                    disabled={isSubmitting}
+                    className="wk-how-we-work__continue-btn"
+                  >
+                    {isSubmitting ? (
+                      <span>Submitting Brief...</span>
+                    ) : (
+                      <>
+                        <span>Submit My Project Brief</span>
+                        <span className="wk-how-we-work__btn-arrow" aria-hidden="true">
+                          →
+                        </span>
+                      </>
+                    )}
+                  </button>
+                </div>
+              </form>
+            )}
           </div>
 
-          {/* Right Column: Art-Directed Interactive Step Visual */}
+          {/* Right Column: Live Evolving Product UI & Interactive Step 6 Prototype */}
           <div className="wk-how-we-work__preview-col">
             <HowWeWorkPreview state={wizardState} />
           </div>
         </div>
       </div>
 
-      {/* Review & Contact Submission Popup Modal */}
-      {wizardState.isReviewMode && (
-        <div
-          className="wk-hww-modal-backdrop"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="hww-review-modal-title"
-        >
-          <div className="wk-hww-modal wk-hww-modal--review">
-            <div className="wk-hww-modal__top">
-              <div className="wk-how-we-work__badge" style={{ marginBottom: 0 }}>
-                Final Review &amp; Submit
-              </div>
-              <button
-                type="button"
-                onClick={handleBack}
-                className="wk-hww-modal__close"
-                aria-label="Close review modal"
-              >
-                ×
-              </button>
-            </div>
-
-            <form
-              className="wk-how-we-work__review-panel"
-              onSubmit={handleSubmitBrief}
-              noValidate
-            >
-              <h3 id="hww-review-modal-title" className="wk-how-we-work__step-title">
-                Share Your Project Brief
-              </h3>
-              <p className="wk-how-we-work__step-desc">
-                Enter your contact details below and our specialists will connect with you to
-                discuss your requirements.
-              </p>
-
-              {/* Contact Details Grid */}
-              <div className="wk-how-we-work__contact-grid">
-                <div className="wk-how-we-work__field">
-                  <label htmlFor="hww-full-name" className="wk-how-we-work__input-label">
-                    Full Name <span className="wk-how-we-work__req">*</span>
-                  </label>
-                  <input
-                    id="hww-full-name"
-                    type="text"
-                    required
-                    value={wizardState.contact.fullName}
-                    onChange={(e) => handleContactChange('fullName', e.target.value)}
-                    placeholder="John Doe"
-                    className={`wk-how-we-work__input ${
-                      contactErrors.fullName ? 'has-error' : ''
-                    }`}
-                  />
-                  {contactErrors.fullName && (
-                    <span className="wk-how-we-work__error-text">{contactErrors.fullName}</span>
-                  )}
-                </div>
-
-                <div className="wk-how-we-work__field">
-                  <label htmlFor="hww-email" className="wk-how-we-work__input-label">
-                    Business Email <span className="wk-how-we-work__req">*</span>
-                  </label>
-                  <input
-                    id="hww-email"
-                    type="email"
-                    required
-                    value={wizardState.contact.email}
-                    onChange={(e) => handleContactChange('email', e.target.value)}
-                    placeholder="john@company.com"
-                    className={`wk-how-we-work__input ${contactErrors.email ? 'has-error' : ''}`}
-                  />
-                  {contactErrors.email && (
-                    <span className="wk-how-we-work__error-text">{contactErrors.email}</span>
-                  )}
-                </div>
-
-                <div className="wk-how-we-work__field">
-                  <label htmlFor="hww-phone" className="wk-how-we-work__input-label">
-                    Phone Number <span className="wk-how-we-work__req">*</span>
-                  </label>
-                  <input
-                    id="hww-phone"
-                    type="tel"
-                    required
-                    value={wizardState.contact.phone}
-                    onChange={(e) => handleContactChange('phone', e.target.value)}
-                    placeholder="+1 (555) 000-0000"
-                    className={`wk-how-we-work__input ${contactErrors.phone ? 'has-error' : ''}`}
-                  />
-                  {contactErrors.phone && (
-                    <span className="wk-how-we-work__error-text">{contactErrors.phone}</span>
-                  )}
-                </div>
-
-                <div className="wk-how-we-work__field">
-                  <label htmlFor="hww-company" className="wk-how-we-work__input-label">
-                    Company Name <span className="wk-how-we-work__req">*</span>
-                  </label>
-                  <input
-                    id="hww-company"
-                    type="text"
-                    required
-                    value={wizardState.contact.companyName}
-                    onChange={(e) => handleContactChange('companyName', e.target.value)}
-                    placeholder="Acme Corp"
-                    className={`wk-how-we-work__input ${
-                      contactErrors.companyName ? 'has-error' : ''
-                    }`}
-                  />
-                  {contactErrors.companyName && (
-                    <span className="wk-how-we-work__error-text">
-                      {contactErrors.companyName}
-                    </span>
-                  )}
-                </div>
-              </div>
-
-              <div className="wk-how-we-work__contextual-field">
-                <label htmlFor="hww-final-message" className="wk-how-we-work__input-label">
-                  Additional Notes or Message (optional)
-                </label>
-                <textarea
-                  id="hww-final-message"
-                  rows={2}
-                  value={wizardState.contact.message}
-                  onChange={(e) => handleContactChange('message', e.target.value)}
-                  placeholder="Share your target timeline, budget range, or any other context..."
-                  className="wk-how-we-work__textarea"
-                />
-              </div>
-
-              {submitError && (
-                <div className="wk-how-we-work__submit-error" role="alert">
-                  {submitError}
-                </div>
-              )}
-
-              <div className="wk-how-we-work__nav-actions">
-                <button
-                  type="button"
-                  onClick={handleBack}
-                  disabled={isSubmitting}
-                  className="wk-how-we-work__back-btn"
-                >
-                  ← Back
-                </button>
-
-                <button
-                  type="submit"
-                  disabled={isSubmitting}
-                  className="wk-how-we-work__continue-btn"
-                >
-                  {isSubmitting ? (
-                    <span>Submitting Brief...</span>
-                  ) : (
-                    <>
-                      <span>Submit My Project Brief</span>
-                      <span className="wk-how-we-work__btn-arrow" aria-hidden="true">
-                        →
-                      </span>
-                    </>
-                  )}
-                </button>
-              </div>
-            </form>
-          </div>
-        </div>
-      )}
-
-      {/* Confirmation Modal */}
+      {/* Confirmation Popup Modal */}
       {showModal && (
         <div
           className="wk-hww-modal-backdrop"
@@ -726,16 +562,6 @@ export const HowWeWork: React.FC = () => {
                 className="wk-how-we-work__continue-btn"
               >
                 Back to Website
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setShowModal(false);
-                  setWizardState((prev) => ({ ...prev, isReviewMode: true }));
-                }}
-                className="wk-how-we-work__back-btn"
-              >
-                Review My Project Brief
               </button>
             </div>
           </div>

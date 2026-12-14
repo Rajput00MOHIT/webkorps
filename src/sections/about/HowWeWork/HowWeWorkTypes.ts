@@ -9,31 +9,24 @@ export interface ContactDetails {
 export interface WizardState {
   currentStep: number;
   highestStepReached: number;
-  isReviewMode: boolean;
   isSubmitted: boolean;
 
-  // Step 1 — Understand (Single selection + optional input)
+  // Step 1 — Understand (Single selection)
   productType: string | null;
-  ideaDescription: string;
 
-  // Step 2 — Plan (Multiple selection + contextual input)
+  // Step 2 — Plan (Multiple selection)
   capabilities: string[];
-  planNotes: string;
 
-  // Step 3 — Design (Primary selection + optional secondary preferences + optional input)
+  // Step 3 — Design (Single selection)
   designDirection: string | null;
-  designPreferences: string[];
-  designNotes: string;
 
-  // Step 4 — Build (Multiple selection + optional custom tech input)
+  // Step 4 — Build (Multiple selection)
   techCapabilities: string[];
-  customTech: string;
 
   // Step 5 — Test (Multiple selection)
   qualityPriorities: string[];
 
-  // Step 6 — Deliver (Multiple selection + contact details)
-  postLaunchSupport: string[];
+  // Step 6 — Deliver (Contact details form)
   contact: ContactDetails;
 }
 
@@ -43,13 +36,9 @@ export interface StepDefinition {
   badge: string;
   title: string;
   description: string;
-  selectionMode: 'single' | 'multiple' | 'primary-plus';
+  selectionMode: 'single' | 'multiple' | 'form';
   selectionHint: string;
   options: string[];
-  secondaryOptions?: string[];
-  secondaryLabel?: string;
-  inputLabel?: string;
-  inputPlaceholder?: string;
 }
 
 export const STEPS_CONFIG: StepDefinition[] = [
@@ -69,10 +58,7 @@ export const STEPS_CONFIG: StepDefinition[] = [
       'Enterprise Software',
       'SaaS Platform',
       'E-commerce Platform',
-      'Custom Digital Solution',
     ],
-    inputLabel: 'Tell us a little about your idea (optional)',
-    inputPlaceholder: 'Briefly describe your vision, target users, or business problem...',
   },
   {
     step: 2,
@@ -92,10 +78,7 @@ export const STEPS_CONFIG: StepDefinition[] = [
       'Notifications',
       'Third-party Integrations',
       'AI Features',
-      'Custom Functionality',
     ],
-    inputLabel: 'Anything specific we should consider? (optional)',
-    inputPlaceholder: 'e.g., role-based access, multi-currency billing, compliance workflows...',
   },
   {
     step: 3,
@@ -103,9 +86,9 @@ export const STEPS_CONFIG: StepDefinition[] = [
     badge: 'Step 3 of 6 • Design',
     title: 'What experience should your product deliver?',
     description:
-      'Pick a primary design direction and any visual preferences that match your brand identity.',
-    selectionMode: 'primary-plus',
-    selectionHint: 'Choose a primary direction, plus optional preferences',
+      'Pick a primary design direction that matches your brand identity and user expectations.',
+    selectionMode: 'single',
+    selectionHint: 'Select one design direction',
     options: [
       'Minimal & Clean',
       'Modern & Interactive',
@@ -113,15 +96,6 @@ export const STEPS_CONFIG: StepDefinition[] = [
       'Premium & Enterprise',
       'Need Design Consultation',
     ],
-    secondaryLabel: 'Optional visual preferences',
-    secondaryOptions: [
-      'Design System & Tokens',
-      'Dark Mode Support',
-      'Micro-interactions',
-      'Accessibility First',
-    ],
-    inputLabel: 'Design references or brand guidelines (optional)',
-    inputPlaceholder: 'Share reference links, brand colors, or aesthetic preferences...',
   },
   {
     step: 4,
@@ -142,8 +116,6 @@ export const STEPS_CONFIG: StepDefinition[] = [
       'Third-party Integrations',
       'AI & Machine Learning',
     ],
-    inputLabel: 'Any preferred technologies or existing stack? (optional)',
-    inputPlaceholder: 'e.g., Next.js, Node.js, Python, PostgreSQL, AWS, Salesforce...',
   },
   {
     step: 5,
@@ -168,38 +140,24 @@ export const STEPS_CONFIG: StepDefinition[] = [
     step: 6,
     label: 'Deliver',
     badge: 'Step 6 of 6 • Deliver',
-    title: 'How should we support your product after launch?',
+    title: 'Share Your Project Brief',
     description:
-      'Choose how you would like Webkorps to support, optimize, and evolve your product post-launch.',
-    selectionMode: 'multiple',
-    selectionHint: 'Select all that apply',
-    options: [
-      'Monitoring & Maintenance',
-      'Continuous Optimization',
-      'Feature Expansion',
-      'Scaling & Infrastructure',
-      'Technical Support',
-      'Not Sure Yet',
-    ],
+      'Enter your contact details below and our specialists will connect with you to bring your product to life.',
+    selectionMode: 'form',
+    selectionHint: 'Complete your details to submit',
+    options: [],
   },
 ];
 
 export const INITIAL_WIZARD_STATE: WizardState = {
   currentStep: 1,
   highestStepReached: 1,
-  isReviewMode: false,
   isSubmitted: false,
   productType: null,
-  ideaDescription: '',
   capabilities: [],
-  planNotes: '',
   designDirection: null,
-  designPreferences: [],
-  designNotes: '',
   techCapabilities: [],
-  customTech: '',
   qualityPriorities: [],
-  postLaunchSupport: [],
   contact: {
     fullName: '',
     email: '',

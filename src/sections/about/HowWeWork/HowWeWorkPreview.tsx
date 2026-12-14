@@ -1,20 +1,94 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import { WizardState, STEPS_CONFIG } from './HowWeWorkTypes';
 
 interface HowWeWorkPreviewProps {
   state: WizardState;
 }
 
-const STEP_CAPTIONS: Record<number, string> = {
-  1: 'Defining your product foundation, audience, and core business goal.',
-  2: 'Mapping essential capabilities and workflows into a clear product structure.',
-  3: 'Crafting intuitive interfaces, visual hierarchy, and brand-aligned UX.',
-  4: 'Engineering scalable frontend, backend, APIs, and cloud infrastructure.',
-  5: 'Validating performance, security, usability, and cross-device reliability.',
-  6: 'Launching smoothly and supporting continuous post-launch growth.',
-};
+/* Crisp 1.75px stroke inline SVG icons — no emojis */
+const IconBell = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+    <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+  </svg>
+);
+
+const IconCart = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <circle cx="9" cy="21" r="1" />
+    <circle cx="20" cy="21" r="1" />
+    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+  </svg>
+);
+
+const IconSpark = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+  </svg>
+);
+
+const IconCheck = () => (
+  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <polyline points="20 6 9 17 4 12" />
+  </svg>
+);
+
+const IconShield = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+  </svg>
+);
+
+const IconCard = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <rect x="2" y="5" width="20" height="14" rx="2" />
+    <line x1="2" y1="10" x2="22" y2="10" />
+  </svg>
+);
+
+const IconLink = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+  </svg>
+);
+
+const IconHome = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+  </svg>
+);
+
+const IconChart = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <line x1="18" y1="20" x2="18" y2="10" />
+    <line x1="12" y1="20" x2="12" y2="4" />
+    <line x1="6" y1="20" x2="6" y2="14" />
+  </svg>
+);
+
+const IconLayers = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <polygon points="12 2 2 7 12 12 22 7 12 2" />
+    <polyline points="2 17 12 22 22 17" />
+    <polyline points="2 12 12 17 22 12" />
+  </svg>
+);
+
+const IconZap = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+  </svg>
+);
+
+const IconSmartphone = () => (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+    <line x1="12" y1="18" x2="12.01" y2="18" />
+  </svg>
+);
 
 export const HowWeWorkPreview: React.FC<HowWeWorkPreviewProps> = ({ state }) => {
   const {
@@ -24,480 +98,679 @@ export const HowWeWorkPreview: React.FC<HowWeWorkPreviewProps> = ({ state }) => 
     designDirection,
     techCapabilities,
     qualityPriorities,
-    postLaunchSupport,
   } = state;
 
+  const [protoTab, setProtoTab] = useState<'home' | 'analytics' | 'actions'>('home');
+  const [protoToast, setProtoToast] = useState<string | null>(null);
+  const [cartCount, setCartCount] = useState<number>(1);
+  const [aiReplyVisible, setAiReplyVisible] = useState<boolean>(false);
+
   const activeStep = STEPS_CONFIG[currentStep - 1] || STEPS_CONFIG[0];
+  const resolvedProduct = productType || 'Website';
+  const themeKey = (designDirection || 'Modern & Interactive')
+    .toLowerCase()
+    .replace(/[^a-z]+/g, '-');
 
-  const getCurrentSelectionText = (): string => {
-    switch (activeStep.step) {
-      case 1:
-        return productType || 'Select a product category on the left';
-      case 2:
-        return capabilities.length > 0
-          ? capabilities.join(' • ')
-          : 'Select capabilities on the left';
-      case 3:
-        return designDirection || 'Select a design direction on the left';
-      case 4:
-        return techCapabilities.length > 0
-          ? techCapabilities.join(' • ')
-          : 'Select technical layers on the left';
-      case 5:
-        return qualityPriorities.length > 0
-          ? qualityPriorities.join(' • ')
-          : 'Select quality priorities on the left';
-      case 6:
-        return postLaunchSupport.length > 0
-          ? postLaunchSupport.join(' • ')
-          : 'Select post-launch support on the left';
-      default:
-        return '';
-    }
+  const hasCap = (cap: string) => capabilities.includes(cap);
+
+  const triggerProtoAction = (msg: string) => {
+    setProtoToast(msg);
+    setTimeout(() => setProtoToast(null), 2600);
   };
 
-  const renderStepVector = () => {
-    switch (activeStep.step) {
-      /* STEP 1: Product Blueprint Vector */
-      case 1: {
-        const isMobile = productType === 'Mobile Application';
-        const isAI = productType === 'AI-Powered Product';
-        return (
-          <svg
-            key={`vec-1-${productType || 'none'}`}
-            viewBox="0 0 480 320"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            className="wk-hww-vector-svg"
-            aria-label="Product blueprint vector illustration"
-          >
-            <defs>
-              <pattern id="hww-grid-1" width="24" height="24" patternUnits="userSpaceOnUse">
-                <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="480" height="320" rx="16" fill="#F8FAFC" />
-            <rect width="480" height="320" rx="16" fill="url(#hww-grid-1)" />
+  /**
+   * Clean, unified capability modules rendered inside both Mobile and Desktop UIs.
+   */
+  const renderCapabilityModules = (interactive: boolean, compact = false) => {
+    const showKpis = hasCap('Dashboard') || hasCap('Reporting & Analytics');
+    const showModulesGrid =
+      hasCap('Admin Panel') ||
+      hasCap('Payment Integration') ||
+      hasCap('Third-party Integrations');
 
-            {isMobile ? (
-              <g>
-                <rect x="175" y="34" width="130" height="252" rx="22" fill="#FFFFFF" stroke="#0F172A" strokeWidth="3" />
-                <rect x="218" y="46" width="44" height="5" rx="2.5" fill="#CBD5E1" />
-                <rect x="191" y="66" width="98" height="64" rx="10" fill="#EAF4FE" stroke="#1887C9" strokeWidth="1.5" />
-                <circle cx="240" cy="98" r="14" fill="#1887C9" />
-                <rect x="191" y="144" width="44" height="44" rx="8" fill="#F1F5F9" stroke="#CBD5E1" />
-                <rect x="245" y="144" width="44" height="44" rx="8" fill="#F1F5F9" stroke="#CBD5E1" />
-                <rect x="191" y="200" width="98" height="44" rx="8" fill="#F1F5F9" stroke="#CBD5E1" />
-                <rect x="206" y="262" width="68" height="6" rx="3" fill="#0F172A" />
-              </g>
-            ) : isAI ? (
-              <g>
-                <line x1="120" y1="160" x2="240" y2="160" stroke="#1887C9" strokeWidth="2.5" strokeDasharray="5 5" />
-                <line x1="240" y1="160" x2="360" y2="100" stroke="#1887C9" strokeWidth="2.5" />
-                <line x1="240" y1="160" x2="360" y2="220" stroke="#1887C9" strokeWidth="2.5" />
-                <rect x="56" y="132" width="76" height="56" rx="12" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="2" />
-                <circle cx="94" cy="160" r="10" fill="#EAF4FE" stroke="#1887C9" strokeWidth="2" />
-                <circle cx="240" cy="160" r="46" fill="#0F172A" />
-                <circle cx="240" cy="160" r="32" fill="#1887C9" opacity="0.25" />
-                <path d="M240 138L246 154L262 160L246 166L240 182L234 166L218 160L234 154L240 138Z" fill="#FFFFFF" />
-                <rect x="348" y="74" width="76" height="52" rx="12" fill="#FFFFFF" stroke="#1887C9" strokeWidth="2" />
-                <rect x="348" y="194" width="76" height="52" rx="12" fill="#FFFFFF" stroke="#1887C9" strokeWidth="2" />
-                <rect x="364" y="94" width="44" height="10" rx="5" fill="#1887C9" />
-                <rect x="364" y="214" width="44" height="10" rx="5" fill="#0F172A" />
-              </g>
-            ) : (
-              <g>
-                <rect x="64" y="46" width="352" height="228" rx="16" fill="#FFFFFF" stroke={productType ? '#1887C9' : '#CBD5E1'} strokeWidth="2" />
-                <rect x="64" y="46" width="352" height="34" rx="16" fill="#F1F5F9" />
-                <circle cx="86" cy="63" r="4.5" fill="#CBD5E1" />
-                <circle cx="100" cy="63" r="4.5" fill="#CBD5E1" />
-                <circle cx="114" cy="63" r="4.5" fill="#CBD5E1" />
-                <rect x="86" y="96" width="180" height="72" rx="10" fill={productType ? '#EAF4FE' : '#F8FAFC'} stroke={productType ? '#1887C9' : '#CBD5E1'} strokeWidth="1.5" />
-                <rect x="102" y="114" width="108" height="10" rx="5" fill={productType ? '#0F172A' : '#CBD5E1'} />
-                <rect x="102" y="132" width="76" height="8" rx="4" fill="#94A3B8" />
-                <rect x="282" y="96" width="112" height="72" rx="10" fill="#F8FAFC" stroke="#E2E8F0" strokeWidth="1.5" />
-                <rect x="86" y="184" width="96" height="68" rx="10" fill="#F8FAFC" stroke="#E2E8F0" strokeWidth="1.5" />
-                <rect x="194" y="184" width="96" height="68" rx="10" fill="#F8FAFC" stroke="#E2E8F0" strokeWidth="1.5" />
-                <rect x="302" y="184" width="92" height="68" rx="10" fill={productType ? '#1887C9' : '#F8FAFC'} opacity={productType ? 0.14 : 1} stroke={productType ? '#1887C9' : '#E2E8F0'} strokeWidth="1.5" />
-              </g>
+    return (
+      <>
+        {showKpis && (
+          <div className="wk-proto-kpi-row">
+            <div className="wk-proto-kpi">
+              <span>Active Users</span>
+              <strong>14.8k</strong>
+            </div>
+            <div className="wk-proto-kpi">
+              <span>Conversion</span>
+              <strong>+34%</strong>
+            </div>
+            {hasCap('Reporting & Analytics') && !compact && (
+              <div className="wk-proto-kpi is-chart">
+                <span>Weekly Trend</span>
+                <div className="wk-proto-mini-bars" aria-hidden="true">
+                  <i style={{ height: '42%' }} />
+                  <i style={{ height: '68%' }} />
+                  <i style={{ height: '54%' }} />
+                  <i style={{ height: '92%' }} />
+                </div>
+              </div>
             )}
-          </svg>
-        );
-      }
+          </div>
+        )}
 
-      /* STEP 2: Modular Capability Nodes Vector */
-      case 2: {
-        const nodes = [
-          { x: 96, y: 78 },
-          { x: 240, y: 58 },
-          { x: 384, y: 78 },
-          { x: 76, y: 164 },
-          { x: 404, y: 164 },
-          { x: 96, y: 248 },
-          { x: 240, y: 266 },
-          { x: 384, y: 248 },
-        ];
-        const count = capabilities.length;
-        return (
-          <svg
-            key={`vec-2-${count}`}
-            viewBox="0 0 480 320"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            className="wk-hww-vector-svg"
-            aria-label="Modular capabilities vector diagram"
-          >
-            <rect width="480" height="320" rx="16" fill="#F8FAFC" />
-            {nodes.map((n, idx) => {
-              const active = idx < count;
-              return (
-                <g key={idx}>
-                  <line
-                    x1="240"
-                    y1="160"
-                    x2={n.x}
-                    y2={n.y}
-                    stroke={active ? '#1887C9' : '#E2E8F0'}
-                    strokeWidth={active ? '2.5' : '1.5'}
-                    strokeDasharray={active ? undefined : '4 4'}
-                  />
-                  <rect
-                    x={n.x - 30}
-                    y={n.y - 18}
-                    width="60"
-                    height="36"
-                    rx="10"
-                    fill={active ? '#EAF4FE' : '#FFFFFF'}
-                    stroke={active ? '#1887C9' : '#CBD5E1'}
-                    strokeWidth={active ? '2' : '1.5'}
-                  />
-                  <circle
-                    cx={n.x - 12}
-                    cy={n.y}
-                    r="5"
-                    fill={active ? '#1887C9' : '#CBD5E1'}
-                  />
-                  <rect
-                    x={n.x - 1}
-                    y={n.y - 4}
-                    width="20"
-                    height="8"
-                    rx="4"
-                    fill={active ? '#0F172A' : '#E2E8F0'}
-                  />
-                </g>
-              );
-            })}
-            <circle cx="240" cy="160" r="40" fill="#0F172A" />
-            <circle cx="240" cy="160" r="28" fill="#1887C9" />
-            <path d="M232 160H248M240 152V168" stroke="#FFFFFF" strokeWidth="3" strokeLinecap="round" />
-          </svg>
-        );
-      }
+        {hasCap('AI Features') && resolvedProduct !== 'AI-Powered Product' && (
+          <div className="wk-proto-ai-bar">
+            <span className="wk-proto-inline-icon">
+              <IconSpark /> Ask AI Copilot to summarize activity...
+            </span>
+            {interactive && (
+              <button
+                type="button"
+                className="wk-proto-mini-btn"
+                onClick={() => setAiReplyVisible((v) => !v)}
+              >
+                Run
+              </button>
+            )}
+          </div>
+        )}
 
-      /* STEP 3: Art Direction Vector */
-      case 3: {
-        const isBold = designDirection === 'Bold & Expressive';
-        const isMinimal = designDirection === 'Minimal & Clean';
-        const rx = isMinimal ? 6 : isBold ? 20 : 14;
-        return (
-          <svg
-            key={`vec-3-${designDirection || 'default'}`}
-            viewBox="0 0 480 320"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            className="wk-hww-vector-svg"
-            aria-label="Design direction vector illustration"
-          >
-            <rect width="480" height="320" rx="16" fill="#F8FAFC" />
-            {/* Main Artboard */}
-            <rect
-              x="54"
-              y="38"
-              width="372"
-              height="244"
-              rx={rx}
-              fill={isBold ? '#0F172A' : '#FFFFFF'}
-              stroke={designDirection ? '#1887C9' : '#CBD5E1'}
-              strokeWidth="2"
-            />
-            {/* Aa Specimen Block */}
-            <rect
-              x="78"
-              y="64"
-              width="96"
-              height="96"
-              rx={rx}
-              fill={isBold ? '#1887C9' : '#EAF4FE'}
-            />
-            <text
-              x="126"
-              y="124"
-              textAnchor="middle"
-              fill={isBold ? '#FFFFFF' : '#1887C9'}
-              fontSize="36"
-              fontWeight="800"
-              fontFamily="Plus Jakarta Sans, sans-serif"
-            >
-              Aa
-            </text>
-            {/* Swatch Circles */}
-            <circle cx="322" cy="84" r="12" fill="#0F172A" stroke="#CBD5E1" />
-            <circle cx="354" cy="84" r="12" fill="#1887C9" />
-            <circle cx="386" cy="84" r="12" fill="#38BDF8" />
-            {/* Layout Lines */}
-            <rect x="194" y="72" width="96" height="12" rx="6" fill={isBold ? '#FFFFFF' : '#0F172A'} />
-            <rect x="194" y="96" width="140" height="8" rx="4" fill="#94A3B8" />
-            <rect x="194" y="114" width="110" height="8" rx="4" fill="#CBD5E1" />
-            {/* Component Preview */}
-            <rect
-              x="78"
-              y="180"
-              width="154"
-              height="78"
-              rx={rx}
-              fill={isBold ? '#1E293B' : '#F8FAFC'}
-              stroke={isBold ? '#334155' : '#E2E8F0'}
-            />
-            <rect
-              x="248"
-              y="180"
-              width="154"
-              height="78"
-              rx={rx}
-              fill={isBold ? '#1E293B' : '#F8FAFC'}
-              stroke={isBold ? '#334155' : '#E2E8F0'}
-            />
-            <rect x="96" y="200" width="72" height="10" rx="5" fill="#1887C9" />
-            <rect x="96" y="220" width="112" height="8" rx="4" fill="#94A3B8" />
-            <rect x="266" y="206" width="118" height="28" rx={rx} fill="#1887C9" />
-          </svg>
-        );
-      }
+        {aiReplyVisible && interactive && (
+          <div className="wk-proto-ai-reply">
+            <IconCheck /> Workflows and conversion metrics are running within target SLA.
+          </div>
+        )}
 
-      /* STEP 4: Layered Technical Architecture Vector */
-      case 4: {
-        const layers = [
-          { y: 46, active: techCapabilities.some((t) => t.includes('Frontend') || t.includes('Mobile')) },
-          { y: 108, active: techCapabilities.some((t) => t.includes('Backend') || t.includes('API')) },
-          { y: 170, active: techCapabilities.some((t) => t.includes('AI') || t.includes('Third-party')) },
-          { y: 232, active: techCapabilities.some((t) => t.includes('Database') || t.includes('Cloud')) },
-        ];
-        return (
-          <svg
-            key={`vec-4-${techCapabilities.length}`}
-            viewBox="0 0 480 320"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            className="wk-hww-vector-svg"
-            aria-label="Layered technical architecture vector diagram"
-          >
-            <rect width="480" height="320" rx="16" fill="#F8FAFC" />
-            {layers.map((layer, idx) => (
-              <g key={idx}>
-                {idx < layers.length - 1 && (
-                  <line
-                    x1="240"
-                    y1={layer.y + 42}
-                    x2="240"
-                    y2={layer.y + 62}
-                    stroke={layer.active ? '#1887C9' : '#CBD5E1'}
-                    strokeWidth="2.5"
-                  />
-                )}
-                <rect
-                  x="84"
-                  y={layer.y}
-                  width="312"
-                  height="42"
-                  rx="12"
-                  fill={layer.active ? '#EAF4FE' : '#FFFFFF'}
-                  stroke={layer.active ? '#1887C9' : '#CBD5E1'}
-                  strokeWidth={layer.active ? '2' : '1.5'}
-                />
-                <circle
-                  cx="112"
-                  cy={layer.y + 21}
-                  r="8"
-                  fill={layer.active ? '#1887C9' : '#E2E8F0'}
-                />
-                <rect
-                  x="132"
-                  y={layer.y + 16}
-                  width="120"
-                  height="10"
-                  rx="5"
-                  fill={layer.active ? '#0F172A' : '#CBD5E1'}
-                />
-                <rect
-                  x="320"
-                  y={layer.y + 16}
-                  width="54"
-                  height="10"
-                  rx="5"
-                  fill={layer.active ? '#1887C9' : '#E2E8F0'}
-                />
-              </g>
-            ))}
-          </svg>
-        );
-      }
+        {showModulesGrid && (
+          <div className={`wk-proto-mod-grid ${compact ? 'is-compact' : ''}`}>
+            {hasCap('Admin Panel') && !compact && (
+              <div className="wk-proto-mod-card">
+                <div className="wk-proto-mod-card__top">
+                  <IconShield />
+                  <span>Admin Console</span>
+                </div>
+                <small>Role-based permissions active</small>
+              </div>
+            )}
 
-      /* STEP 5: Quality Assurance Shield Vector */
-      case 5: {
-        const count = qualityPriorities.length;
-        const checkpoints = [
-          { x: 92, y: 84 },
-          { x: 388, y: 84 },
-          { x: 76, y: 164 },
-          { x: 404, y: 164 },
-          { x: 92, y: 242 },
-          { x: 388, y: 242 },
-        ];
-        return (
-          <svg
-            key={`vec-5-${count}`}
-            viewBox="0 0 480 320"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            className="wk-hww-vector-svg"
-            aria-label="Quality assurance shield vector illustration"
-          >
-            <rect width="480" height="320" rx="16" fill="#F8FAFC" />
-            <circle cx="240" cy="160" r="108" stroke="#E2E8F0" strokeWidth="1.5" strokeDasharray="6 6" />
-            {checkpoints.map((pt, idx) => {
-              const active = idx < count;
-              return (
-                <g key={idx}>
-                  <line
-                    x1="240"
-                    y1="160"
-                    x2={pt.x}
-                    y2={pt.y}
-                    stroke={active ? '#1887C9' : '#E2E8F0'}
-                    strokeWidth="2"
-                  />
-                  <circle
-                    cx={pt.x}
-                    cy={pt.y}
-                    r="16"
-                    fill={active ? '#1887C9' : '#FFFFFF'}
-                    stroke={active ? '#1887C9' : '#CBD5E1'}
-                    strokeWidth="2"
-                  />
-                  <path
-                    d={`M${pt.x - 5} ${pt.y}L${pt.x - 1} ${pt.y + 4}L${pt.x + 6} ${pt.y - 4}`}
-                    stroke={active ? '#FFFFFF' : '#CBD5E1'}
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </g>
-              );
-            })}
-            <path
-              d="M240 82L302 106V158C302 199 275 232 240 244C205 232 178 199 178 158V106L240 82Z"
-              fill="#FFFFFF"
-              stroke="#1887C9"
-              strokeWidth="3"
-            />
-            <path
-              d="M240 98L286 116V156C286 188 266 214 240 224C214 214 194 188 194 156V116L240 98Z"
-              fill="#EAF4FE"
-            />
-            <path
-              d="M222 160L235 173L260 146"
-              stroke="#1887C9"
-              strokeWidth="4.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-        );
-      }
+            {hasCap('Payment Integration') && (
+              <div className="wk-proto-mod-card is-action">
+                <div className="wk-proto-mod-card__top">
+                  <IconCard />
+                  <span>{compact ? 'Pro • $29/mo' : 'Billing & Checkout'}</span>
+                </div>
+                <button
+                  type="button"
+                  className="wk-proto-mini-btn"
+                  onClick={() => interactive && triggerProtoAction('Checkout flow verified')}
+                >
+                  {compact ? 'Pay' : 'Test Pay'}
+                </button>
+              </div>
+            )}
 
-      /* STEP 6: Launch & Growth Trajectory Vector */
-      case 6:
-      default: {
-        const count = postLaunchSupport.length;
-        const milestones = [
-          { x: 96, y: 236 },
-          { x: 192, y: 190 },
-          { x: 288, y: 136 },
-          { x: 384, y: 74 },
-        ];
+            {hasCap('Third-party Integrations') && !compact && (
+              <div className="wk-proto-mod-card">
+                <div className="wk-proto-mod-card__top">
+                  <IconLink />
+                  <span>Connected APIs</span>
+                </div>
+                <small>CRM • ERP • Webhooks</small>
+              </div>
+            )}
+          </div>
+        )}
+      </>
+    );
+  };
+
+  /**
+   * Distinct, realistic product screen for each of the 6 Step 1 categories.
+   */
+  const renderPrimaryProductBody = (interactive: boolean) => {
+    switch (resolvedProduct) {
+      case 'Website':
         return (
-          <svg
-            key={`vec-6-${count}`}
-            viewBox="0 0 480 320"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            className="wk-hww-vector-svg"
-            aria-label="Product launch and post-launch growth vector illustration"
-          >
-            <rect width="480" height="320" rx="16" fill="#F8FAFC" />
-            <line x1="64" y1="262" x2="416" y2="262" stroke="#E2E8F0" strokeWidth="2" />
-            <path
-              d="M96 236 C 160 220, 240 164, 384 74"
-              stroke="#1887C9"
-              strokeWidth="3.5"
-              strokeLinecap="round"
-            />
-            <path
-              d="M366 74 H384 V92"
-              stroke="#1887C9"
-              strokeWidth="3.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-            {milestones.map((m, idx) => {
-              const active = idx < Math.max(1, count);
-              return (
-                <g key={idx}>
-                  <line
-                    x1={m.x}
-                    y1={m.y}
-                    x2={m.x}
-                    y2="262"
-                    stroke="#CBD5E1"
-                    strokeWidth="1.5"
-                    strokeDasharray="4 4"
-                  />
-                  <circle
-                    cx={m.x}
-                    cy={m.y}
-                    r="14"
-                    fill={active ? '#1887C9' : '#FFFFFF'}
-                    stroke="#1887C9"
-                    strokeWidth="2.5"
-                  />
-                  <circle cx={m.x} cy={m.y} r="5" fill={active ? '#FFFFFF' : '#1887C9'} />
-                </g>
-              );
-            })}
-          </svg>
+          <>
+            <div className="wk-proto-web-hero">
+              <div className="wk-proto-web-hero__copy">
+                <span className="wk-proto-kicker">{designDirection || 'Brand & Marketing'}</span>
+                <strong>Modern Web Experience Built to Convert</strong>
+                <p>Fast, accessible pages engineered around your customer journey.</p>
+                <button
+                  type="button"
+                  className="wk-proto-btn"
+                  onClick={() => interactive && triggerProtoAction('Hero CTA clicked')}
+                >
+                  Book a Demo →
+                </button>
+              </div>
+              <div className="wk-proto-web-hero__metrics">
+                <div className="wk-proto-metric-tile">
+                  <span>Page Speed</span>
+                  <strong>99 / 100</strong>
+                </div>
+                <div className="wk-proto-metric-tile">
+                  <span>Load Time</span>
+                  <strong>0.7s LCP</strong>
+                </div>
+              </div>
+            </div>
+            <div className="wk-proto-web-features">
+              <div>
+                <span className="wk-proto-feat-icon"><IconZap /></span>
+                <strong>Fast Load</strong>
+                <span>Core Web Vitals</span>
+              </div>
+              <div>
+                <span className="wk-proto-feat-icon"><IconSmartphone /></span>
+                <strong>Responsive</strong>
+                <span>Every Screen Size</span>
+              </div>
+              <div>
+                <span className="wk-proto-feat-icon"><IconLayers /></span>
+                <strong>Scalable CMS</strong>
+                <span>Instant Publishing</span>
+              </div>
+            </div>
+          </>
         );
-      }
+
+      case 'AI-Powered Product':
+        return (
+          <div className="wk-proto-ai-workspace">
+            <div className="wk-proto-hero-card">
+              <div className="wk-proto-hero-head">
+                <span className="wk-proto-kicker">AI Copilot Studio</span>
+                <span className="wk-proto-pill-ok">Model Ready</span>
+              </div>
+              <strong>Autonomous Workflows &amp; Smart Insights</strong>
+              <p>Connect private company knowledge with real-time automated actions.</p>
+            </div>
+            <div className="wk-proto-ai-bar">
+              <span className="wk-proto-inline-icon">
+                <IconSpark /> Summarize Q4 pipeline &amp; flag blockers...
+              </span>
+              <button
+                type="button"
+                className="wk-proto-mini-btn"
+                onClick={() => {
+                  if (interactive) {
+                    setAiReplyVisible(true);
+                    triggerProtoAction('AI prompt executed');
+                  }
+                }}
+              >
+                Run AI
+              </button>
+            </div>
+            {(aiReplyVisible || interactive) && (
+              <div className="wk-proto-ai-reply">
+                <IconCheck /> 3 priority workflows automated • Avg response 780ms.
+              </div>
+            )}
+          </div>
+        );
+
+      case 'Enterprise Software':
+        return (
+          <>
+            <div className="wk-proto-ent-header">
+              <div>
+                <span className="wk-proto-kicker">Enterprise Operations</span>
+                <strong>Department Workflow &amp; Approval Console</strong>
+              </div>
+              <span className="wk-proto-pill-ok">SSO Enabled</span>
+            </div>
+            <div className="wk-proto-ent-table">
+              <div className="wk-proto-ent-row is-head">
+                <span>Workflow</span>
+                <span>Department</span>
+                <span>Status</span>
+              </div>
+              <div className="wk-proto-ent-row">
+                <span>Supply Dispatch Sync</span>
+                <span>Operations</span>
+                <span className="wk-proto-pill-ok">Active</span>
+              </div>
+              <div className="wk-proto-ent-row">
+                <span>Quarterly Audit Export</span>
+                <span>Finance</span>
+                <span className="wk-proto-pill-ok">Verified</span>
+              </div>
+            </div>
+          </>
+        );
+
+      case 'SaaS Platform':
+        return (
+          <>
+            <div className="wk-proto-hero-card">
+              <div className="wk-proto-hero-head">
+                <span className="wk-proto-kicker">Multi-Tenant SaaS</span>
+                <span className="wk-proto-pill-ok">99.98% Uptime</span>
+              </div>
+              <strong>Subscription Workspace &amp; Live Usage</strong>
+              <p>Manage workspaces, billing tiers, and real-time product adoption.</p>
+              {interactive && (
+                <button
+                  type="button"
+                  className="wk-proto-btn"
+                  onClick={() => triggerProtoAction('SaaS workspace action triggered')}
+                >
+                  Launch Workspace →
+                </button>
+              )}
+            </div>
+            <div className="wk-proto-saas-chart">
+              <div className="wk-proto-saas-chart__head">
+                <span>Monthly Active Workspaces</span>
+                <strong>+28.4%</strong>
+              </div>
+              <div className="wk-proto-bars wk-proto-bars--compact" aria-hidden="true">
+                <span style={{ height: '42%' }} />
+                <span style={{ height: '65%' }} />
+                <span style={{ height: '58%' }} />
+                <span style={{ height: '82%' }} />
+                <span style={{ height: '94%' }} />
+              </div>
+            </div>
+          </>
+        );
+
+      case 'E-commerce Platform':
+        return (
+          <div className="wk-proto-ecom">
+            <div className="wk-proto-ecom-grid">
+              <div className="wk-proto-ecom-card">
+                <div className="wk-proto-ecom-thumb">
+                  <span className="wk-proto-ecom-badge">Best Seller</span>
+                  <IconCart />
+                </div>
+                <strong>Minimalist Watch</strong>
+                <div className="wk-proto-ecom-meta">
+                  <span>$129.00</span>
+                  <small>4.9 ★</small>
+                </div>
+                <button
+                  type="button"
+                  className="wk-proto-mini-btn"
+                  onClick={() => {
+                    if (interactive) {
+                      setCartCount((c) => c + 1);
+                      triggerProtoAction('Added item to cart');
+                    }
+                  }}
+                >
+                  Add to Cart
+                </button>
+              </div>
+              <div className="wk-proto-ecom-card">
+                <div className="wk-proto-ecom-thumb is-alt">
+                  <span className="wk-proto-ecom-badge">Bundle</span>
+                  <IconLayers />
+                </div>
+                <strong>Studio Audio Kit</strong>
+                <div className="wk-proto-ecom-meta">
+                  <span>$249.00</span>
+                  <small>4.8 ★</small>
+                </div>
+                <button
+                  type="button"
+                  className="wk-proto-mini-btn"
+                  onClick={() => {
+                    if (interactive) {
+                      setCartCount((c) => c + 1);
+                      triggerProtoAction('Added bundle to cart');
+                    }
+                  }}
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        );
+
+      default:
+        return null;
     }
   };
+
+  const renderProductMockup = (interactive: boolean) => {
+    if (!productType && activeStep.step === 1) {
+      return (
+        <div className="wk-proto-empty">
+          <div className="wk-proto-empty__frame" aria-hidden="true">
+            <div className="wk-proto-empty__bar" />
+            <div className="wk-proto-empty__hero" />
+            <div className="wk-proto-empty__cols">
+              <span />
+              <span />
+              <span />
+            </div>
+          </div>
+          <p className="wk-proto-empty__text">
+            Select a product category on the left to preview its live UI.
+          </p>
+        </div>
+      );
+    }
+
+    if (resolvedProduct === 'Mobile Application') {
+      return (
+        <div className={`wk-proto-phone wk-proto-theme--${themeKey}`}>
+          <div className="wk-proto-phone__status">
+            <span>9:41</span>
+            <div className="wk-proto-phone__notch" />
+            <span>5G</span>
+          </div>
+
+          <div className="wk-proto-phone__header">
+            <span className="wk-proto-brand">Mobile App</span>
+            <div className="wk-proto-header-right">
+              {hasCap('Notifications') && (
+                <button
+                  type="button"
+                  className="wk-proto-icon-pill"
+                  onClick={() => interactive && triggerProtoAction('2 new push notifications')}
+                  aria-label="Notifications"
+                >
+                  <IconBell />
+                </button>
+              )}
+              {hasCap('User Authentication') && <span className="wk-proto-avatar">JD</span>}
+            </div>
+          </div>
+
+          <div className="wk-proto-phone__body">
+            {(!interactive || protoTab === 'home') && (
+              <>
+                <div className="wk-proto-hero-card">
+                  <span className="wk-proto-kicker">{designDirection || 'iOS & Android'}</span>
+                  <strong>Good morning, Alex</strong>
+                  <p>Real-time mobile workspace synced across devices.</p>
+                  {interactive && (
+                    <button
+                      type="button"
+                      className="wk-proto-btn"
+                      onClick={() => triggerProtoAction('Mobile action triggered')}
+                    >
+                      Quick Action
+                    </button>
+                  )}
+                </div>
+                {renderCapabilityModules(interactive, true)}
+              </>
+            )}
+
+            {interactive && protoTab === 'analytics' && (
+              <div className="wk-proto-analytics-card">
+                <strong>Live Mobile Metrics</strong>
+                <div className="wk-proto-bars">
+                  <span style={{ height: '42%' }} />
+                  <span style={{ height: '68%' }} />
+                  <span style={{ height: '55%' }} />
+                  <span style={{ height: '86%' }} />
+                  <span style={{ height: '94%' }} />
+                </div>
+              </div>
+            )}
+
+            {interactive && protoTab === 'actions' && (
+              <div className="wk-proto-list-card">
+                <strong>Active Modules</strong>
+                <div className="wk-proto-tag-wrap">
+                  {(capabilities.length > 0 ? capabilities : ['Core App']).map((c) => (
+                    <span key={c} className="wk-proto-chip">
+                      {c}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+
+          <div className="wk-proto-phone__tabs">
+            <button
+              type="button"
+              className={protoTab === 'home' ? 'is-active' : ''}
+              onClick={() => interactive && setProtoTab('home')}
+            >
+              <IconHome /> Home
+            </button>
+            <button
+              type="button"
+              className={protoTab === 'analytics' ? 'is-active' : ''}
+              onClick={() => interactive && setProtoTab('analytics')}
+            >
+              <IconChart /> Stats
+            </button>
+            <button
+              type="button"
+              className={protoTab === 'actions' ? 'is-active' : ''}
+              onClick={() => interactive && setProtoTab('actions')}
+            >
+              <IconLayers /> Stack
+            </button>
+          </div>
+        </div>
+      );
+    }
+
+    const showSidebar =
+      resolvedProduct === 'SaaS Platform' || resolvedProduct === 'Enterprise Software';
+
+    return (
+      <div className={`wk-proto-browser wk-proto-theme--${themeKey}`}>
+        <div className="wk-proto-browser__top">
+          <div className="wk-proto-browser__dots" aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </div>
+          <div className="wk-proto-browser__nav">
+            <span className="wk-proto-brand">{resolvedProduct}</span>
+            {interactive && (
+              <div className="wk-proto-nav-tabs">
+                <button
+                  type="button"
+                  className={protoTab === 'home' ? 'is-active' : ''}
+                  onClick={() => setProtoTab('home')}
+                >
+                  Overview
+                </button>
+                <button
+                  type="button"
+                  className={protoTab === 'analytics' ? 'is-active' : ''}
+                  onClick={() => setProtoTab('analytics')}
+                >
+                  Analytics
+                </button>
+                <button
+                  type="button"
+                  className={protoTab === 'actions' ? 'is-active' : ''}
+                  onClick={() => setProtoTab('actions')}
+                >
+                  Stack
+                </button>
+              </div>
+            )}
+          </div>
+          <div className="wk-proto-header-right">
+            {resolvedProduct === 'E-commerce Platform' && (
+              <button
+                type="button"
+                className="wk-proto-icon-pill"
+                onClick={() => interactive && triggerProtoAction(`Cart (${cartCount} items)`)}
+                aria-label="Cart"
+              >
+                <IconCart /> {cartCount}
+              </button>
+            )}
+            {hasCap('Notifications') && (
+              <button
+                type="button"
+                className="wk-proto-icon-pill"
+                onClick={() => interactive && triggerProtoAction('3 unread alerts')}
+                aria-label="Notifications"
+              >
+                <IconBell />
+              </button>
+            )}
+            {hasCap('User Authentication') ? (
+              <span className="wk-proto-avatar">JD</span>
+            ) : (
+              <span className="wk-proto-cta-sm">Get Started</span>
+            )}
+          </div>
+        </div>
+
+        <div className="wk-proto-browser__body">
+          {showSidebar && (
+            <aside className="wk-proto-sidebar" aria-hidden="true">
+              <span className="is-active">Overview</span>
+              {hasCap('Dashboard') && <span>Metrics</span>}
+              {hasCap('Admin Panel') && <span>Admin</span>}
+              {hasCap('Reporting & Analytics') && <span>Reports</span>}
+              {hasCap('Payment Integration') && <span>Billing</span>}
+              {hasCap('Third-party Integrations') && <span>Integrations</span>}
+            </aside>
+          )}
+
+          <div className="wk-proto-main">
+            {(!interactive || protoTab === 'home') && (
+              <>
+                {renderPrimaryProductBody(interactive)}
+                {renderCapabilityModules(interactive, false)}
+              </>
+            )}
+
+            {interactive && protoTab === 'analytics' && (
+              <div className="wk-proto-analytics-card">
+                <strong>Performance &amp; Reporting View</strong>
+                <div className="wk-proto-bars">
+                  <span style={{ height: '38%' }} />
+                  <span style={{ height: '64%' }} />
+                  <span style={{ height: '52%' }} />
+                  <span style={{ height: '80%' }} />
+                  <span style={{ height: '96%' }} />
+                </div>
+                <p className="wk-proto-sub">Interactive chart powered by your selected modules.</p>
+              </div>
+            )}
+
+            {interactive && protoTab === 'actions' && (
+              <div className="wk-proto-list-card">
+                <strong>Configured Architecture</strong>
+                <div className="wk-proto-tag-wrap">
+                  {capabilities.map((c) => (
+                    <span key={c} className="wk-proto-chip">
+                      <IconCheck /> {c}
+                    </span>
+                  ))}
+                  {techCapabilities.map((t) => (
+                    <span key={t} className="wk-proto-chip is-tech">
+                      {t}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    );
+  };
+
+  const renderBuildArchitecture = () => {
+    const layers = [
+      { label: 'Client Experience', items: ['Frontend Development', 'Mobile Development'] },
+      { label: 'Application & APIs', items: ['Backend Development', 'API Integration'] },
+      { label: 'AI & Integrations', items: ['AI & Machine Learning', 'Third-party Integrations'] },
+      { label: 'Data & Cloud', items: ['Database Architecture', 'Cloud Infrastructure'] },
+    ];
+
+    return (
+      <div className="wk-hww-arch-clean">
+        <div className="wk-hww-arch-clean__head">
+          <span>{resolvedProduct}</span>
+          <strong>System Architecture Layers</strong>
+        </div>
+        <div className="wk-hww-arch-clean__layers">
+          {layers.map((layer) => {
+            const activeItems = layer.items.filter((i) => techCapabilities.includes(i));
+            return (
+              <div
+                key={layer.label}
+                className={`wk-hww-arch-clean__row ${activeItems.length > 0 ? 'is-active' : ''}`}
+              >
+                <span className="wk-hww-arch-clean__label">{layer.label}</span>
+                <div className="wk-hww-arch-clean__pills">
+                  {layer.items.map((item) => (
+                    <span
+                      key={item}
+                      className={`wk-hww-arch-clean__pill ${
+                        techCapabilities.includes(item) ? 'is-selected' : ''
+                      }`}
+                    >
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    );
+  };
+
+  const renderTestPreview = () => (
+    <div className="wk-hww-qa-clean">
+      <div className="wk-hww-qa-clean__preview">{renderProductMockup(false)}</div>
+      <div className="wk-hww-qa-clean__checks">
+        <span className="wk-hww-qa-clean__heading">Validation Gates</span>
+        <div className="wk-hww-qa-clean__pills">
+          {qualityPriorities.length > 0 ? (
+            qualityPriorities.map((qa) => (
+              <span key={qa} className="wk-hww-qa-clean__pill">
+                <IconCheck /> {qa}
+              </span>
+            ))
+          ) : (
+            <span className="wk-hww-qa-clean__placeholder">
+              Select quality priorities on the left to add validation gates.
+            </span>
+          )}
+        </div>
+      </div>
+    </div>
+  );
 
   return (
     <div className="wk-how-preview" aria-live="polite">
       <div className="wk-hww-clean-card">
-        <div className="wk-hww-clean-card__visual-wrap">{renderStepVector()}</div>
-
-        <div className="wk-hww-clean-card__footer">
-          <div className="wk-hww-clean-card__meta">
-            <span className="wk-hww-clean-card__step-tag">
-              Step 0{activeStep.step} — {activeStep.label}
+        <div className="wk-hww-clean-card__top-meta">
+          <span className="wk-hww-clean-card__step-tag">
+            Step 0{activeStep.step} — {activeStep.label}
+            {activeStep.step === 6 ? ' • Interactive Prototype' : ''}
+          </span>
+          {activeStep.step === 6 && (
+            <span className="wk-hww-live-badge">
+              <i aria-hidden="true" /> Clickable Preview
             </span>
-            <p className="wk-hww-clean-card__caption">{STEP_CAPTIONS[activeStep.step]}</p>
-          </div>
+          )}
+        </div>
 
-          <div className="wk-hww-clean-card__selection">
-            <span className="wk-hww-clean-card__sel-label">Your Selection</span>
-            <p className="wk-hww-clean-card__sel-val">{getCurrentSelectionText()}</p>
-          </div>
+        <div className="wk-hww-clean-card__stage">
+          {activeStep.step === 4
+            ? renderBuildArchitecture()
+            : activeStep.step === 5
+            ? renderTestPreview()
+            : renderProductMockup(activeStep.step === 6)}
+
+          {protoToast && (
+            <div className="wk-proto-toast" role="status">
+              {protoToast}
+            </div>
+          )}
         </div>
       </div>
     </div>

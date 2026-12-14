@@ -220,7 +220,7 @@ export const CaseStudiesHero: React.FC = () => {
               <svg xmlns="http://www.w3.org/2000/svg" width="70" height="73" viewBox="0 0 70 73" fill="none">
                 <circle cx="19" cy="19" r="19" fill="black" />
                 <g filter="url(#filter0_d_1233_11509)">
-                  <path d="M31.1231 62.5755L22.7611 22.9035C22.593 22.1059 23.3985 21.453 24.1439 21.7826L62.3686 38.6819C63.2209 39.0587 63.14 40.2937 62.2458 40.556L42.7065 46.2882C42.4575 46.3612 42.2466 46.5282 42.1184 46.7539L32.9712 62.863C32.5165 63.6637 31.313 63.4764 31.1231 62.5755Z" fill="black" stroke-width="3" stroke="white" />
+                  <path d="M31.1231 62.5755L22.7611 22.9035C22.593 22.1059 23.3985 21.453 24.1439 21.7826L62.3686 38.6819C63.2209 39.0587 63.14 40.2937 62.2458 40.556L42.7065 46.2882C42.4575 46.3612 42.2466 46.5282 42.1184 46.7539L32.9712 62.863C32.5165 63.6637 31.313 63.4764 31.1231 62.5755Z" fill="black" strokeWidth="3" stroke="white" />
                 </g>
                 <defs>
                   <filter id="filter0_d_1233_11509" x="17.2373" y="20.1923" width="51.2275" height="52.6781" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
