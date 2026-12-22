@@ -22,56 +22,110 @@ interface AISolutionItem {
 
 const SOLUTIONS: AISolutionItem[] = [
   {
-    id: 'generative-ai',
-    title: 'Generative AI & Enterprise LLMs',
-    tags: ['Enterprise RAG', 'Private LLMs', 'Guardrails'],
+    id: 'ai-ml-consulting',
+    title: 'AI-ML Consulting',
+    tags: ['AI Strategy', 'Feasibility', 'Roadmap'],
     description:
-      'Build secure, private LLMs and AI copilots with reliable RAG pipelines and strict data protection.',
+      'Identify the right AI-driven strategies for your business with an expert AI-ML consulting firm. Our AI-ML specialists analyze your needs, assess feasibility, and develop a roadmap for seamless AI integration.',
     image: genAiImg,
     imageAlt: '3D isometric AI neural processor chip and document RAG pipeline illustration',
   },
   {
-    id: 'agentic-ai',
-    title: 'Agentic AI & Autonomous Agents',
-    tags: ['Human-in-the-Loop', 'Autonomous Agents', 'Tool Calling'],
+    id: 'ml-model-dev',
+    title: 'Machine Learning Model Development',
+    tags: ['ML Models', 'Predictive Analytics', 'Optimization'],
     description:
-      'Build autonomous AI agents to automate complex workflows with secure integrations and human oversight.',
-    image: agenticImg,
-    imageAlt: '3D futuristic AI robot head assistant with speech bubbles on glowing round platform',
-  },
-  {
-    id: 'predictive-analytics',
-    title: 'Predictive Analytics & Machine Learning',
-    tags: ['Time-Series', 'Risk Scoring', 'Anomaly Detection'],
-    description:
-      'Develop predictive AI models for forecasting, fraud detection, demand planning, and customer value optimization.',
+      'Turn raw data into valuable insights with advanced ML models. Optimize processes, enhance predictive analytics, and improve decision-making with our intelligent solutions.',
     image: predictiveImg,
     imageAlt: '3D robot displaying glowing dynamic data analytics chart in hands',
   },
   {
-    id: 'computer-vision',
-    title: 'Computer Vision & Multimodal AI',
-    tags: ['Edge Vision', 'Document OCR', 'Visual QA'],
+    id: 'nlp-solutions',
+    title: 'Natural Language Processing Solutions',
+    tags: ['Sentiment Analysis', 'Translation', 'Text AI'],
     description:
-      'Deploy scalable AI vision solutions for defect detection, document processing, and spatial intelligence.',
-    image: visionImg,
-    imageAlt: '3D futuristic laptop displaying computer vision analytics and document OCR interface',
-  },
-  {
-    id: 'saas-modernization',
-    title: 'SaaS AI Modernization & Copilots',
-    tags: ['Copilot Sidecars', 'NL-to-SQL', 'Multi-Tenant AI'],
-    description:
-      'Integrate AI search, smart assistants, and natural-language data queries into existing SaaS platforms.',
+      'Leverage AI-powered NLP solutions for sentiment analysis, language translation, chatbot development, and automated content generation, enhancing communication and user experience.',
     image: saasImg,
     imageAlt: '3D floating SaaS application interface window with smart chat assistants and graphs',
   },
   {
-    id: 'ai-governance',
-    title: 'Enterprise AI Governance & MLOps',
-    tags: ['Governance Telemetry', 'Model CI/CD', 'Compliance'],
+    id: 'generative-ai',
+    title: 'Generative AI & Deep Learning',
+    tags: ['Generative AI', 'Deep Learning', 'Automation'],
     description:
-      'Automate AI testing, cost monitoring, data privacy, and compliance across the AI lifecycle.',
+      'Harness the power of deep learning and generative AI for advanced content creation, image processing, and next-gen automation tailored to your business.',
+    image: genAiImg,
+    imageAlt: '3D isometric AI neural processor chip and document RAG pipeline illustration',
+  },
+  {
+    id: 'ai-product-dev',
+    title: 'AI Product Development & Integration',
+    tags: ['AI Products', 'API Integration', 'Scalability'],
+    description:
+      'Transform ideas into intelligent products with AI-driven innovations. We design, build, and integrate AI solutions to enhance efficiency, scalability, and performance.',
+    image: saasImg,
+    imageAlt: '3D floating SaaS application interface window with smart chat assistants and graphs',
+  },
+  {
+    id: 'ai-chatbots',
+    title: 'AI-Powered Chatbots & Virtual Assistants',
+    tags: ['Chatbots', 'Virtual Assistants', 'Real-Time Support'],
+    description:
+      'Enhance customer interactions with intelligent chatbots and virtual assistants that automate responses, provide real-time support, and boost engagement.',
+    image: agenticImg,
+    imageAlt: '3D futuristic AI robot head assistant with speech bubbles on glowing round platform',
+  },
+  {
+    id: 'ai-analytics',
+    title: 'AI-Driven Data Analytics & Forecasting',
+    tags: ['Data Analytics', 'Forecasting', 'Insights'],
+    description:
+      'Make data-backed decisions with AI-powered analytics. Gain valuable insights, predict trends, and optimize strategies with intelligent forecasting solutions.',
+    image: predictiveImg,
+    imageAlt: '3D robot displaying glowing dynamic data analytics chart in hands',
+  },
+  {
+    id: 'ai-automation',
+    title: 'AI&ML Solutions for Automation',
+    tags: ['RPA', 'Workflow Automation', 'Productivity'],
+    description:
+      'Increase productivity and reduce operational costs with AI-driven automation, robotic process automation (RPA), and intelligent workflow management.',
+    image: agenticImg,
+    imageAlt: '3D futuristic AI robot head assistant with speech bubbles on glowing round platform',
+  },
+  {
+    id: 'computer-vision',
+    title: 'Computer Vision & Image Recognition',
+    tags: ['Object Detection', 'Facial Recognition', 'Video AI'],
+    description:
+      'Harness AI for real-time image and video analysis. From object detection to facial recognition, our solutions support industries like healthcare, security, and retail.',
+    image: visionImg,
+    imageAlt: '3D futuristic laptop displaying computer vision analytics and document OCR interface',
+  },
+  {
+    id: 'ai-recommendations',
+    title: 'AI-ML for Personalized Recommendations',
+    tags: ['Personalization', 'Behavior Analytics', 'Engagement'],
+    description:
+      'Boost user engagement with AI-driven recommendation systems. Analyze behavior patterns to deliver personalized content, product suggestions, and marketing strategies.',
+    image: saasImg,
+    imageAlt: '3D floating SaaS application interface window with smart chat assistants and graphs',
+  },
+  {
+    id: 'ai-fraud-detection',
+    title: 'AI-Enabled Fraud Detection',
+    tags: ['Anomaly Detection', 'Risk Mitigation', 'Security'],
+    description:
+      'Mitigate financial risks with AI-powered fraud detection systems. Our machine-learning algorithms detect anomalies, prevent fraud, and enhance transaction security.',
+    image: governanceImg,
+    imageAlt: '3D AI assistant standing on open hand surrounded by enterprise governance telemetry nodes',
+  },
+  {
+    id: 'ai-cybersecurity',
+    title: 'AI-ML Powered Cybersecurity Solutions',
+    tags: ['Threat Detection', 'Risk Mitigation', 'Data Protection'],
+    description:
+      'Protect your business from cyber threats with AI-driven security solutions. Our intelligent threat detection and risk mitigation systems safeguard data and infrastructure.',
     image: governanceImg,
     imageAlt: '3D AI assistant standing on open hand surrounded by enterprise governance telemetry nodes',
   },
@@ -88,10 +142,11 @@ export const EnterpriseAISolutions: React.FC = () => {
         {/* Centered Section Heading */}
         <div className="wk-ent-ai__header">
           <h2 id="enterprise-ai-heading" className="wk-ent-ai__title">
-            Enterprise <span className="wk-ent-ai__title-accent">AI Solutions</span> at Scale
+            Enterprise <span className="wk-ent-ai__title-accent">AI Solutions</span> Built for Business Growth
           </h2>
           <p className="wk-ent-ai__subtitle">
-            Build scalable, secure AI systems for enterprise growth.
+            From intelligent automation to enterprise-grade AI systems, we develop solutions that
+            help businesses improve efficiency, make smarter decisions, and scale with confidence.
           </p>
         </div>
 

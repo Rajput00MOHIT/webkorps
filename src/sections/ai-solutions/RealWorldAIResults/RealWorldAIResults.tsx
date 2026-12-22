@@ -54,10 +54,12 @@ export const RealWorldAIResults: React.FC = () => {
         {/* Centered Section Header */}
         <div className="wk-ai-results__header">
           <h2 id="ai-results-heading" className="wk-ai-results__title">
-            Real-World <span className="wk-ai-results__title-accent">AI Results</span>
+            AI Solutions Designed for{' '}
+            <span className="wk-ai-results__title-accent">Real Business Applications</span>
           </h2>
           <p className="wk-ai-results__subtitle">
-            Explore WebKorps’ secure, scalable AI solutions.
+            Explore how AI-powered applications can address practical business challenges, improve
+            user experiences, and support smarter operations.
           </p>
         </div>
 

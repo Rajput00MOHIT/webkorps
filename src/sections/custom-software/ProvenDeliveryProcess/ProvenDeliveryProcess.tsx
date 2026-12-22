@@ -3,14 +3,29 @@
 import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { PROVEN_DELIVERY_STEPS } from './provenDeliveryProcessData';
+import { PROVEN_DELIVERY_STEPS, DeliveryProcessStep } from './provenDeliveryProcessData';
 import './ProvenDeliveryProcess.css';
 
 if (typeof window !== 'undefined') {
   gsap.registerPlugin(ScrollTrigger);
 }
 
-export const ProvenDeliveryProcess: React.FC = () => {
+export interface ProvenDeliveryProcessProps {
+  title?: React.ReactNode;
+  subtitle?: string;
+  steps?: DeliveryProcessStep[];
+}
+
+export const ProvenDeliveryProcess: React.FC<ProvenDeliveryProcessProps> = ({
+  title = (
+    <>
+      <span className="wk-delivery-proc__title-accent">A Proven</span>{' '}
+      Delivery Process
+    </>
+  ),
+  subtitle = 'We follow a structured process to ensure timely delivery, quality results, and lasting business value.',
+  steps = PROVEN_DELIVERY_STEPS,
+}) => {
   const sectionRef = useRef<HTMLElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const headerRef = useRef<HTMLDivElement>(null);
@@ -93,7 +108,7 @@ export const ProvenDeliveryProcess: React.FC = () => {
       }
 
       // 1C. Timeline Sequence: Progressive circle and path activation
-      PROVEN_DELIVERY_STEPS.forEach((step, idx) => {
+      steps.forEach((step, idx) => {
         const stepNum = idx + 1;
         const nodeSelector = `.wk-delivery-proc__step-node--${step.id}`;
         const circleSelector = `${nodeSelector} .wk-delivery-proc__circle`;
@@ -154,7 +169,7 @@ export const ProvenDeliveryProcess: React.FC = () => {
         );
 
         // Draw connecting horizontal line segment to next node
-        if (idx < PROVEN_DELIVERY_STEPS.length - 1) {
+        if (idx < steps.length - 1) {
           masterTl.fromTo(
             hSegmentSelector,
             { strokeDashoffset: 200 },
@@ -183,13 +198,9 @@ export const ProvenDeliveryProcess: React.FC = () => {
         {/* Section Heading & Subtitle */}
         <div ref={headerRef} className="wk-delivery-proc__header">
           <h2 id="delivery-process-heading" className="wk-delivery-proc__title">
-            <span className="wk-delivery-proc__title-accent">A Proven</span>{' '}
-            Delivery Process
+            {title}
           </h2>
-          <p className="wk-delivery-proc__subtitle">
-            We follow a structured process to ensure timely delivery, quality
-            results, and lasting business value.
-          </p>
+          <p className="wk-delivery-proc__subtitle">{subtitle}</p>
         </div>
 
         {/* Desktop & Tablet Timeline View */}
@@ -234,7 +245,7 @@ export const ProvenDeliveryProcess: React.FC = () => {
 
           {/* 6 Step Columns */}
           <div className="wk-delivery-proc__grid" role="list">
-            {PROVEN_DELIVERY_STEPS.map((step) => {
+            {steps.map((step) => {
               const isActive = activeStep >= step.stepNumber;
               return (
                 <div
@@ -302,7 +313,7 @@ export const ProvenDeliveryProcess: React.FC = () => {
         {/* Mobile Vertical Process Flow (< 768px) */}
         <div className="wk-delivery-proc__mobile-list" role="list">
           <div className="wk-delivery-proc__mobile-spine" aria-hidden="true" />
-          {PROVEN_DELIVERY_STEPS.map((step) => {
+          {steps.map((step) => {
             const isActive = activeStep >= step.stepNumber;
             return (
               <div

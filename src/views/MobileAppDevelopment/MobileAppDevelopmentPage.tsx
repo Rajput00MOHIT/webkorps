@@ -21,6 +21,7 @@ import {
   MOBILE_DEV_OUTCOMES,
   MOBILE_DEV_CAPABILITIES,
   MOBILE_DEV_SOLUTIONS,
+  MOBILE_DEV_PROCESS_STEPS,
   MOBILE_DEV_DOMAINS,
   MOBILE_DEV_FAQS,
 } from './mobileAppDevelopmentData';
@@ -29,9 +30,9 @@ import './MobileAppDevelopmentPage.css';
 export const MobileAppDevelopmentPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Mobile App Development Services | iOS & Android Apps | Webkorps',
+      title: 'Build Powerful Mobile Apps That Drive Business Growth | Webkorps',
       description:
-        'Deliver intuitive, high-performance mobile experiences across iOS and Android: native Swift & Kotlin, Flutter, React Native, and enterprise mobile solutions.',
+        'Transform your business ideas into intuitive, high-performing mobile applications across iOS and Android platforms.',
       canonicalUrl: 'https://www.webkorps.com/services/mobile-app-development',
     });
   }, []);
@@ -66,75 +67,95 @@ export const MobileAppDevelopmentPage: React.FC = () => {
         {/* Section 01: Hero Section */}
         <ServiceHero
           badge="Mobile App Development"
-          titleLine1="Mobile apps built for"
+          titleLine1="Build Powerful Mobile Apps"
           titleLine2={
             <>
-              deep{' '}
-              <span className="wk-service-hero__title-accent">engagement</span>{' '}
-              & scale
+              That Drive{' '}
+              <span className="wk-service-hero__title-accent">Business Growth</span>
             </>
           }
-          description="Deliver intuitive mobile experiences that captivate users, streamline operations, and connect seamlessly across iOS, Android, and cross-platform ecosystems."
+          description="Transform your business ideas into intuitive, high-performing mobile applications. We develop secure, scalable, and feature-rich mobile solutions that improve user experiences, streamline operations, and help businesses grow across iOS and Android platforms."
           ctaText="Discuss Your App Project"
           ctaHref="/contact-us"
         />
 
-        {/* Section 02: Business Outcomes */}
+        {/* Section 02: What the Right Mobile App Delivers */}
         <ServiceOutcomes
           id="mobile-dev-outcomes"
           title={
             <>
-              What the <span className="wk-service-outcomes__title-accent">Right Mobile App</span> Delivers
+              Mobile Experiences Designed Around{' '}
+              <span className="wk-service-outcomes__title-accent">Your Business Goals</span>
             </>
           }
-          subtitle="Transform user engagement, operational mobility, and digital growth with software built for the mobile-first era."
+          subtitle="Build meaningful customer experiences and improve business performance with mobile applications designed for speed, usability, security, and scalability."
           items={MOBILE_DEV_OUTCOMES}
         />
 
-        {/* Section 03: Core Capabilities */}
+        {/* Section 03: Services */}
         <ServiceCapabilities
           id="mobile-dev-capabilities"
           title={
             <>
-              Full-Lifecycle <span className="wk-capabilities__title-accent">Mobile Engineering</span> Capabilities
+              Our End-to-End{' '}
+              <span className="wk-capabilities__title-accent">Mobile App Development</span>{' '}
+              Services
             </>
           }
-          subtitle="From concept and UX design to native coding and App Store deployment, we build apps that stand out."
+          subtitle="From initial planning and interface design to development, deployment, and ongoing maintenance, we deliver mobile applications built around your business requirements."
           items={MOBILE_DEV_CAPABILITIES}
         />
 
-        {/* Section 04: Software for Every Business */}
+        {/* Section 04: Mobile Apps for Every Business */}
         <SoftwareForEveryBusiness
           id="mobile-solutions-every-business"
-          titleAccent="Mobile Apps"
-          titleRest="for Every Business."
-          subtitle="Native and cross-platform mobile solutions built to engage users on iOS and Android."
+          titleAccent="Custom Mobile Applications"
+          titleRest="for Different Business Models"
+          subtitle="We develop mobile applications that address specific business requirements, improve customer experiences, and support digital operations across industries."
           items={MOBILE_DEV_SOLUTIONS}
         />
 
-        {/* Section 05: Proven Delivery Process */}
-        <ProvenDeliveryProcess />
+        {/* Section 05: Process */}
+        <ProvenDeliveryProcess
+          title={
+            <>
+              A Structured Approach to Building{' '}
+              <span className="wk-delivery-proc__title-accent">Successful Mobile Applications</span>
+            </>
+          }
+          subtitle="We follow a collaborative mobile app development process that transforms your idea into a reliable mobile application while maintaining quality, transparency, and alignment with your business objectives."
+          steps={MOBILE_DEV_PROCESS_STEPS}
+        />
 
-        {/* Section 06: Future-Ready Technology */}
+        {/* Section 06: Technology Stack */}
         <TechnologyExpertise
-          titlePart1="Future-Ready"
-          titlePart2="Mobile Stack"
-          subtitle="We leverage native SDKs, modern cross-platform frameworks, and resilient cloud backends."
+          titlePart1="Technologies That Power"
+          titlePart2="High-Performance Mobile Applications"
+          subtitle="We use modern development frameworks, programming languages, cloud technologies, and integration tools to build secure, scalable, and reliable mobile applications."
         />
 
         {/* Section 07: Real Businesses. Real Impact. */}
-        <RealBusinessesRealImpact />
+        <RealBusinessesRealImpact
+          title={
+            <>
+              Mobile Applications That Solve{' '}
+              <span className="wk-real-impact__title-accent">Real Business Challenges</span>
+            </>
+          }
+          subtitle="We develop custom digital solutions that help organizations improve customer experiences, streamline operations, and achieve measurable business outcomes."
+        />
 
-        {/* Section 08: Domain-Specific Solutions */}
+        {/* Section 08: Industries */}
         <DomainSpecificSolutions
           id="mobile-domain-solutions"
           title={
             <>
-              Mobile Experiences{' '}
-              <span className="wk-domain-sol__title-accent">Across Industries</span>
+              Industry-Focused{' '}
+              <span className="wk-domain-sol__title-accent">Mobile App Development</span>{' '}
+              Solutions
             </>
           }
-          subtitle="We craft intuitive, secure mobile applications tailored to industry-specific workflows on iOS and Android."
+          subtitle="Different industries require different mobile experiences. We build applications tailored to specific operational workflows, customer expectations, and business requirements."
           engineeringLabel="Webkorps Mobile Engineering"
           domains={MOBILE_DEV_DOMAINS}
         />
@@ -143,9 +164,9 @@ export const MobileAppDevelopmentPage: React.FC = () => {
         <BrandTrustStrip variant="services" />
 
         {/* Section 10: Client Testimonials */}
-        <ClientTestimonials />
+        <ClientTestimonials subtitle="Our client relationships reflect our commitment to technical expertise, transparent collaboration, and delivering solutions that address real business requirements." />
 
-        {/* Section 11 & 12: Frequently Asked Questions & Still Have Questions? */}
+        {/* Section 11 & 12: Frequently Asked Questions & CTA */}
         <FAQ
           id="mobile-dev-faq"
           title={
@@ -153,12 +174,12 @@ export const MobileAppDevelopmentPage: React.FC = () => {
               Frequently Asked <span className="wk-faq__title-accent">Questions</span>
             </>
           }
-          subtitle="Everything you need to know about our mobile development process, platforms, and security."
+          subtitle="Explore answers to common questions about mobile application development, technology choices, project timelines, and ongoing support."
           items={MOBILE_DEV_FAQS}
           showCta={true}
           ctaProps={{
-            title: 'Ready to build your mobile app?',
-            desc: "Let's turn your vision into an App Store success with a tailored strategy session.",
+            title: 'Have an Idea for Your Next Mobile Application?',
+            desc: 'Not sure how to get started? Connect with our mobile app development experts to discuss your idea, explore suitable technologies, and understand the right development approach.',
             buttonText: 'Book a Consultation',
             buttonHref: '/contact-us',
           }}
@@ -173,4 +194,3 @@ export const MobileAppDevelopmentPage: React.FC = () => {
     </div>
   );
 };
-

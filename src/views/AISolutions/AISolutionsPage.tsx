@@ -21,10 +21,10 @@ import './AISolutionsPage.css';
 export const AISolutionsPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Enterprise AI Solutions at Scale | Webkorps',
+      title: 'Build Smarter Businesses with Production-Ready AI Solutions | Webkorps',
       description:
-        'Build scalable, secure AI systems for enterprise growth: private LLMs, agentic workflows, predictive ML, and computer vision.',
-      canonicalUrl: 'https://www.webkorps.com/ai-solutions',
+        'Turn complex business challenges into intelligent opportunities with secure, scalable, and business-focused AI solutions.',
+      canonicalUrl: 'https://www.webkorps.com/services/ai-ml-development',
     });
   }, []);
 
@@ -76,7 +76,7 @@ export const AISolutionsPage: React.FC = () => {
         <BrandTrustStrip variant="default" />
 
         {/* Section 09: What Our Clients Say About Us */}
-        <ClientTestimonials />
+        <ClientTestimonials subtitle="Our client partnerships reflect our commitment to technical excellence, collaboration, and delivering solutions that make a meaningful difference." />
 
         {/* Section 10 & 11: Frequently Asked Questions & Still Have Questions? */}
         <AIFAQSection />

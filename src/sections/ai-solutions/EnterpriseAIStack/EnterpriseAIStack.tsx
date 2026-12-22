@@ -65,7 +65,8 @@ export const EnterpriseAIStack: React.FC = () => {
             Enterprise AI <span className="wk-ai-stack__title-accent">& Cloud Stack</span>
           </h2>
           <p className="wk-ai-stack__subtitle">
-            Deploy leading AI and cloud technologies for secure, scalable performance.
+            We leverage modern AI platforms and cloud technologies to build secure, scalable, and
+            high-performing AI applications that align with enterprise requirements.
           </p>
         </div>
 

@@ -92,16 +92,17 @@
 }
 
 .wk-delivery-proc__step-node {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  display: grid;
+  grid-template-rows: minmax(150px, 1fr) auto minmax(150px, 1fr);
+  justify-items: center;
+  align-items: stretch;
+  height: 100%;
   position: relative;
 }
 
 /* Slot for Above/Below Content */
 .wk-delivery-proc__slot {
   width: 100%;
-  min-height: 135px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -145,7 +146,7 @@
   line-height: 1.45;
   color: #64748B;
   margin: 6px auto 0;
-  max-width: 165px;
+  max-width: 175px;
 }
 
 /* Horizontal Subtle Divider Line */

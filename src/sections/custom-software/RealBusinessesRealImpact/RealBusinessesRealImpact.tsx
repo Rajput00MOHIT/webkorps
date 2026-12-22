@@ -18,7 +18,20 @@ const TAB_ROWS = [
   ['education', 'real-estate', 'hospitality', 'automotive'],
 ];
 
-export const RealBusinessesRealImpact: React.FC = () => {
+export interface RealBusinessesRealImpactProps {
+  title?: React.ReactNode;
+  subtitle?: string;
+}
+
+export const RealBusinessesRealImpact: React.FC<RealBusinessesRealImpactProps> = ({
+  title = (
+    <>
+      <span className="wk-real-impact__title-accent">Real Businesses.</span>{' '}
+      Real Impact.
+    </>
+  ),
+  subtitle = 'We build custom software that drives measurable business results.',
+}) => {
   const [activeIndustryId, setActiveIndustryId] = useState<string>('healthcare');
   const [isTransitioning, setIsTransitioning] = useState<boolean>(false);
 
@@ -120,12 +133,9 @@ export const RealBusinessesRealImpact: React.FC = () => {
         {/* Section Header */}
         <div ref={headerRef} className="wk-real-impact__header">
           <h2 id="real-impact-heading" className="wk-real-impact__title">
-            <span className="wk-real-impact__title-accent">Real Businesses.</span>{' '}
-            Real Impact.
+            {title}
           </h2>
-          <p className="wk-real-impact__subtitle">
-            We build custom software that drives measurable business results.
-          </p>
+          <p className="wk-real-impact__subtitle">{subtitle}</p>
         </div>
 
         {/* Industry Navigation Tabs */}

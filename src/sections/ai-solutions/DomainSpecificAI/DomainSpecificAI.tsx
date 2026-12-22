@@ -9,77 +9,167 @@ import {
 const DOMAINS: DomainSolutionItem[] = [
   {
     id: 'healthcare',
-    name: 'Healthcare & Life Sciences',
-    badge: 'HIPAA COMPLIANT',
-    solutionTitle: 'Clinical Workflow Intelligence & Diagnostic Triaging',
+    name: 'Healthcare',
+    badge: 'HEALTHCARE AI',
+    solutionTitle: 'AI-Driven Diagnostics & Predictive Care',
     challenge:
-      'Clinicians spend over 35% of their working hours on administrative documentation and patient query triaging, delaying patient care and driving physician burnout.',
+      'Healthcare teams face rising patient volumes, manual triage bottlenecks, and fragmented diagnostic data across clinical workflows.',
     engineering:
-      'Webkorps implements HIPAA-compliant clinical consultation platforms with ambient notes summarization, automated appointment triaging, and secure Electronic Health Record (EHR) query copilots.',
+      'We enhance patient care with AI-driven diagnostics, predictive analytics, and automated management, improving disease detection and treatment personalization.',
     bulletPoints: [
-      'Built secure consultation infrastructure for Cigna partners.',
-      'Reduced intake triage time by 45%.',
-      'Ensured zero data retention and HIPAA/ISO 27001 compliance.',
-    ],
-  },
-  {
-    id: 'fintech',
-    name: 'FinTech & Digital Payments',
-    badge: 'PCI-DSS VALIDATED',
-    solutionTitle: 'Real-Time Fraud Detection & Autonomous Reconciliation',
-    challenge:
-      'Payment platforms face escalating fraud risks and complex multi-currency manual reconciliation overheads that delay daily settlement.',
-    engineering:
-      'Webkorps develops low-latency transaction monitoring engines, automated multi-ledger reconciliation pipelines, and intelligent risk scoring models.',
-    bulletPoints: [
-      'Sub-50ms inference latency on high-volume transaction scoring.',
-      'Automated discrepancy resolution and multi-ledger matching.',
-      'Strict adherence to banking privacy and financial compliance standards.',
+      'AI-assisted diagnostic triaging and clinical decision support.',
+      'Predictive analytics for proactive patient risk monitoring.',
+      'Automated clinical scheduling and treatment personalization.',
     ],
   },
   {
     id: 'logistics',
-    name: 'Logistics & Supply Chain',
+    name: 'Logistics',
     badge: 'SUPPLY CHAIN AI',
-    solutionTitle: 'Predictive Fleet Dispatch & Dynamic Route Optimization',
+    solutionTitle: 'Route Optimization & Demand Forecasting',
     challenge:
-      'Delivery bottlenecks, volatile shipping schedules, and manual warehouse dispatching increase operational costs and reduce delivery predictability.',
+      'Volatile shipping schedules, inefficient routing, and delayed shipment visibility drive up operational costs and delivery delays.',
     engineering:
-      'Webkorps engineers intelligent dispatch algorithms and predictive supply-chain forecasting systems to streamline dynamic multi-stop logistics.',
+      'Our AI algorithms revolutionize supply chain operations through route optimization, demand forecasting, and real-time tracking, reducing costs and delays.',
     bulletPoints: [
-      'Dynamic routing taking into account real-time traffic and weather telemetry.',
-      'Automated warehouse dock loading and dispatch schedules.',
-      'End-to-end supply chain visibility and event monitoring.',
+      'Dynamic route optimization across multi-stop delivery networks.',
+      'Predictive demand forecasting to prevent bottlenecks.',
+      'Real-time shipment tracking and automated exception alerts.',
     ],
   },
   {
-    id: 'manufacturing',
-    name: 'Manufacturing & Industrial IoT',
-    badge: 'INDUSTRIAL IOT',
-    solutionTitle: 'Predictive Maintenance & Visual Defect Inspection',
+    id: 'fintech',
+    name: 'Fintech',
+    badge: 'FINTECH AI',
+    solutionTitle: 'Fraud Detection & Intelligent Risk Management',
     challenge:
-      'Unscheduled equipment downtime and manual assembly line QA result in high scrap rates and costly maintenance delays.',
+      'Financial platforms face real-time fraud threats, manual risk assessment delays, and evolving compliance requirements.',
     engineering:
-      'Webkorps deploys telemetry anomaly forecasting and computer vision defect detection directly on edge-capable industrial gateways.',
+      'We secure transactions and optimize risk management via AI-driven fraud detection and automated trading, enhancing credit scoring and customer profiling.',
     bulletPoints: [
-      'Real-time anomaly detection from industrial sensor streams.',
-      'Edge-deployed visual quality inspection models.',
-      'Automated alerts and predictive maintenance scheduling.',
+      'Real-time anomaly and fraud detection on payment streams.',
+      'AI-powered credit scoring and customer risk profiling.',
+      'Automated trading insights and risk mitigation workflows.',
     ],
   },
   {
-    id: 'saas',
-    name: 'Enterprise SaaS Platforms',
-    badge: 'SAAS COPILOTS',
-    solutionTitle: 'Embedded Natural-Language Copilots & Semantic Search',
+    id: 'real-estate',
+    name: 'Real Estate',
+    badge: 'PROPTECH AI',
+    solutionTitle: 'Property Valuation & Market Analytics',
     challenge:
-      'Navigating complex SaaS workflows and multi-dimensional reports creates friction and limits self-service customer adoption.',
+      'Manual property pricing, slow buyer matching, and static listing experiences create friction across real estate transactions.',
     engineering:
-      'Webkorps embeds secure natural-language query copilots and contextual retrieval-augmented generation directly into enterprise platforms.',
+      'Webkorps transforms real estate with AI-powered property valuation, market analytics, and virtual tours, streamlining interactions and improving management.',
     bulletPoints: [
-      'Natural-language data query and report synthesis.',
-      'Tenant-isolated vector indexing with role-based access control.',
-      'Contextual sidecars embedded into existing product workflows.',
+      'Automated property valuation models using live market signals.',
+      'Interactive virtual tours and intelligent buyer matching.',
+      'Streamlined portfolio and property management workflows.',
+    ],
+  },
+  {
+    id: 'retail',
+    name: 'Retail',
+    badge: 'RETAIL AI',
+    solutionTitle: 'Personalized Experiences & Smart Inventory',
+    challenge:
+      'Retailers struggle to deliver individualized shopping journeys while balancing stock availability across channels.',
+    engineering:
+      'We enhance customer engagement with AI-based recommendation systems and personalized experiences, ensuring smooth retail operations through intelligent inventory management.',
+    bulletPoints: [
+      'Personalized product recommendations that lift conversion rates.',
+      'Intelligent inventory forecasting and replenishment.',
+      'Omnichannel customer behavior analytics.',
+    ],
+  },
+  {
+    id: 'warehouse-management',
+    name: 'Warehouse Management',
+    badge: 'WAREHOUSE AI',
+    solutionTitle: 'Inventory Tracking & Order Fulfillment',
+    challenge:
+      'Inaccurate stock counts, manual picking paths, and unpredictable demand surges slow down warehouse fulfillment.',
+    engineering:
+      'Our solutions optimize warehouse operations with AI-driven inventory tracking and demand prediction, improving accuracy and streamlining order fulfillment.',
+    bulletPoints: [
+      'Real-time AI-driven inventory tracking and cycle accuracy.',
+      'Demand prediction for smarter stock placement.',
+      'Streamlined order picking, packing, and dispatch workflows.',
+    ],
+  },
+  {
+    id: 'travel',
+    name: 'Travel',
+    badge: 'TRAVEL AI',
+    solutionTitle: 'Smart Itinerary Planning & Real-Time Support',
+    challenge:
+      'Travelers expect instant personalized itineraries and responsive booking assistance across dynamic schedules.',
+    engineering:
+      'We elevate travel experiences using AI for itinerary planning, booking systems, and real-time support, enhancing customer satisfaction with predictive insights.',
+    bulletPoints: [
+      'AI-curated itinerary planning tailored to traveler preferences.',
+      'Intelligent booking flows and dynamic pricing insights.',
+      '24/7 automated real-time travel support.',
+    ],
+  },
+  {
+    id: 'fitness-wellness',
+    name: 'Fitness and Wellness',
+    badge: 'WELLNESS AI',
+    solutionTitle: 'AI Coaching & Health Analytics',
+    challenge:
+      'Generic fitness plans fail to adapt to individual progress, recovery patterns, and personal wellness goals.',
+    engineering:
+      'We improve fitness tracking with AI-driven coaching and health analytics, offering customized workout plans and interactive solutions.',
+    bulletPoints: [
+      'Adaptive workout plans driven by user performance data.',
+      'Real-time health and activity trend analytics.',
+      'Interactive AI coaching and milestone tracking.',
+    ],
+  },
+  {
+    id: 'agriculture',
+    name: 'Agriculture',
+    badge: 'AGRITECH AI',
+    solutionTitle: 'Precision Farming & Automated Irrigation',
+    challenge:
+      'Unpredictable weather, resource waste, and manual crop monitoring limit agricultural yield and sustainability.',
+    engineering:
+      'Webkorps empowers farmers with AI-powered precision farming, automated irrigation, and weather forecasting, enhancing yield and sustainability.',
+    bulletPoints: [
+      'Precision crop monitoring and yield optimization.',
+      'Automated irrigation scheduling based on soil and weather data.',
+      'Predictive weather and pest risk forecasting.',
+    ],
+  },
+  {
+    id: 'entertainment',
+    name: 'Entertainment',
+    badge: 'MEDIA AI',
+    solutionTitle: 'Audience Analytics & Content Recommendations',
+    challenge:
+      'Media platforms need to keep audiences engaged amidst vast content libraries and shifting viewer preferences.',
+    engineering:
+      'We innovate content creation with AI-driven audience analytics and automated recommendations, boosting user engagement and enhancing streaming quality.',
+    bulletPoints: [
+      'Real-time audience engagement and viewing analytics.',
+      'Automated content recommendations for higher retention.',
+      'AI-assisted streaming quality and content workflow tools.',
+    ],
+  },
+  {
+    id: 'gaming',
+    name: 'Gaming',
+    badge: 'GAMING AI',
+    solutionTitle: 'Adaptive NPC Behavior & Dynamic Difficulty',
+    challenge:
+      'Static non-player characters and rigid difficulty curves reduce replayability and player immersion.',
+    engineering:
+      'We deliver advanced gaming experiences through AI-driven NPC behavior and dynamic difficulty adjustments, enriching interactive storytelling and game design.',
+    bulletPoints: [
+      'Intelligent, responsive AI-driven NPC behaviors.',
+      'Dynamic difficulty scaling tailored to player skill.',
+      'Richer interactive storytelling and adaptive game worlds.',
     ],
   },
 ];
@@ -90,12 +180,11 @@ export const DomainSpecificAI: React.FC = () => {
       id="domain-ai"
       title={
         <>
-          Domain-Specific{' '}
-          <span className="wk-domain-sol__title-accent">AI for Mission-Critical</span>{' '}
-          Sectors
+          <span className="wk-domain-sol__title-accent">Domain-Specific AI Solutions</span>{' '}
+          for Mission-Critical Industries
         </>
       }
-      subtitle="We build compliant, domain-specific AI solutions for secure, reliable business operations."
+      subtitle="Every industry has unique operational challenges. We develop domain-specific AI solutions that align with business workflows, industry requirements, and security expectations."
       engineeringLabel="Webkorps AI Engineering"
       domains={DOMAINS}
     />

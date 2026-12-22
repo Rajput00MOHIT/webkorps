@@ -38,10 +38,12 @@ export const AppliedAIInsights: React.FC = () => {
         {/* Centered Section Header */}
         <div className="wk-applied-insights__header">
           <h2 id="applied-insights-heading" className="wk-applied-insights__title">
-            Applied <span className="wk-applied-insights__title-accent">AI Insights</span>
+            Explore the Latest in{' '}
+            <span className="wk-applied-insights__title-accent">AI Innovation</span>
           </h2>
           <p className="wk-applied-insights__subtitle">
-            Explore AI insights, architecture guides, and expert perspectives from WebKorps.
+            Stay informed with practical AI insights, technical guides, and expert perspectives
+            covering emerging technologies and real-world implementation challenges.
           </p>
         </div>
 

@@ -16,16 +16,21 @@ export const AISolutionsHero: React.FC = () => {
           <span className="wk-ai-hero-exact__badge">AI Solutions</span>
         </div>
 
-        {/* Main 3-Line Heading */}
+        {/* Main Heading */}
         <h1
           id="ai-hero-exact-title"
           className="wk-ai-hero-exact__title"
-          aria-label="Production-Ready AI Solutions That Deliver Measurable ROI"
+          aria-label="Build Smarter Businesses with Production-Ready AI Solutions"
         >
-          {/* Line 1: Produ[Sparkle]tion-Ready AI */}
+          {/* Line 1: Build Smarter Businesses with */}
+          <span className="wk-ai-hero-exact__line">
+            Build Smarter Businesses with
+          </span>
+
+          {/* Line 2: Produ[Sparkle]tion-Ready */}
           <span className="wk-ai-hero-exact__line">
             <span className="wk-ai-hero-exact__word">
-              Produ
+              <span className="solution">Produ</span>
               <span className="wk-ai-hero-exact__sparkle-wrap" aria-hidden="true">
                 <svg
                   width="41"
@@ -42,18 +47,13 @@ export const AISolutionsHero: React.FC = () => {
                   />
                 </svg>
               </span>
-              tion-Ready AI
+              <span className="solution">tion-Ready</span>
             </span>
           </span>
 
-          {/* Line 2: Solutions That Deliver */}
+          {/* Line 3: AI Solutions [Cursor Pointer] */}
           <span className="wk-ai-hero-exact__line">
-            <span className='solution'>Solutions</span>    That Deliver
-          </span>
-
-          {/* Line 3: Measurable ROI [Cursor Pointer] */}
-          <span className="wk-ai-hero-exact__line">
-            <span className='solution'>Measurable </span> ROI
+            <span className="solution">AI Solutions</span>
             <span className="wk-ai-hero-exact__cursor-wrap" aria-hidden="true">
               <svg
                 viewBox="0 0 70 73"
@@ -112,11 +112,11 @@ export const AISolutionsHero: React.FC = () => {
           </span>
         </h1>
 
-        {/* 2-Line Centered Supporting Text */}
+        {/* Supporting Text */}
         <p className="wk-ai-hero-exact__subtitle">
-          We build secure, scalable AI solutions that drive
-          <br />
-          measurable business growth.
+          Turn complex business challenges into intelligent opportunities with secure, scalable, and
+          business-focused AI solutions. We help organizations automate workflows, unlock valuable
+          insights, and drive measurable business growth.
         </p>
       </div>
     </section>
