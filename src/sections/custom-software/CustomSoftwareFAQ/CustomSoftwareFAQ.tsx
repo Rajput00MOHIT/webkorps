@@ -6,38 +6,66 @@ import { FAQItemData } from '../../home/FAQ/faqData';
 
 export const CUSTOM_SOFTWARE_FAQ_ITEMS: FAQItemData[] = [
   {
-    id: 'cs-technologies',
-    question: 'Which technologies do you use for development?',
+    id: 'cs-what-is',
+    question: 'What is custom software development?',
     answer:
-      'We work with modern and scalable technologies like React, Node.js, Ruby on Rails, Python, .NET, Android, iOS, and cloud platforms depending on project requirements.',
+      "Custom software development is the process of designing and building software specifically around an organization's business requirements, workflows, and operational needs. Unlike off-the-shelf products, custom solutions can be tailored to existing systems and evolving business objectives.",
     isApproved: true,
   },
   {
-    id: 'cs-decision-tech',
-    question: 'How do you decide which technology is right for a project?',
+    id: 'cs-types',
+    question: 'What types of custom software does Webkorps develop?',
     answer:
-      'We analyze project goals, scalability needs, team expertise, performance criteria, and budget to select the optimal tech stack.',
+      'We develop custom web and mobile applications, enterprise platforms, business management systems, customer portals, SaaS products, workflow automation solutions, and integrated software applications.',
     isApproved: true,
   },
   {
-    id: 'cs-legacy-tech',
-    question: 'Can you work with legacy or outdated technologies?',
+    id: 'cs-cost',
+    question: 'How much does custom software development cost?',
     answer:
-      'Yes, we specialize in legacy modernization, refactoring legacy codebases, and migrating legacy architectures to modern cloud-native systems.',
+      'The cost depends on project complexity, features, integrations, technology requirements, development scope, and timeline. We evaluate your requirements to recommend a suitable solution and provide a project estimate.',
     isApproved: true,
   },
   {
-    id: 'cs-full-stack',
-    question: 'Do you provide full-stack development services?',
+    id: 'cs-timeline',
+    question: 'How long does it take to develop custom software?',
     answer:
-      'Yes, we provide end-to-end full-stack development spanning UI/UX design, frontend, backend APIs, databases, DevOps, and QA.',
+      "Development timelines depend on the project's functionality, complexity, integrations, and technical requirements. We establish a realistic roadmap with defined milestones after understanding the project scope.",
     isApproved: true,
   },
   {
-    id: 'cs-integrate-tech',
-    question: 'Can you integrate new technology into an existing system?',
+    id: 'cs-integrations',
+    question: 'Can custom software integrate with our existing business systems?',
     answer:
-      'Yes, we build robust API layers, microservices, and webhooks to seamlessly connect new features with your existing systems.',
+      'Yes. We develop API-based integrations that connect custom software with existing CRM, ERP, accounting, payment, database, and third-party business systems.',
+    isApproved: true,
+  },
+  {
+    id: 'cs-modernize-legacy',
+    question: 'Can you modernize our existing or legacy software?',
+    answer:
+      'Yes. We help businesses modernize legacy applications through technology upgrades, architecture improvements, cloud migration, API integrations, and application performance optimization.',
+    isApproved: true,
+  },
+  {
+    id: 'cs-security-scalability',
+    question: 'How do you ensure software security and scalability?',
+    answer:
+      'We consider security, performance, and scalability throughout the development lifecycle. This includes secure architecture, access controls, data protection, testing, and infrastructure planning based on project requirements.',
+    isApproved: true,
+  },
+  {
+    id: 'cs-maintenance',
+    question: 'Do you provide ongoing software maintenance and support?',
+    answer:
+      'Yes. We provide ongoing maintenance, bug fixes, technical support, security updates, performance improvements, and feature enhancements to help your software remain reliable as business needs evolve.',
+    isApproved: true,
+  },
+  {
+    id: 'cs-idea-to-launch',
+    question: 'Do you provide complete software development from idea to launch?',
+    answer:
+      'Yes. We support the complete development lifecycle, including product discovery, requirement analysis, UI/UX design, development, testing, deployment, and ongoing maintenance.',
     isApproved: true,
   },
 ];
@@ -51,12 +79,12 @@ export const CustomSoftwareFAQ: React.FC = () => {
           Frequently Asked <span className="wk-faq__title-accent">Questions</span>
         </>
       }
-      subtitle="Got questions? We've answered the most common ones to help you move forward with confidence."
+      subtitle="Explore answers to common questions about software development, technology selection, project timelines, integrations, and ongoing support."
       items={CUSTOM_SOFTWARE_FAQ_ITEMS}
       showCta={true}
       ctaProps={{
-        title: 'Still have question?',
-        desc: "Can't find what you're looking for? Our team is here to help you with clear answers and quick guidance.",
+        title: 'Ready to Build Software Around Your Business?',
+        desc: 'Turn your business challenges into digital opportunities with Webkorps. We develop secure, scalable, and customized software solutions that streamline operations, connect systems, and support business growth.',
         buttonText: 'Book a Consultation',
         buttonHref: '/contact-us',
         buttonAriaLabel: 'Book a Consultation with Webkorps',
@@ -66,4 +94,3 @@ export const CustomSoftwareFAQ: React.FC = () => {
 };
 
 export default CustomSoftwareFAQ;
-

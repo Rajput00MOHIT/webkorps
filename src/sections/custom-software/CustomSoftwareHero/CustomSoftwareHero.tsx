@@ -27,10 +27,10 @@ export const CustomSoftwareHero: React.FC = () => {
         <h1
           id="custom-software-hero-title"
           className="wk-custom-software-hero__title"
-          aria-label="Software that solve real business problem"
+          aria-label="Custom Software That Solves Real Business Challenges"
         >
           <span className="wk-custom-software-hero__title-line">
-            S
+            Cust
             <span className="wk-custom-software-hero__o-wrap" aria-hidden="true">
               <span className="wk-custom-software-hero__o-circle">
                 <svg
@@ -48,15 +48,15 @@ export const CustomSoftwareHero: React.FC = () => {
                 </svg>
               </span>
             </span>
-            ftware that solve
+            m Software That
           </span>
 
           <span className="wk-custom-software-hero__title-line">
-            real{' '}
+            Solves{' '}
             <span className="wk-custom-software-hero__title-accent">
-              business
+              Real Business
             </span>{' '}
-            problem
+            Challenges
             <span className="wk-custom-software-hero__cursor-wrap" aria-hidden="true">
               <HeroCursor className="wk-custom-software-hero__cursor" />
             </span>
@@ -65,8 +65,9 @@ export const CustomSoftwareHero: React.FC = () => {
 
         {/* Supporting Description */}
         <p className="wk-custom-software-hero__desc">
-          From idea to development, we build tailored software solutions that help you scale,
-          streamline and create new opportunities.
+          Turn complex business requirements into powerful digital solutions. We design and develop
+          secure, scalable, and customized software that streamlines operations, connects business
+          systems, and creates new growth opportunities.
         </p>
 
         {/* Primary CTA */}

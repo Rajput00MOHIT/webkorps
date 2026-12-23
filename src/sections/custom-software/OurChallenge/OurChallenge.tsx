@@ -21,32 +21,36 @@ const BUSINESS_OUTCOMES: BusinessOutcomeItem[] = [
   {
     id: 'automate-operations',
     number: '01',
-    title: 'Automate Operations',
-    description: 'Eliminate repetitive tasks, streamline workflows, and improve operational efficiency.',
+    title: '01. Automate Business Operations',
+    description:
+      'Reduce repetitive tasks, simplify complex workflows, and improve operational efficiency through intelligent software automation.',
     image: automateImg,
     imageAlt: 'Automate operations with streamlined workflows and process automation 3D illustration',
   },
   {
     id: 'smarter-decisions',
     number: '02',
-    title: 'Make Smarter Decisions',
-    description: 'Turn business data into actionable insights for faster, more informed decisions.',
+    title: '02. Make Smarter Business Decisions',
+    description:
+      'Convert business data into meaningful insights with centralized dashboards, reporting tools, and data-driven applications.',
     image: smarterDecisionsImg,
     imageAlt: 'Make smarter decisions with actionable data insights 3D illustration',
   },
   {
     id: 'seamless-experiences',
     number: '03',
-    title: 'Create Seamless Experiences',
-    description: 'Connect systems, simplify interactions, and deliver better customer and employee experiences.',
+    title: '03. Create Connected Experiences',
+    description:
+      'Connect employees, customers, partners, and business systems through integrated software platforms and seamless digital experiences.',
     image: seamlessExpImg,
     imageAlt: 'Create seamless customer and employee experiences across connected systems 3D illustration',
   },
   {
     id: 'scale-without-limits',
     number: '04',
-    title: 'Scale Without Limits',
-    description: 'Build flexible technology that adapts to your evolving business needs.',
+    title: '04. Scale with Confidence',
+    description:
+      'Build flexible software architecture that adapts to changing business requirements, growing users, and expanding operations.',
     image: scaleLimitsImg,
     imageAlt: 'Scale without limits using flexible, adaptable software architecture 3D illustration',
   },
@@ -86,10 +90,12 @@ export const OurChallenge: React.FC = () => {
         <div className="wk-challenge__container">
           <div className="wk-challenge__header">
             <h2 id="our-challenge-heading" className="wk-challenge__title">
-              What the <span className="wk-challenge__title-accent">Right Software</span> Can Do for Your Business
+              Technology Built Around{' '}
+              <span className="wk-challenge__title-accent">Your Business Goals</span>
             </h2>
             <p className="wk-challenge__subtitle">
-              Transform the way your business operates, makes decisions, and grows with software built around your goals.
+              Transform the way your business operates, makes decisions, and grows with software
+              designed around your unique requirements.
             </p>
           </div>
         </div>

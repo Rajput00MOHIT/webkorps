@@ -26,12 +26,14 @@ export const CustomSoftwareServices: React.FC = () => {
             id="custom-software-services-heading"
             className="wk-cs-services__title"
           >
-            <span className="wk-cs-services__title-accent">Custom</span> Software
-            Development
+            Our End-to-End{' '}
+            <span className="wk-cs-services__title-accent">Software Development</span>{' '}
+            Services
           </h2>
           <p className="wk-cs-services__subtitle">
-            From idea to launch, we build secure, scalable, and future-ready
-            software solutions.
+            From product discovery and application development to enterprise platforms and
+            modernization, we build software solutions that align with your business objectives and
+            technical requirements.
           </p>
         </div>
       </div>

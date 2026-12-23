@@ -12,7 +12,10 @@ import { ProvenDeliveryProcess } from '../../sections/custom-software/ProvenDeli
 import { TechnologyExpertise } from '../../sections/technologies/TechnologyExpertise/TechnologyExpertise';
 import { RealBusinessesRealImpact } from '../../sections/custom-software/RealBusinessesRealImpact';
 import { DomainSpecificSolutions } from '../../components/DomainSpecificSolutions';
-import { CUSTOM_SOFTWARE_DOMAINS } from './customSoftwareDomainData';
+import {
+  CUSTOM_SOFTWARE_DOMAINS,
+  CUSTOM_SOFTWARE_PROCESS_STEPS,
+} from './customSoftwareDomainData';
 import { BrandTrustStrip } from '../../sections/about/BrandTrustStrip/BrandTrustStrip';
 import { ClientTestimonials } from '../../sections/about/ClientTestimonials/ClientTestimonials';
 import { CustomSoftwareFAQ } from '../../sections/custom-software/CustomSoftwareFAQ';
@@ -23,9 +26,9 @@ import './CustomSoftwareDevelopmentPage.css';
 export const CustomSoftwareDevelopmentPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Custom Software Development Services | Webkorps',
+      title: 'Custom Software That Solves Real Business Challenges | Webkorps',
       description:
-        'From idea to development, we build tailored software solutions that help you scale, streamline operations, and create new business opportunities.',
+        'Turn complex business requirements into powerful digital solutions with secure, scalable, and customized software.',
       canonicalUrl: 'https://www.webkorps.com/services/custom-software-development',
     });
   }, []);
@@ -67,31 +70,52 @@ export const CustomSoftwareDevelopmentPage: React.FC = () => {
         <CustomSoftwareServices />
 
         {/* Section 04: Software for Every Business */}
-        <SoftwareForEveryBusiness />
+        <SoftwareForEveryBusiness
+          titleAccent="Tailored Software Solutions"
+          titleRest="for Different Business Requirements"
+          subtitle="Every organization operates differently. We develop customized software that addresses specific operational challenges, improves collaboration, and helps businesses manage their processes more effectively."
+        />
 
         {/* Section 05: A Proven Delivery Process */}
-        <ProvenDeliveryProcess />
+        <ProvenDeliveryProcess
+          title={
+            <>
+              A Proven Approach to Delivering{' '}
+              <span className="wk-delivery-proc__title-accent">Business-Focused Software</span>
+            </>
+          }
+          subtitle="We follow a structured and collaborative development process to ensure your software aligns with business requirements, technical expectations, and long-term growth objectives."
+          steps={CUSTOM_SOFTWARE_PROCESS_STEPS}
+        />
 
         {/* Section 06: Future-Ready Technology */}
         <TechnologyExpertise
-          titlePart1="Future-Ready"
-          titlePart2="Technology"
-          subtitle="We use reliable, modern technologies to build secure, scalable software."
+          titlePart1="Modern Technologies for"
+          titlePart2="Scalable Software Solutions"
+          subtitle="We use reliable programming languages, development frameworks, databases, and cloud platforms to build secure, flexible, and high-performing software applications."
         />
 
         {/* Section 07: Real Businesses. Real Impact. */}
-        <RealBusinessesRealImpact />
+        <RealBusinessesRealImpact
+          title={
+            <>
+              Custom Software That Delivers{' '}
+              <span className="wk-real-impact__title-accent">Meaningful Business Value</span>
+            </>
+          }
+          subtitle="We build software solutions that address real operational challenges, simplify complex processes, and help organizations create more connected digital experiences."
+        />
 
         {/* Section 08: Domain-Specific Solutions */}
         <DomainSpecificSolutions
           id="custom-software-domain-solutions"
           title={
             <>
-              Custom Software for{' '}
-              <span className="wk-domain-sol__title-accent">Industry-Specific Needs</span>
+              Industry-Focused Software Built Around{' '}
+              <span className="wk-domain-sol__title-accent">Real Operational Challenges</span>
             </>
           }
-          subtitle="We combine deep industry understanding with technology expertise to build software that solves real operational challenges."
+          subtitle="Different industries require different software capabilities. We combine technology expertise with an understanding of business workflows to develop solutions that address specific industry requirements."
           engineeringLabel="Webkorps Software Engineering"
           domains={CUSTOM_SOFTWARE_DOMAINS}
         />
@@ -100,7 +124,7 @@ export const CustomSoftwareDevelopmentPage: React.FC = () => {
         <BrandTrustStrip variant="services" />
 
         {/* Section 10: What Our Clients Say About Us */}
-        <ClientTestimonials />
+        <ClientTestimonials subtitle="Our client partnerships reflect our commitment to technical expertise, transparent communication, and delivering software solutions that address real business requirements." />
 
         {/* Section 11 & 12: Frequently Asked Questions & Still Have Questions? */}
         <CustomSoftwareFAQ />
