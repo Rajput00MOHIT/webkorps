@@ -50,7 +50,7 @@ export const DomainSpecificSolutions: React.FC<DomainSpecificSolutionsProps> = (
           <p className="wk-domain-sol__subtitle">{subtitle}</p>
         </div>
 
-        {/* Main Two-Column Composition: ~55% Left, ~45% Right */}
+        {/* Main Two-Column Composition */}
         <div className="wk-domain-sol__layout">
           {/* Left Column: Interactive Industry Selector */}
           <div
@@ -73,39 +73,21 @@ export const DomainSpecificSolutions: React.FC<DomainSpecificSolutionsProps> = (
                   onClick={() => setSelectedId(domain.id)}
                 >
                   <span className="wk-domain-sol__item-text">{domain.name}</span>
-                  {isSelected ? (
-                    <span className="wk-domain-sol__arrow-active" aria-hidden="true">
-                      <svg
-                        width="24"
-                        height="24"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="#1887C9"
-                        strokeWidth="2.2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      >
-                        <line x1="5" y1="12" x2="19" y2="12" />
-                        <polyline points="12 5 19 12 12 19" />
-                      </svg>
-                    </span>
-                  ) : (
-                    <span className="wk-domain-sol__arrow-box" aria-hidden="true">
-                      <svg
-                        width="18"
-                        height="18"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="#0F172A"
-                        strokeWidth="2.2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      >
-                        <line x1="7" y1="17" x2="17" y2="7" />
-                        <polyline points="7 7 17 7 17 17" />
-                      </svg>
-                    </span>
-                  )}
+                  <span className="wk-domain-sol__arrow" aria-hidden="true">
+                    <svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2.1"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <line x1="5" y1="12" x2="19" y2="12" />
+                      <polyline points="12 5 19 12 12 19" />
+                    </svg>
+                  </span>
                 </button>
               );
             })}
@@ -118,34 +100,38 @@ export const DomainSpecificSolutions: React.FC<DomainSpecificSolutionsProps> = (
             aria-labelledby={`tab-${activeDomain.id}`}
             className="wk-domain-sol__panel"
           >
-            {/* 1. Compliance Badge (Only when provided) */}
+            <div className="wk-domain-sol__panel-body">
+              {/* Coordinated Active Industry Eyebrow */}
+              <div className="wk-domain-sol__panel-eyebrow">
+                <span className="wk-domain-sol__panel-dot" aria-hidden="true" />
+                <span>{activeDomain.name}</span>
+              </div>
 
+              {/* Main Solution Heading */}
+              <h3 className="wk-domain-sol__panel-title">{activeDomain.solutionTitle}</h3>
 
+              {/* The Operational Challenge */}
+              <div className="wk-domain-sol__section">
+                <h4 className="wk-domain-sol__section-title">The Operational Challenge</h4>
+                <p className="wk-domain-sol__section-desc">{activeDomain.challenge}</p>
+              </div>
 
-            {/* 2. Main Solution Heading */}
-            <h3 className="wk-domain-sol__panel-title">{activeDomain.solutionTitle}</h3>
-
-            {/* 3. The Operational Challenge */}
-            <div className="wk-domain-sol__section">
-              <h4 className="wk-domain-sol__section-title">The Operational Challenge</h4>
-              <p className="wk-domain-sol__section-desc">{activeDomain.challenge}</p>
+              {/* Engineering Section */}
+              <div className="wk-domain-sol__section">
+                <h4 className="wk-domain-sol__section-title">{engineeringLabel}</h4>
+                <p className="wk-domain-sol__section-desc">{activeDomain.engineering}</p>
+              </div>
             </div>
 
-            {/* 4. Engineering Section */}
-            <div className="wk-domain-sol__section">
-              <h4 className="wk-domain-sol__section-title">{engineeringLabel}</h4>
-              <p className="wk-domain-sol__section-desc">{activeDomain.engineering}</p>
-            </div>
-
-            {/* 5. Key Points with Blue Outlined Check-Circle Icons */}
+            {/* Key Outcomes with Blue Outlined Check-Circle Icons */}
             {activeDomain.bulletPoints && activeDomain.bulletPoints.length > 0 && (
               <div className="wk-domain-sol__proof-list">
                 {activeDomain.bulletPoints.map((point, index) => (
                   <div key={index} className="wk-domain-sol__proof-item">
                     <svg
                       className="wk-domain-sol__proof-icon"
-                      width="20"
-                      height="20"
+                      width="18"
+                      height="18"
                       viewBox="0 0 24 24"
                       fill="none"
                       stroke="#1887C9"
@@ -171,4 +157,3 @@ export const DomainSpecificSolutions: React.FC<DomainSpecificSolutionsProps> = (
     </section>
   );
 };
-
