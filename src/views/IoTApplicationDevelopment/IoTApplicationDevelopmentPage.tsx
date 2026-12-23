@@ -21,6 +21,7 @@ import {
   IOT_APP_OUTCOMES,
   IOT_APP_CAPABILITIES,
   IOT_APP_SOLUTIONS,
+  IOT_APP_PROCESS_STEPS,
   IOT_APP_DOMAINS,
   IOT_APP_FAQS,
 } from './iotApplicationDevelopmentData';
@@ -29,9 +30,9 @@ import './IoTApplicationDevelopmentPage.css';
 export const IoTApplicationDevelopmentPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'IoT Application Development & Smart Device Solutions | Webkorps',
+      title: 'Build Smarter, Connected, and Scalable IoT Ecosystems | Webkorps',
       description:
-        'Connect smart devices, analyze real-time telemetry at the edge, and engineer secure, scalable IoT ecosystems across industrial and consumer platforms.',
+        'Connect devices, collect real-time data, and transform physical operations into actionable business intelligence.',
       canonicalUrl: 'https://www.webkorps.com/services/iot-application-development',
     });
   }, []);
@@ -66,75 +67,93 @@ export const IoTApplicationDevelopmentPage: React.FC = () => {
         {/* Section 01: Hero Section */}
         <ServiceHero
           badge="IoT Solutions"
-          titleLine1="IoT ecosystems built for"
+          titleLine1="Build Smarter, Connected, and"
           titleLine2={
             <>
-              connected{' '}
-              <span className="wk-service-hero__title-accent">intelligence</span>{' '}
-              & scale
+              Scalable{' '}
+              <span className="wk-service-hero__title-accent">IoT Ecosystems</span>
             </>
           }
-          description="Connect smart devices, analyze real-time telemetry at the edge, and engineer secure, scalable IoT ecosystems that transform physical operations into digital intelligence."
-          ctaText="Discuss IoT Architecture"
+          description="Connect devices, collect real-time data, and transform physical operations into actionable business intelligence. Our IoT application development services help businesses build secure, connected ecosystems through smart device integration, edge computing, cloud platforms, and intelligent data analytics."
+          ctaText="Discuss Your IoT Project"
           ctaHref="/contact-us"
         />
 
-        {/* Section 02: Business Outcomes */}
+        {/* Section 02: What the Right IoT Solution Unlocks */}
         <ServiceOutcomes
           id="iot-app-outcomes"
           title={
             <>
-              What the <span className="wk-service-outcomes__title-accent">Right IoT Solution</span> Unlocks
+              Turn Connected Devices Into{' '}
+              <span className="wk-service-outcomes__title-accent">Measurable Business Value</span>
             </>
           }
-          subtitle="Turn raw sensor signals into actionable operational clarity, predictive maintenance, and autonomous efficiency."
+          subtitle="An effective IoT ecosystem does more than connect devices. It helps businesses understand what's happening across their operations, spot potential issues, and respond faster and more accurately."
           items={IOT_APP_OUTCOMES}
         />
 
-        {/* Section 03: Core Capabilities */}
+        {/* Section 03: Comprehensive IoT Engineering Capabilities */}
         <ServiceCapabilities
           id="iot-app-capabilities"
           title={
             <>
-              Comprehensive <span className="wk-capabilities__title-accent">IoT Engineering</span> Capabilities
+              End-to-End IoT Development{' '}
+              <span className="wk-capabilities__title-accent">From Device to Cloud</span>
             </>
           }
-          subtitle="From embedded edge firmware to cloud telemetry data pipelines, we engineer complete IoT ecosystems."
+          subtitle="We engineer complete IoT ecosystems that bring together hardware, embedded software, connectivity, cloud infrastructure, and application interfaces."
           items={IOT_APP_CAPABILITIES}
         />
 
-        {/* Section 04: Software for Every Business */}
+        {/* Section 04: IoT Systems for Every Business */}
         <SoftwareForEveryBusiness
           id="iot-solutions-every-business"
-          titleAccent="IoT Systems"
-          titleRest="for Every Business."
-          subtitle="Connected device ecosystems, edge computing, and real-time telemetry platforms."
+          titleAccent="Connected Solutions"
+          titleRest="Designed Around Real Operational Needs"
+          subtitle="We develop IoT applications that connect physical assets with digital platforms, helping businesses improve monitoring, automation, and operational intelligence."
           items={IOT_APP_SOLUTIONS}
         />
 
-        {/* Section 05: Proven Delivery Process */}
-        <ProvenDeliveryProcess />
+        {/* Section 05: Development Process */}
+        <ProvenDeliveryProcess
+          title={
+            <>
+              From Product Concept to{' '}
+              <span className="wk-delivery-proc__title-accent">Connected Deployment</span>
+            </>
+          }
+          subtitle="We follow a structured engineering process to develop IoT solutions that align with your hardware requirements, connectivity needs, business goals, and deployment environment."
+          steps={IOT_APP_PROCESS_STEPS}
+        />
 
-        {/* Section 06: Future-Ready IoT Stack */}
+        {/* Section 06: Technology Stack */}
         <TechnologyExpertise
-          titlePart1="IoT & Edge"
-          titlePart2="Technology Stack"
-          subtitle="We engineer connected solutions utilizing proven IoT protocols, cloud brokers, and time-series engines."
+          titlePart1="The Technologies Behind"
+          titlePart2="Connected Intelligence"
+          subtitle="We use established IoT protocols, embedded development technologies, cloud platforms, and data management tools to build connected solutions suited to different hardware and operational environments."
         />
 
         {/* Section 07: Real Businesses. Real Impact. */}
-        <RealBusinessesRealImpact />
+        <RealBusinessesRealImpact
+          title={
+            <>
+              Building Digital Solutions That{' '}
+              <span className="wk-real-impact__title-accent">Solve Business Challenges</span>
+            </>
+          }
+          subtitle="We help organizations address operational challenges through connected applications, intelligent automation, and integrated digital platforms."
+        />
 
-        {/* Section 08: Domain-Specific Solutions */}
+        {/* Section 08: Industry Section */}
         <DomainSpecificSolutions
           id="iot-domain-solutions"
           title={
             <>
-              Connected IoT Solutions{' '}
-              <span className="wk-domain-sol__title-accent">Across Industries</span>
+              Industry-Specific IoT Applications That{' '}
+              <span className="wk-domain-sol__title-accent">Improve Operational Performance</span>
             </>
           }
-          subtitle="From factory shop-floors to smart hospital wards, we deploy resilient IoT architectures tailored to industrial operating environments."
+          subtitle="From manufacturing facilities to connected healthcare environments, we build IoT solutions around industry-specific equipment, workflows, and data requirements."
           engineeringLabel="Webkorps IoT Engineering"
           domains={IOT_APP_DOMAINS}
         />
@@ -143,9 +162,17 @@ export const IoTApplicationDevelopmentPage: React.FC = () => {
         <BrandTrustStrip variant="services" />
 
         {/* Section 10: Client Testimonials */}
-        <ClientTestimonials />
+        <ClientTestimonials
+          title={
+            <>
+              Building Long-Term Partnerships{' '}
+              <span className="wk-testimonials__title-accent">Through Technology</span>
+            </>
+          }
+          subtitle="Our client relationships reflect our focus on understanding business requirements, developing practical solutions, and supporting long-term digital initiatives."
+        />
 
-        {/* Section 11 & 12: Frequently Asked Questions & Still Have Questions? */}
+        {/* Section 11 & 12: Frequently Asked Questions & CTA */}
         <FAQ
           id="iot-app-faq"
           title={
@@ -157,8 +184,8 @@ export const IoTApplicationDevelopmentPage: React.FC = () => {
           items={IOT_APP_FAQS}
           showCta={true}
           ctaProps={{
-            title: 'Have an IoT hardware or software idea?',
-            desc: "Let's review your device specs and outline a secure, scalable connected architecture.",
+            title: 'Have an IoT Product or Connected Device Idea?',
+            desc: "Let's explore how hardware, software, and cloud technologies can work together to bring your connected product or industrial IoT initiative to life.",
             buttonText: 'Book an IoT Strategy Session',
             buttonHref: '/contact-us',
           }}
@@ -173,4 +200,3 @@ export const IoTApplicationDevelopmentPage: React.FC = () => {
     </div>
   );
 };
-
