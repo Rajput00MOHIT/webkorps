@@ -21,6 +21,7 @@ import {
   CLOUD_APP_OUTCOMES,
   CLOUD_APP_CAPABILITIES,
   CLOUD_APP_SOLUTIONS,
+  CLOUD_APP_PROCESS_STEPS,
   CLOUD_APP_DOMAINS,
   CLOUD_APP_FAQS,
 } from './cloudApplicationDevelopmentData';
@@ -29,9 +30,9 @@ import './CloudApplicationDevelopmentPage.css';
 export const CloudApplicationDevelopmentPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Cloud Application Development & DevOps Services | Webkorps',
+      title: 'Build Scalable, Secure, and Future-Ready Cloud Applications | Webkorps',
       description:
-        'Modernize infrastructure, automate continuous delivery, and engineer elastic, secure cloud-native architectures across AWS, Azure, and Google Cloud.',
+        'Modernize your infrastructure and accelerate business growth with cloud application development services built around performance, flexibility, and reliability.',
       canonicalUrl: 'https://www.webkorps.com/services/cloud-application-development',
     });
   }, []);
@@ -66,75 +67,93 @@ export const CloudApplicationDevelopmentPage: React.FC = () => {
         {/* Section 01: Hero Section */}
         <ServiceHero
           badge="Cloud Solutions"
-          titleLine1="Cloud platforms built for"
+          titleLine1="Build Scalable, Secure, and"
           titleLine2={
             <>
-              maximum{' '}
-              <span className="wk-service-hero__title-accent">resilience</span>{' '}
-              & scale
+              Future-Ready{' '}
+              <span className="wk-service-hero__title-accent">Cloud Applications</span>
             </>
           }
-          description="Modernize legacy infrastructure, automate continuous delivery, and engineer elastic, secure cloud-native architectures across AWS, Azure, and Google Cloud."
-          ctaText="Discuss Cloud Strategy"
+          description="Modernize your infrastructure and accelerate business growth with cloud application development services built around performance, flexibility, and reliability. From cloud-native application development to migration and DevOps automation, we help businesses build cloud environments that adapt as their needs evolve."
+          ctaText="Discuss Your Cloud Strategy"
           ctaHref="/contact-us"
         />
 
-        {/* Section 02: Business Outcomes */}
+        {/* Section 02: What Modern Cloud Architecture Delivers */}
         <ServiceOutcomes
           id="cloud-app-outcomes"
           title={
             <>
-              What Modern <span className="wk-service-outcomes__title-accent">Cloud Architecture</span> Delivers
+              Make Your Infrastructure More{' '}
+              <span className="wk-service-outcomes__title-accent">Agile, Efficient, and Resilient</span>
             </>
           }
-          subtitle="Empower your systems with elasticity, enterprise security, and continuous deployment velocity."
+          subtitle="A well-designed cloud environment helps businesses respond faster to changing demands, improve operational visibility, and manage technology costs more effectively."
           items={CLOUD_APP_OUTCOMES}
         />
 
-        {/* Section 03: Core Capabilities */}
+        {/* Section 03: End-to-End Cloud & DevOps Capabilities */}
         <ServiceCapabilities
           id="cloud-app-capabilities"
           title={
             <>
-              End-to-End <span className="wk-capabilities__title-accent">Cloud & DevOps</span> Capabilities
+              Cloud Engineering Services That{' '}
+              <span className="wk-capabilities__title-accent">Support Business Growth</span>
             </>
           }
-          subtitle="From cloud migration to Kubernetes orchestration, we engineer modern cloud environments built to perform."
+          subtitle="We design, develop, and manage cloud environments that help organizations modernize applications, improve deployment efficiency, and prepare their infrastructure for future demands."
           items={CLOUD_APP_CAPABILITIES}
         />
 
-        {/* Section 04: Software for Every Business */}
+        {/* Section 04: Cloud Solutions for Every Business */}
         <SoftwareForEveryBusiness
           id="cloud-solutions-every-business"
-          titleAccent="Cloud Solutions"
-          titleRest="for Every Business."
-          subtitle="Scalable cloud-native architectures engineered for performance, security, and global reach."
+          titleAccent="Cloud Infrastructure"
+          titleRest="Designed Around Your Business Requirements"
+          subtitle="Every organization has different infrastructure requirements. We develop cloud solutions that align with your application architecture, operational priorities, security needs, and long-term growth plans."
           items={CLOUD_APP_SOLUTIONS}
         />
 
-        {/* Section 05: Proven Delivery Process */}
-        <ProvenDeliveryProcess />
+        {/* Section 05: Delivery Process */}
+        <ProvenDeliveryProcess
+          title={
+            <>
+              From Cloud Strategy to{' '}
+              <span className="wk-delivery-proc__title-accent">Deployment and Continuous Improvement</span>
+            </>
+          }
+          subtitle="We follow a structured development approach to ensure your cloud environment is designed around business requirements, technical priorities, and long-term operational goals."
+          steps={CLOUD_APP_PROCESS_STEPS}
+        />
 
-        {/* Section 06: Future-Ready Cloud Stack */}
+        {/* Section 06: Cloud & DevOps Ecosystem */}
         <TechnologyExpertise
-          titlePart1="Cloud & DevOps"
-          titlePart2="Ecosystem"
-          subtitle="We partner with leading cloud providers and leverage industry-standard infrastructure-as-code tools."
+          titlePart1="Technologies We Use to"
+          titlePart2="Build Modern Cloud Environments"
+          subtitle="We leverage established cloud platforms, development frameworks, automation tools, and monitoring technologies to create reliable and scalable cloud solutions."
         />
 
         {/* Section 07: Real Businesses. Real Impact. */}
-        <RealBusinessesRealImpact />
+        <RealBusinessesRealImpact
+          title={
+            <>
+              Technology Solutions That Deliver{' '}
+              <span className="wk-real-impact__title-accent">Measurable Business Value</span>
+            </>
+          }
+          subtitle="We help businesses solve complex operational challenges through scalable software, modern infrastructure, and connected digital platforms."
+        />
 
-        {/* Section 08: Domain-Specific Solutions */}
+        {/* Section 08: Industry Section */}
         <DomainSpecificSolutions
           id="cloud-domain-solutions"
           title={
             <>
-              Cloud Infrastructure for{' '}
-              <span className="wk-domain-sol__title-accent">Industry-Specific Workloads</span>
+              Cloud Solutions Built Around{' '}
+              <span className="wk-domain-sol__title-accent">Industry Requirements</span>
             </>
           }
-          subtitle="We engineer secure, compliant cloud architectures built to meet strict industry regulations and operational performance goals."
+          subtitle="Different industries require different levels of scalability, security, availability, and data management. We develop cloud architectures that support industry-specific applications and operational demands."
           engineeringLabel="Webkorps Cloud Engineering"
           domains={CLOUD_APP_DOMAINS}
         />
@@ -142,10 +161,10 @@ export const CloudApplicationDevelopmentPage: React.FC = () => {
         {/* Section 09: Trusted by Fast-Growing Companies */}
         <BrandTrustStrip variant="services" />
 
-        {/* Section 09: Client Testimonials */}
-        <ClientTestimonials />
+        {/* Section 10: Client Testimonials */}
+        <ClientTestimonials subtitle="Our client relationships reflect our commitment to understanding business requirements, delivering practical technology solutions, and supporting digital growth." />
 
-        {/* Section 10 & 11: Frequently Asked Questions & Still Have Questions? */}
+        {/* Section 11 & 12: Frequently Asked Questions & CTA */}
         <FAQ
           id="cloud-app-faq"
           title={
@@ -157,9 +176,9 @@ export const CloudApplicationDevelopmentPage: React.FC = () => {
           items={CLOUD_APP_FAQS}
           showCta={true}
           ctaProps={{
-            title: 'Ready to modernize your cloud?',
-            desc: "Let's review your current infrastructure and outline a clear modernization roadmap.",
-            buttonText: 'Book a Cloud Consultation',
+            title: 'Build a Cloud Foundation That Grows With Your Business',
+            desc: "Move beyond infrastructure limitations with scalable cloud applications, automated delivery workflows, and secure cloud environments designed for evolving business needs. Let's discuss your requirements and build a cloud strategy that supports your next stage of growth.",
+            buttonText: 'Talk to Our Cloud Experts',
             buttonHref: '/contact-us',
           }}
         />
@@ -173,4 +192,3 @@ export const CloudApplicationDevelopmentPage: React.FC = () => {
     </div>
   );
 };
-
