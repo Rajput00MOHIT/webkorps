@@ -27,7 +27,7 @@
 
 .wk-service-outcomes__header {
   text-align: left;
-  max-width: 720px;
+  max-width: 900px;
   opacity: 0;
   transform: translateY(16px);
   transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
@@ -59,6 +59,7 @@
   line-height: 1.55;
   color: #475569;
   margin: 10px 0 0;
+  max-width: 720px;
 }
 
 /* Cards Band */
