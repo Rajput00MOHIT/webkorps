@@ -21,6 +21,7 @@ import {
   WEB_DEV_OUTCOMES,
   WEB_DEV_CAPABILITIES,
   WEB_DEV_SOLUTIONS,
+  WEB_DEV_PROCESS_STEPS,
   WEB_DEV_DOMAINS,
   WEB_DEV_FAQS,
 } from './webDevelopmentData';
@@ -29,9 +30,9 @@ import './WebDevelopmentPage.css';
 export const WebDevelopmentPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Web Development Services | Custom Web Applications | Webkorps',
+      title: 'Build Scalable Web Solutions That Accelerate Business Growth | Webkorps',
       description:
-        'Build fast, secure, and scalable web applications tailored to your business goals: React, Next.js, enterprise portals, full-stack APIs, and cloud-native web platforms.',
+        'Transform your business requirements into powerful digital experiences with custom web development solutions.',
       canonicalUrl: 'https://www.webkorps.com/services/web-development',
     });
   }, []);
@@ -66,75 +67,95 @@ export const WebDevelopmentPage: React.FC = () => {
         {/* Section 01: Hero Section */}
         <ServiceHero
           badge="Web Development"
-          titleLine1="Web platforms that drive"
+          titleLine1="Build Scalable Web Solutions"
           titleLine2={
             <>
-              real{' '}
-              <span className="wk-service-hero__title-accent">business</span>{' '}
-              growth
+              That Accelerate{' '}
+              <span className="wk-service-hero__title-accent">Business Growth</span>
             </>
           }
-          description="From modern responsive web applications to enterprise cloud portals, we architect high-performance web platforms tailored to your operational goals."
+          description="Transform your business requirements into powerful digital experiences with custom web development solutions. We build secure, responsive, and scalable web applications that streamline operations, improve customer engagement, and support long-term business growth."
           ctaText="Discuss Your Web Project"
           ctaHref="/contact-us"
         />
 
-        {/* Section 02: Business Outcomes */}
+        {/* Section 02: What Modern Web Engineering Delivers */}
         <ServiceOutcomes
           id="web-dev-outcomes"
           title={
             <>
-              What Modern <span className="wk-service-outcomes__title-accent">Web Engineering</span> Delivers
+              Web Solutions Designed for{' '}
+              <span className="wk-service-outcomes__title-accent">Performance, Security, and Growth</span>
             </>
           }
-          subtitle="Empower your brand with high-performance web architecture engineered for speed, conversions, and seamless scalability."
+          subtitle="Create better digital experiences with modern web architecture that improves performance, simplifies user journeys, and supports evolving business requirements."
           items={WEB_DEV_OUTCOMES}
         />
 
-        {/* Section 03: Core Capabilities */}
+        {/* Section 03: Web Development Capabilities */}
         <ServiceCapabilities
           id="web-dev-capabilities"
           title={
             <>
-              Comprehensive <span className="wk-capabilities__title-accent">Web Development</span> Capabilities
+              End-to-End{' '}
+              <span className="wk-capabilities__title-accent">Web Development Solutions</span>{' '}
+              for Modern Businesses
             </>
           }
-          subtitle="From concept to continuous deployment, we engineer resilient web platforms that scale with your growth."
+          subtitle="From custom applications to enterprise platforms, we develop web solutions that align with your business goals, simplify complex workflows, and create opportunities for growth."
           items={WEB_DEV_CAPABILITIES}
         />
 
-        {/* Section 04: Software for Every Business */}
+        {/* Section 04: Web Solutions for Every Business */}
         <SoftwareForEveryBusiness
           id="web-solutions-every-business"
-          titleAccent="Web Solutions"
-          titleRest="for Every Business."
-          subtitle="Tailored web platforms engineered for every business model and operational need."
+          titleAccent="Custom Web Platforms"
+          titleRest="Built Around Your Business Model"
+          subtitle="Every business has different operational requirements. We develop web platforms that support your workflows, improve digital experiences, and help you manage business operations more effectively."
           items={WEB_DEV_SOLUTIONS}
         />
 
-        {/* Section 05: Proven Delivery Process */}
-        <ProvenDeliveryProcess />
+        {/* Section 05: Development Process */}
+        <ProvenDeliveryProcess
+          title={
+            <>
+              A Structured Approach to Building{' '}
+              <span className="wk-delivery-proc__title-accent">Successful Web Applications</span>
+            </>
+          }
+          subtitle="We follow a collaborative and transparent development process to turn your business requirements into reliable web solutions while maintaining quality, performance, and scalability."
+          steps={WEB_DEV_PROCESS_STEPS}
+        />
 
-        {/* Section 06: Future-Ready Technology */}
+        {/* Section 06: Technology Stack */}
         <TechnologyExpertise
-          titlePart1="Future-Ready"
-          titlePart2="Technology"
-          subtitle="We use reliable, modern web frameworks and cloud infrastructure to build secure, scalable solutions."
+          titlePart1="Modern Technologies for"
+          titlePart2="Scalable Web Development"
+          subtitle="We leverage reliable programming languages, frameworks, databases, and cloud technologies to develop high-performing web applications that support business growth and changing technical requirements."
         />
 
         {/* Section 07: Real Businesses. Real Impact. */}
-        <RealBusinessesRealImpact />
+        <RealBusinessesRealImpact
+          title={
+            <>
+              Web Solutions That Address{' '}
+              <span className="wk-real-impact__title-accent">Real Business Challenges</span>
+            </>
+          }
+          subtitle="We build custom web applications that help organizations simplify complex processes, improve customer experiences, and create more connected business operations."
+        />
 
-        {/* Section 08: Domain-Specific Solutions */}
+        {/* Section 08: Industry Section */}
         <DomainSpecificSolutions
           id="web-domain-solutions"
           title={
             <>
-              Web Solutions Built for{' '}
-              <span className="wk-domain-sol__title-accent">Industry Requirements</span>
+              Industry-Focused{' '}
+              <span className="wk-domain-sol__title-accent">Web Applications</span>{' '}
+              for Complex Business Needs
             </>
           }
-          subtitle="We architect compliant, high-performance web applications tailored to the precise operational demands of each industry sector."
+          subtitle="Different industries require different digital capabilities. We develop web applications tailored to industry-specific workflows, operational requirements, customer expectations, and security needs."
           engineeringLabel="Webkorps Web Engineering"
           domains={WEB_DEV_DOMAINS}
         />
@@ -143,9 +164,9 @@ export const WebDevelopmentPage: React.FC = () => {
         <BrandTrustStrip variant="services" />
 
         {/* Section 10: Client Testimonials */}
-        <ClientTestimonials />
+        <ClientTestimonials subtitle="Our client partnerships reflect our commitment to technical expertise, transparent communication, and delivering digital solutions that create meaningful business value." />
 
-        {/* Section 11 & 12: Frequently Asked Questions & Still Have Questions? */}
+        {/* Section 11 & 12: Frequently Asked Questions & CTA */}
         <FAQ
           id="web-dev-faq"
           title={
@@ -153,12 +174,12 @@ export const WebDevelopmentPage: React.FC = () => {
               Frequently Asked <span className="wk-faq__title-accent">Questions</span>
             </>
           }
-          subtitle="Got questions about web development? Here are clear answers to common inquiries."
+          subtitle="Explore answers to common questions about custom web development, technology selection, project timelines, application security, and ongoing support."
           items={WEB_DEV_FAQS}
           showCta={true}
           ctaProps={{
-            title: 'Have a project in mind?',
-            desc: "Let's discuss how our web development team can help bring your digital vision to life.",
+            title: 'Have a Web Development Project in Mind?',
+            desc: 'Not sure which technology or development approach is right for your business? Connect with our experts to discuss your requirements, evaluate possibilities, and identify the right solution for your goals.',
             buttonText: 'Book a Consultation',
             buttonHref: '/contact-us',
           }}
@@ -173,4 +194,3 @@ export const WebDevelopmentPage: React.FC = () => {
     </div>
   );
 };
-
