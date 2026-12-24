@@ -3,8 +3,13 @@ import mobileAppCustomImg from '../../assets/services/custom-software-capabiliti
 import serviceMobileImg from '../../assets/services/service-mobile.png';
 import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
 import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
-import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
-import ecommerceImg from '../../assets/services/services-overview/custom_software.png';
+import onDemandAppImg from '../../assets/services/mobile-app/on-demand-app.png';
+import flutterAppImg from '../../assets/services/mobile-app/flutter-app.png';
+import nativeMobileAppImg from '../../assets/services/mobile-app/native-mobile-app.png';
+import reactNativeAppImg from '../../assets/services/custom-web-development/custom-web-applications.png';
+import crossPlatformAppImg from '../../assets/services/custom-software/product-discovery-strategy.png';
+import ecommerceAppImg from '../../assets/services/industries/e-com.png';
+import arVrAppImg from '../../assets/services/services-overview/blockchain.png';
 import iotImg from '../../assets/services/services-overview/IOT.png';
 import webDevImg from '../../assets/services/services-overview/web development.png';
 
@@ -91,7 +96,7 @@ export const MOBILE_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'On-Demand App Development',
     description:
       'Provide convenience and efficiency to your customers through our on-demand application development services. We design responsive and user-friendly applications that address real-time needs across multiple industries.',
-    image: serviceMobileImg,
+    image: onDemandAppImg,
     imageAlt: 'On-demand app development 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -113,7 +118,7 @@ export const MOBILE_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'Flutter App Development',
     description:
       'Accelerate the app development process with our Flutter app development services, which provide cross-platform solutions that deliver a native-like user experience on both iOS and Android platforms while optimizing costs.',
-    image: mobileDevImg,
+    image: flutterAppImg,
     imageAlt: 'Flutter app development 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -124,7 +129,7 @@ export const MOBILE_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'React Native App Development',
     description:
       'Utilize the benefits of React Native to create high-performance, cross-platform mobile applications. We develop applications that guarantee a smooth user experience while reducing both development time and expenses.',
-    image: serviceMobileImg,
+    image: reactNativeAppImg,
     imageAlt: 'React Native app development 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -135,7 +140,7 @@ export const MOBILE_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'Native Mobile App Development',
     description:
       'Experience superior performance with our native mobile application development services. We specialize in the creation of platform-specific applications optimized for iOS and Android, thereby delivering a seamless & efficient user experience.',
-    image: mobileAppCustomImg,
+    image: nativeMobileAppImg,
     imageAlt: 'Native mobile app development 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -146,7 +151,7 @@ export const MOBILE_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'Cross-Platform App Development',
     description:
       'Widen your audience reach with our cross-platform app development services. By employing a single codebase, we ensure that applications perform seamlessly on both iOS and Android devices.',
-    image: enterpriseImg,
+    image: crossPlatformAppImg,
     imageAlt: 'Cross-platform app development 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -157,7 +162,7 @@ export const MOBILE_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'E-Commerce App Development',
     description:
       'Elevate your online business with our e-commerce application development services. We design secure, feature-rich shopping applications equipped with seamless payment integration, personalized recommendations, and intuitive user interfaces.',
-    image: ecommerceImg,
+    image: ecommerceAppImg,
     imageAlt: 'E-commerce app development 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -201,7 +206,7 @@ export const MOBILE_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'AR/VR App Development',
     description:
       'Enhance customer engagement through advanced AR and VR technology. Our AR/VR app development services facilitate the creation of immersive experiences that revolutionize user interaction and offer innovative solutions.',
-    image: cloudDevopsImg,
+    image: arVrAppImg,
     imageAlt: 'AR and VR app development 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
