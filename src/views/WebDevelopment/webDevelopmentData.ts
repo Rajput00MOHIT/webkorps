@@ -11,10 +11,10 @@ import customSoftwareImg from '../../assets/Webkorps/web-development/10-e-commer
 import integrationsImg from '../../assets/Webkorps/web-development/11-api-development-and-integration.png';
 import webMaintenanceImg from '../../assets/Webkorps/web-development/12-website-maintenance-and-support.png';
 
-import automateImg from '../../assets/Webkorps 2/web-development/outcomes/01-high-performance-web-applications.png';
-import seamlessExpImg from '../../assets/Webkorps 2/web-development/outcomes/02-seamless-user-experiences.png';
-import smarterDecisionsImg from '../../assets/Webkorps 2/web-development/outcomes/03-enterprise-grade-security.png';
-import scaleLimitsImg from '../../assets/Webkorps 2/web-development/outcomes/04-scalable-web-architecture.png';
+import automateImg from '../../assets/Webkorps 3/web-development/outcomes/01-high-performance-web-applications.png';
+import smarterDecisionsImg from '../../assets/Webkorps 3/web-development/outcomes/03-enterprise-grade-security.png';
+import seamlessExpImg from '../../assets/Webkorps 3/web-development/outcomes/02-seamless-user-experiences.png';
+import scaleLimitsImg from '../../assets/Webkorps 3/web-development/outcomes/04-scalable-web-architecture.png';
 
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { CapabilityItem } from '../../components/ServiceCapabilities';

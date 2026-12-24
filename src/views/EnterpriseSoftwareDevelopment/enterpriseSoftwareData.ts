@@ -11,10 +11,10 @@ import digitalTransformImg from '../../assets/Webkorps/enterprise-software-devel
 import cyberSecurityImg from '../../assets/Webkorps/enterprise-software-development/11-cybersecurity-services.png';
 import itServiceImg from '../../assets/Webkorps/enterprise-software-development/12-application-maintenance-support.png';
 
-import automateImg from '../../assets/Webkorps 2/enterprise-software-development/outcomes/01-streamlined-business-operations.png';
-import smarterDecisionsImg from '../../assets/Webkorps 2/enterprise-software-development/outcomes/02-unified-business-intelligence.png';
-import seamlessExpImg from '../../assets/Webkorps 2/enterprise-software-development/outcomes/03-seamless-system-integration.png';
-import scaleLimitsImg from '../../assets/Webkorps 2/enterprise-software-development/outcomes/04-enterprise-security-governance.png';
+import automateImg from '../../assets/Webkorps 3/enterprise-software-development/outcomes/01-streamlined-business-operations.png';
+import smarterDecisionsImg from '../../assets/Webkorps 3/enterprise-software-development/outcomes/02-unified-business-intelligence.png';
+import seamlessExpImg from '../../assets/Webkorps 3/enterprise-software-development/outcomes/03-seamless-system-integration.png';
+import scaleLimitsImg from '../../assets/Webkorps 3/enterprise-software-development/outcomes/04-enterprise-security-governance.png';
 
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { CapabilityItem } from '../../components/ServiceCapabilities';

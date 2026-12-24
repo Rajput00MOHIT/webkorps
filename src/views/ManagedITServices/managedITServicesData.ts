@@ -7,10 +7,10 @@ import customSoftwareImg from '../../assets/Webkorps/managed-it-services/06-appl
 import cyberSecurityImg from '../../assets/Webkorps/managed-it-services/07-managed-security-services.png';
 import integrationsImg from '../../assets/Webkorps/managed-it-services/08-database-managed-services.png';
 
-import automateImg from '../../assets/Webkorps 2/managed-it-services/outcomes/01-improved-infrastructure-reliability.png';
-import smarterDecisionsImg from '../../assets/Webkorps 2/managed-it-services/outcomes/02-faster-it-incident-resolution.png';
-import seamlessExpImg from '../../assets/Webkorps 2/managed-it-services/outcomes/03-stronger-cybersecurity-protection.png';
-import scaleLimitsImg from '../../assets/Webkorps 2/managed-it-services/outcomes/04-predictable-it-management-costs.png';
+import automateImg from '../../assets/Webkorps 3/managed-it-services/outcomes/01-improved-infrastructure-reliability.png';
+import smarterDecisionsImg from '../../assets/Webkorps 3/managed-it-services/outcomes/02-faster-it-incident-resolution.png';
+import seamlessExpImg from '../../assets/Webkorps 3/managed-it-services/outcomes/03-stronger-cybersecurity-protection.png';
+import scaleLimitsImg from '../../assets/Webkorps 3/managed-it-services/outcomes/04-predictable-it-management-costs.png';
 
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { CapabilityItem } from '../../components/ServiceCapabilities';

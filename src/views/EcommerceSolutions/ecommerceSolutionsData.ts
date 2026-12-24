@@ -8,10 +8,10 @@ import ecomImg from '../../assets/Webkorps/ecommerce-solutions/07-platform-based
 import cloudDevopsImg from '../../assets/Webkorps/ecommerce-solutions/08-e-commerce-migration-and-upgrades.png';
 import itServiceImg from '../../assets/Webkorps/ecommerce-solutions/09-e-commerce-support-and-optimization.png';
 
-import seamlessExpImg from '../../assets/Webkorps 2/ecommerce-solutions/outcomes/01-optimized-shopping-experiences.png';
-import automateImg from '../../assets/Webkorps 2/ecommerce-solutions/outcomes/02-connected-commerce-operations.png';
-import scaleLimitsImg from '../../assets/Webkorps 2/ecommerce-solutions/outcomes/03-scalable-commerce-infrastructure.png';
-import smarterDecisionsImg from '../../assets/Webkorps 2/ecommerce-solutions/outcomes/04-global-commerce-capabilities.png';
+import seamlessExpImg from '../../assets/Webkorps 3/ecommerce-solutions/outcomes/01-optimized-shopping-experiences.png';
+import automateImg from '../../assets/Webkorps 3/ecommerce-solutions/outcomes/02-connected-commerce-operations.png';
+import scaleLimitsImg from '../../assets/Webkorps 3/ecommerce-solutions/outcomes/03-scalable-commerce-infrastructure.png';
+import smarterDecisionsImg from '../../assets/Webkorps 3/ecommerce-solutions/outcomes/04-global-commerce-capabilities.png';
 
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { CapabilityItem } from '../../components/ServiceCapabilities';

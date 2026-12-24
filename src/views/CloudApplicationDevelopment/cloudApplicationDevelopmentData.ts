@@ -12,10 +12,10 @@ import customSoftwareImg from '../../assets/Webkorps/cloud-application-developme
 import cloudDeploymentImg from '../../assets/Webkorps/cloud-application-development/12-cloud-deployment.png';
 import cloudSupportImg from '../../assets/Webkorps/cloud-application-development/13-cloud-support-maintenance.png';
 
-import scaleLimitsImg from '../../assets/Webkorps 2/cloud-application-development/outcomes/01-scalable-cloud-infrastructure.png';
-import automateImg from '../../assets/Webkorps 2/cloud-application-development/outcomes/02-faster-software-delivery.png';
-import smarterDecisionsImg from '../../assets/Webkorps 2/cloud-application-development/outcomes/03-optimized-cloud-spending.png';
-import seamlessExpImg from '../../assets/Webkorps 2/cloud-application-development/outcomes/04-secure-cloud-environments.png';
+import scaleLimitsImg from '../../assets/Webkorps 3/cloud-application-development/outcomes/01-scalable-cloud-infrastructure.png';
+import automateImg from '../../assets/Webkorps 3/cloud-application-development/outcomes/02-faster-software-delivery.png';
+import smarterDecisionsImg from '../../assets/Webkorps 3/cloud-application-development/outcomes/03-optimized-cloud-spending.png';
+import seamlessExpImg from '../../assets/Webkorps 3/cloud-application-development/outcomes/04-secure-cloud-environments.png';
 
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { CapabilityItem } from '../../components/ServiceCapabilities';

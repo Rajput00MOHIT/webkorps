@@ -6,10 +6,10 @@ import itServiceImg from '../../assets/Webkorps/salesforce-development/05-salesf
 import customSoftwareImg from '../../assets/Webkorps/salesforce-development/06-salesforce-app-development.png';
 import cloudDevopsImg from '../../assets/Webkorps/salesforce-development/07-force-com-development.png';
 
-import automateImg from '../../assets/Webkorps 2/salesforce-development/outcomes/01-faster-sales-processes.png';
-import smarterDecisionsImg from '../../assets/Webkorps 2/salesforce-development/outcomes/02-a-unified-customer-view.png';
-import seamlessExpImg from '../../assets/Webkorps 2/salesforce-development/outcomes/03-connected-enterprise-systems.png';
-import scaleLimitsImg from '../../assets/Webkorps 2/salesforce-development/outcomes/04-better-data-control-security.png';
+import automateImg from '../../assets/Webkorps 3/salesforce-development/outcomes/01-faster-sales-processes.png';
+import smarterDecisionsImg from '../../assets/Webkorps 3/salesforce-development/outcomes/02-a-unified-customer-view.png';
+import seamlessExpImg from '../../assets/Webkorps 3/salesforce-development/outcomes/03-connected-enterprise-systems.png';
+import scaleLimitsImg from '../../assets/Webkorps 3/salesforce-development/outcomes/04-better-data-control-security.png';
 
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { CapabilityItem } from '../../components/ServiceCapabilities';
