@@ -10,10 +10,10 @@ import industrialIotImg from '../../assets/Webkorps/iot-application-development/
 import cloudDevopsImg from '../../assets/Webkorps/iot-application-development/10-iot-application-upgrade-modernization.png';
 import itServiceImg from '../../assets/Webkorps/iot-application-development/11-iot-application-management-support.png';
 
-import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
-import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';
-import seamlessExpImg from '../../assets/services/business-outcomes/seamless-experiences.png';
-import scaleLimitsImg from '../../assets/services/business-outcomes/scale-without-limits.png';
+import smarterDecisionsImg from '../../assets/Webkorps 2/iot-application-development/outcomes/01-real-time-operational-visibility.png';
+import automateImg from '../../assets/Webkorps 2/iot-application-development/outcomes/02-predictive-maintenance-asset-health.png';
+import seamlessExpImg from '../../assets/Webkorps 2/iot-application-development/outcomes/03-intelligent-automation.png';
+import scaleLimitsImg from '../../assets/Webkorps 2/iot-application-development/outcomes/04-secure-device-connectivity.png';
 
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { CapabilityItem } from '../../components/ServiceCapabilities';

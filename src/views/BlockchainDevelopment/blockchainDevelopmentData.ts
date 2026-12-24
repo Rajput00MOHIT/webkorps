@@ -5,10 +5,10 @@ import enterpriseImg from '../../assets/Webkorps/blockchain-development/04-rwa-t
 import integrationsImg from '../../assets/Webkorps/blockchain-development/05-layer-2-rollups-cross-chain-bridges.png';
 import cloudDevopsImg from '../../assets/Webkorps/blockchain-development/06-chainlink-oracles-decentralized-data.png';
 
-import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
-import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';
-import seamlessExpImg from '../../assets/services/business-outcomes/seamless-experiences.png';
-import scaleLimitsImg from '../../assets/services/business-outcomes/scale-without-limits.png';
+import automateImg from '../../assets/Webkorps 2/blockchain-development/outcomes/01-immutable-trust.png';
+import smarterDecisionsImg from '../../assets/Webkorps 2/blockchain-development/outcomes/02-autonomous-smart-contracts.png';
+import seamlessExpImg from '../../assets/Webkorps 2/blockchain-development/outcomes/03-real-world-asset-tokenization.png';
+import scaleLimitsImg from '../../assets/Webkorps 2/blockchain-development/outcomes/04-audited-smart-security.png';
 
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { CapabilityItem } from '../../components/ServiceCapabilities';

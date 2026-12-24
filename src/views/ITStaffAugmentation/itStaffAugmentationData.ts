@@ -5,10 +5,10 @@ import cloudDevopsImg from '../../assets/Webkorps/it-staff-augmentation/04-on-de
 import mobileAppsImg from '../../assets/Webkorps/it-staff-augmentation/05-remote-on-site-it-staffing-solutions.png';
 import discoveryImg from '../../assets/Webkorps/it-staff-augmentation/06-on-demand-staff-augmentation.png';
 
-import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
-import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';
-import seamlessExpImg from '../../assets/services/business-outcomes/seamless-experiences.png';
-import scaleLimitsImg from '../../assets/services/business-outcomes/scale-without-limits.png';
+import automateImg from '../../assets/Webkorps 2/it-staff-augmentation/outcomes/01-faster-access-to-skilled-developers.png';
+import smarterDecisionsImg from '../../assets/Webkorps 2/it-staff-augmentation/outcomes/02-technical-skills-you-can-rely-on.png';
+import seamlessExpImg from '../../assets/Webkorps 2/it-staff-augmentation/outcomes/03-seamless-team-integration.png';
+import scaleLimitsImg from '../../assets/Webkorps 2/it-staff-augmentation/outcomes/04-flexible-team-scaling.png';
 
 import onHireImg from '../../assets/about/engagement-models/on-hire.jpg';
 import fixedCostImg from '../../assets/about/engagement-models/fixed-cost.jpg';

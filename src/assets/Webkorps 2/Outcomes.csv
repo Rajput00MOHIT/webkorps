@@ -1,0 +1,48 @@
+Page,Section,Order,Card,PNG
+https://webkorps.vercel.app/services/blockchain-development,Outcomes,1,Immutable Trust,blockchain-development/outcomes/01-immutable-trust.png
+https://webkorps.vercel.app/services/blockchain-development,Outcomes,2,Autonomous Smart Contracts,blockchain-development/outcomes/02-autonomous-smart-contracts.png
+https://webkorps.vercel.app/services/blockchain-development,Outcomes,3,Real-World Asset Tokenization,blockchain-development/outcomes/03-real-world-asset-tokenization.png
+https://webkorps.vercel.app/services/blockchain-development,Outcomes,4,Audited Smart Security,blockchain-development/outcomes/04-audited-smart-security.png
+https://webkorps.vercel.app/services/cloud-application-development,Outcomes,1,Scalable Cloud Infrastructure,cloud-application-development/outcomes/01-scalable-cloud-infrastructure.png
+https://webkorps.vercel.app/services/cloud-application-development,Outcomes,2,Faster Software Delivery,cloud-application-development/outcomes/02-faster-software-delivery.png
+https://webkorps.vercel.app/services/cloud-application-development,Outcomes,3,Optimized Cloud Spending,cloud-application-development/outcomes/03-optimized-cloud-spending.png
+https://webkorps.vercel.app/services/cloud-application-development,Outcomes,4,Secure Cloud Environments,cloud-application-development/outcomes/04-secure-cloud-environments.png
+https://webkorps.vercel.app/services/custom-software-development,Outcomes,1,Automate Business Operations,custom-software-development/outcomes/01-automate-business-operations.png
+https://webkorps.vercel.app/services/custom-software-development,Outcomes,2,Make Smarter Business Decisions,custom-software-development/outcomes/02-make-smarter-business-decisions.png
+https://webkorps.vercel.app/services/custom-software-development,Outcomes,3,Create Connected Experiences,custom-software-development/outcomes/03-create-connected-experiences.png
+https://webkorps.vercel.app/services/custom-software-development,Outcomes,4,Scale with Confidence,custom-software-development/outcomes/04-scale-with-confidence.png
+https://webkorps.vercel.app/services/ecommerce-solutions,Outcomes,1,Optimized Shopping Experiences,ecommerce-solutions/outcomes/01-optimized-shopping-experiences.png
+https://webkorps.vercel.app/services/ecommerce-solutions,Outcomes,2,Connected Commerce Operations,ecommerce-solutions/outcomes/02-connected-commerce-operations.png
+https://webkorps.vercel.app/services/ecommerce-solutions,Outcomes,3,Scalable Commerce Infrastructure,ecommerce-solutions/outcomes/03-scalable-commerce-infrastructure.png
+https://webkorps.vercel.app/services/ecommerce-solutions,Outcomes,4,Global Commerce Capabilities,ecommerce-solutions/outcomes/04-global-commerce-capabilities.png
+https://webkorps.vercel.app/services/enterprise-software-development,Outcomes,1,Streamlined Business Operations,enterprise-software-development/outcomes/01-streamlined-business-operations.png
+https://webkorps.vercel.app/services/enterprise-software-development,Outcomes,2,Unified Business Intelligence,enterprise-software-development/outcomes/02-unified-business-intelligence.png
+https://webkorps.vercel.app/services/enterprise-software-development,Outcomes,3,Seamless System Integration,enterprise-software-development/outcomes/03-seamless-system-integration.png
+https://webkorps.vercel.app/services/enterprise-software-development,Outcomes,4,Enterprise Security & Governance,enterprise-software-development/outcomes/04-enterprise-security-governance.png
+https://webkorps.vercel.app/services/iot-application-development,Outcomes,1,Real-Time Operational Visibility,iot-application-development/outcomes/01-real-time-operational-visibility.png
+https://webkorps.vercel.app/services/iot-application-development,Outcomes,2,Predictive Maintenance & Asset Health,iot-application-development/outcomes/02-predictive-maintenance-asset-health.png
+https://webkorps.vercel.app/services/iot-application-development,Outcomes,3,Intelligent Automation,iot-application-development/outcomes/03-intelligent-automation.png
+https://webkorps.vercel.app/services/iot-application-development,Outcomes,4,Secure Device Connectivity,iot-application-development/outcomes/04-secure-device-connectivity.png
+https://webkorps.vercel.app/services/it-staff-augmentation,Outcomes,1,Faster Access to Skilled Developers,it-staff-augmentation/outcomes/01-faster-access-to-skilled-developers.png
+https://webkorps.vercel.app/services/it-staff-augmentation,Outcomes,2,Technical Skills You Can Rely On,it-staff-augmentation/outcomes/02-technical-skills-you-can-rely-on.png
+https://webkorps.vercel.app/services/it-staff-augmentation,Outcomes,3,Seamless Team Integration,it-staff-augmentation/outcomes/03-seamless-team-integration.png
+https://webkorps.vercel.app/services/it-staff-augmentation,Outcomes,4,Flexible Team Scaling,it-staff-augmentation/outcomes/04-flexible-team-scaling.png
+https://webkorps.vercel.app/services/managed-it-services,Outcomes,1,Improved Infrastructure Reliability,managed-it-services/outcomes/01-improved-infrastructure-reliability.png
+https://webkorps.vercel.app/services/managed-it-services,Outcomes,2,Faster IT Incident Resolution,managed-it-services/outcomes/02-faster-it-incident-resolution.png
+https://webkorps.vercel.app/services/managed-it-services,Outcomes,3,Stronger Cybersecurity Protection,managed-it-services/outcomes/03-stronger-cybersecurity-protection.png
+https://webkorps.vercel.app/services/managed-it-services,Outcomes,4,Predictable IT Management Costs,managed-it-services/outcomes/04-predictable-it-management-costs.png
+https://webkorps.vercel.app/services/mobile-app-development,Outcomes,1,High-Performance User Experience,mobile-app-development/outcomes/01-high-performance-user-experience.png
+https://webkorps.vercel.app/services/mobile-app-development,Outcomes,2,Cross-Platform Development,mobile-app-development/outcomes/02-cross-platform-development.png
+https://webkorps.vercel.app/services/mobile-app-development,Outcomes,3,Seamless Offline Functionality,mobile-app-development/outcomes/03-seamless-offline-functionality.png
+https://webkorps.vercel.app/services/mobile-app-development,Outcomes,4,Secure Mobile Architecture,mobile-app-development/outcomes/04-secure-mobile-architecture.png
+https://webkorps.vercel.app/services/salesforce-development,Outcomes,1,Faster Sales Processes,salesforce-development/outcomes/01-faster-sales-processes.png
+https://webkorps.vercel.app/services/salesforce-development,Outcomes,2,A Unified Customer View,salesforce-development/outcomes/02-a-unified-customer-view.png
+https://webkorps.vercel.app/services/salesforce-development,Outcomes,3,Connected Enterprise Systems,salesforce-development/outcomes/03-connected-enterprise-systems.png
+https://webkorps.vercel.app/services/salesforce-development,Outcomes,4,Better Data Control & Security,salesforce-development/outcomes/04-better-data-control-security.png
+https://webkorps.vercel.app/services/web-development,Outcomes,1,High-Performance Web Applications,web-development/outcomes/01-high-performance-web-applications.png
+https://webkorps.vercel.app/services/web-development,Outcomes,2,Seamless User Experiences,web-development/outcomes/02-seamless-user-experiences.png
+https://webkorps.vercel.app/services/web-development,Outcomes,3,Enterprise-Grade Security,web-development/outcomes/03-enterprise-grade-security.png
+https://webkorps.vercel.app/services/web-development,Outcomes,4,Scalable Web Architecture,web-development/outcomes/04-scalable-web-architecture.png
+https://webkorps.vercel.app/services/ai-ml-development,AI Results,1,AI Healthcare Platform,ai-ml-development/ai-results/01-ai-healthcare-platform.png
+https://webkorps.vercel.app/services/ai-ml-development,AI Results,2,AI Payment Solutions,ai-ml-development/ai-results/02-ai-payment-solutions.png
+https://webkorps.vercel.app/services/ai-ml-development,AI Results,3,AI Mental Wellness,ai-ml-development/ai-results/03-ai-mental-wellness.png

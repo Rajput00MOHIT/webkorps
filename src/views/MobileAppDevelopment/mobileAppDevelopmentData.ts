@@ -13,10 +13,10 @@ import serviceMobileImg from '../../assets/Webkorps/mobile-app-development/12-we
 import arVrAppImg from '../../assets/Webkorps/mobile-app-development/13-ar-vr-app-development.png';
 import integrationsImg from '../../assets/Webkorps/mobile-app-development/14-app-migration-modernization.png';
 
-import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
-import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';
-import seamlessExpImg from '../../assets/services/business-outcomes/seamless-experiences.png';
-import scaleLimitsImg from '../../assets/services/business-outcomes/scale-without-limits.png';
+import automateImg from '../../assets/Webkorps 2/mobile-app-development/outcomes/01-high-performance-user-experience.png';
+import smarterDecisionsImg from '../../assets/Webkorps 2/mobile-app-development/outcomes/02-cross-platform-development.png';
+import seamlessExpImg from '../../assets/Webkorps 2/mobile-app-development/outcomes/03-seamless-offline-functionality.png';
+import scaleLimitsImg from '../../assets/Webkorps 2/mobile-app-development/outcomes/04-secure-mobile-architecture.png';
 
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { CapabilityItem } from '../../components/ServiceCapabilities';

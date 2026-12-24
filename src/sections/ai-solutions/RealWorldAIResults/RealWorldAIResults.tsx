@@ -1,9 +1,9 @@
 'use client';
 
 import React from 'react';
-import healthcareImg from '../../../assets/real-world-ai-results/AI health care.png';
-import paymentImg from '../../../assets/real-world-ai-results/Ai payment solution.png';
-import wellnessImg from '../../../assets/real-world-ai-results/AI mental welness.png';
+import healthcareImg from '../../../assets/Webkorps 2/ai-ml-development/ai-results/01-ai-healthcare-platform.png';
+import paymentImg from '../../../assets/Webkorps 2/ai-ml-development/ai-results/02-ai-payment-solutions.png';
+import wellnessImg from '../../../assets/Webkorps 2/ai-ml-development/ai-results/03-ai-mental-wellness.png';
 import { getImgSrc } from '../../../utils/image';
 import './RealWorldAIResults.css';
 

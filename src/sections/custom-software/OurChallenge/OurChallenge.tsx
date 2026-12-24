@@ -1,10 +1,10 @@
 'use client';
 
 import React, { useRef, useState, useEffect } from 'react';
-import automateImg from '../../../assets/services/business-outcomes/automate-operations.png';
-import smarterDecisionsImg from '../../../assets/services/business-outcomes/smarter-decisions.png';
-import seamlessExpImg from '../../../assets/services/business-outcomes/seamless-experiences.png';
-import scaleLimitsImg from '../../../assets/services/business-outcomes/scale-without-limits.png';
+import automateImg from '../../../assets/Webkorps 2/custom-software-development/outcomes/01-automate-business-operations.png';
+import smarterDecisionsImg from '../../../assets/Webkorps 2/custom-software-development/outcomes/02-make-smarter-business-decisions.png';
+import seamlessExpImg from '../../../assets/Webkorps 2/custom-software-development/outcomes/03-create-connected-experiences.png';
+import scaleLimitsImg from '../../../assets/Webkorps 2/custom-software-development/outcomes/04-scale-with-confidence.png';
 import { getImgSrc } from '../../../utils/image';
 import './OurChallenge.css';
 
