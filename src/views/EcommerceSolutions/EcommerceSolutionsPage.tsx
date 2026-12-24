@@ -21,6 +21,7 @@ import {
   ECOMMERCE_OUTCOMES,
   ECOMMERCE_CAPABILITIES,
   ECOMMERCE_SOLUTIONS,
+  ECOMMERCE_PROCESS_STEPS,
   ECOMMERCE_DOMAINS,
   ECOMMERCE_FAQS,
 } from './ecommerceSolutionsData';
@@ -29,9 +30,9 @@ import './EcommerceSolutionsPage.css';
 export const EcommerceSolutionsPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'E-Commerce Development & Headless Storefront Solutions | Webkorps',
+      title: 'E-Commerce Platforms Built to Convert, Scale, and Grow | Webkorps',
       description:
-        'Engineer high-converting digital shopping experiences: headless composable commerce, custom Shopify Plus & Magento development, and omnichannel ERP integrations.',
+        'Build a seamless online shopping experience with scalable e-commerce solutions tailored to your business.',
       canonicalUrl: 'https://www.webkorps.com/services/ecommerce-solutions',
     });
   }, []);
@@ -66,20 +67,19 @@ export const EcommerceSolutionsPage: React.FC = () => {
         {/* Section 01: Hero Section */}
         <ServiceHero
           badge="E-Commerce Solutions"
-          titleLine1="Digital storefronts built for"
+          titleLine1="E-Commerce Platforms Built to"
           titleLine2={
             <>
-              higher{' '}
-              <span className="wk-service-hero__title-accent">conversions</span>{' '}
-              & scale
+              <span className="wk-service-hero__title-accent">Convert, Scale,</span>{' '}
+              and Grow
             </>
           }
-          description="Engineer high-converting digital shopping experiences: composable headless commerce, custom Shopify Plus & Magento engineering, seamless checkout flows, and omnichannel ERP sync."
-          ctaText="Discuss E-Commerce Store"
+          description="Build a seamless online shopping experience with scalable e-commerce solutions tailored to your business. From custom storefronts and headless commerce to B2B portals, payment integrations, and enterprise platforms, we help businesses simplify operations and create better customer experiences."
+          ctaText="Discuss Your E-Commerce Project"
           ctaHref="/contact-us"
         />
 
-        {/* Section 02: Business Outcomes */}
+        {/* Section 02: E-Commerce Architecture Delivers */}
         <ServiceOutcomes
           id="ecommerce-outcomes"
           title={
@@ -87,45 +87,58 @@ export const EcommerceSolutionsPage: React.FC = () => {
               What Modern <span className="wk-service-outcomes__title-accent">E-Commerce Architecture</span> Delivers
             </>
           }
-          subtitle="Empower your online business with lightning-fast load times, higher checkout conversions, and seamless catalog management."
+          subtitle="Create better shopping experiences while improving operational efficiency, customer engagement, and business scalability."
           items={ECOMMERCE_OUTCOMES}
         />
 
-        {/* Section 03: Core Capabilities */}
+        {/* Section 03: Service Section */}
         <ServiceCapabilities
           id="ecommerce-capabilities"
           title={
             <>
-              Full-Spectrum <span className="wk-capabilities__title-accent">E-Commerce Development</span>
+              Our Full-Spectrum{' '}
+              <span className="wk-capabilities__title-accent">E-Commerce Development</span>{' '}
+              Services
             </>
           }
           subtitle="From headless storefronts to ERP warehouse synchronization, we engineer shopping experiences that scale effortlessly."
           items={ECOMMERCE_CAPABILITIES}
         />
 
-        {/* Section 04: Software for Every Business */}
+        {/* Section 04: Commerce Solutions for Every Business */}
         <SoftwareForEveryBusiness
           id="ecommerce-solutions-every-business"
           titleAccent="Commerce Solutions"
-          titleRest="for Every Business."
-          subtitle="Scalable digital commerce platforms built for conversion, speed, and seamless customer journeys."
+          titleRest="for Every Business"
+          subtitle="Choose an e-commerce solution designed around your customers, products, sales model, and operational requirements."
           items={ECOMMERCE_SOLUTIONS}
         />
 
-        {/* Section 05: Proven Delivery Process */}
-        <ProvenDeliveryProcess />
+        {/* Section 05: Process Section */}
+        <ProvenDeliveryProcess
+          title={
+            <>
+              Our E-Commerce{' '}
+              <span className="wk-delivery-proc__title-accent">Development Process</span>
+            </>
+          }
+          subtitle="A structured approach helps us build commerce platforms that align with your business objectives, customer expectations, and technical requirements."
+          steps={ECOMMERCE_PROCESS_STEPS}
+        />
 
-        {/* Section 06: E-Commerce Tech Ecosystem */}
+        {/* Section 06: Technology Stack */}
         <TechnologyExpertise
           titlePart1="E-Commerce"
           titlePart2="Technology Stack"
-          subtitle="We engineer storefronts utilizing proven commerce engines, headless frameworks, and payment gateways."
+          subtitle="We work with modern commerce platforms, development frameworks, and integration technologies to build reliable and scalable digital commerce solutions."
         />
 
         {/* Section 07: Real Businesses. Real Impact. */}
-        <RealBusinessesRealImpact />
+        <RealBusinessesRealImpact
+          subtitle="We build digital platforms that address operational challenges, improve customer experiences, and support measurable business outcomes."
+        />
 
-        {/* Section 08: Domain-Specific Solutions */}
+        {/* Section 08: Digital Commerce Built for Specific Verticals */}
         <DomainSpecificSolutions
           id="ecommerce-domain-solutions"
           title={
@@ -134,7 +147,7 @@ export const EcommerceSolutionsPage: React.FC = () => {
               <span className="wk-domain-sol__title-accent">Specific Verticals</span>
             </>
           }
-          subtitle="We engineer tailored digital commerce engines designed around the specific purchasing behaviors and supply chain mechanics of your vertical."
+          subtitle="We develop commerce solutions around the unique purchasing behavior, customer expectations, and operational requirements of different industries."
           engineeringLabel="Webkorps Commerce Engineering"
           domains={ECOMMERCE_DOMAINS}
         />
@@ -143,9 +156,9 @@ export const EcommerceSolutionsPage: React.FC = () => {
         <BrandTrustStrip variant="services" />
 
         {/* Section 10: Client Testimonials */}
-        <ClientTestimonials />
+        <ClientTestimonials subtitle="Hear from businesses that have worked with Webkorps to develop and improve their digital platforms." />
 
-        {/* Section 11 & 12: Frequently Asked Questions & Still Have Questions? */}
+        {/* Section 11 & 12: Frequently Asked Questions & CTA */}
         <FAQ
           id="ecommerce-faq"
           title={
@@ -153,12 +166,12 @@ export const EcommerceSolutionsPage: React.FC = () => {
               Frequently Asked <span className="wk-faq__title-accent">Questions</span>
             </>
           }
-          subtitle="Clear answers about headless advantages, platform choices, B2B workflows, and PCI compliance."
+          subtitle="Find answers to common questions about e-commerce development, platform selection, integrations, and ongoing support."
           items={ECOMMERCE_FAQS}
           showCta={true}
           ctaProps={{
-            title: 'Ready to elevate your online store?',
-            desc: "Let's review your store performance, UX friction points, and discuss a tailored development plan.",
+            title: 'Ready to Build Your Next E-Commerce Platform?',
+            desc: "Turn your commerce vision into a scalable digital experience. Let's discuss your business model, platform requirements, integrations, and opportunities to improve your online customer journey.",
             buttonText: 'Book an E-Commerce Consultation',
             buttonHref: '/contact-us',
           }}
@@ -173,4 +186,3 @@ export const EcommerceSolutionsPage: React.FC = () => {
     </div>
   );
 };
-
