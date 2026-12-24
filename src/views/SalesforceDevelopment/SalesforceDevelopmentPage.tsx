@@ -21,6 +21,7 @@ import {
   SALESFORCE_OUTCOMES,
   SALESFORCE_CAPABILITIES,
   SALESFORCE_SOLUTIONS,
+  SALESFORCE_PROCESS_STEPS,
   SALESFORCE_DOMAINS,
   SALESFORCE_FAQS,
 } from './salesforceDevelopmentData';
@@ -29,9 +30,9 @@ import './SalesforceDevelopmentPage.css';
 export const SalesforceDevelopmentPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Custom Salesforce Development & CRM Integration Services | Webkorps',
+      title: 'Build Smarter Salesforce Solutions That Drive Business Growth | Webkorps',
       description:
-        'Supercharge customer operations with bespoke Salesforce development, custom Apex & LWC components, AppExchange applications, and seamless enterprise ERP integrations.',
+        'Transform your CRM into a connected business platform with customized Salesforce development, workflow automation, and enterprise integrations.',
       canonicalUrl: 'https://www.webkorps.com/services/salesforce-development',
     });
   }, []);
@@ -66,40 +67,41 @@ export const SalesforceDevelopmentPage: React.FC = () => {
         {/* Section 01: Hero Section */}
         <ServiceHero
           badge="Salesforce Solutions"
-          titleLine1="Salesforce systems built for"
+          titleLine1="Build Smarter Salesforce Solutions"
           titleLine2={
             <>
-              revenue{' '}
-              <span className="wk-service-hero__title-accent">velocity</span>{' '}
-              & scale
+              That Drive{' '}
+              <span className="wk-service-hero__title-accent">Business Growth</span>
             </>
           }
-          description="Supercharge your sales, service, and customer operations with bespoke Salesforce development, custom Apex/LWC components, AppExchange apps, and deep ERP integrations."
-          ctaText="Discuss Salesforce Needs"
+          description="Transform your CRM into a connected business platform with customized Salesforce development, workflow automation, and enterprise integrations. We help businesses streamline sales, improve customer experiences, and connect critical systems through scalable Salesforce solutions."
+          ctaText="Discuss Your Salesforce Needs"
           ctaHref="/contact-us"
         />
 
-        {/* Section 02: Business Outcomes */}
+        {/* Section 02: Salesforce Architecture Delivers */}
         <ServiceOutcomes
           id="salesforce-outcomes"
           title={
             <>
-              What Customized <span className="wk-service-outcomes__title-accent">Salesforce Architecture</span> Delivers
+              Turn Your Salesforce CRM Into a{' '}
+              <span className="wk-service-outcomes__title-accent">Business Growth Engine</span>
             </>
           }
-          subtitle="Unlock higher conversion velocity, frictionless rep productivity, and connected enterprise clarity."
+          subtitle="A well-designed Salesforce ecosystem helps businesses connect customer information, simplify operations, and make better decisions across departments."
           items={SALESFORCE_OUTCOMES}
         />
 
-        {/* Section 03: Core Capabilities */}
+        {/* Section 03: Development Services */}
         <ServiceCapabilities
           id="salesforce-capabilities"
           title={
             <>
-              End-to-End <span className="wk-capabilities__title-accent">Salesforce Development</span>
+              Salesforce Solutions Built Around{' '}
+              <span className="wk-capabilities__title-accent">Your Business Workflows</span>
             </>
           }
-          subtitle="From Lightning Web Components to AppExchange ISV launches, our certified developers engineer CRM solutions that scale."
+          subtitle="We help businesses customize, extend, and optimize Salesforce through application development, platform configuration, system integration, and ongoing support."
           items={SALESFORCE_CAPABILITIES}
         />
 
@@ -112,29 +114,46 @@ export const SalesforceDevelopmentPage: React.FC = () => {
           items={SALESFORCE_SOLUTIONS}
         />
 
-        {/* Section 05: Proven Delivery Process */}
-        <ProvenDeliveryProcess />
+        {/* Section 05: Development Process */}
+        <ProvenDeliveryProcess
+          title={
+            <>
+              From CRM Strategy to{' '}
+              <span className="wk-delivery-proc__title-accent">Implementation and Continuous Improvement</span>
+            </>
+          }
+          subtitle="We follow a structured approach to ensure your Salesforce solution aligns with business workflows, technical requirements, and long-term growth objectives."
+          steps={SALESFORCE_PROCESS_STEPS}
+        />
 
-        {/* Section 06: Salesforce Ecosystem Tech */}
+        {/* Section 06: Technology Section */}
         <TechnologyExpertise
-          titlePart1="Salesforce"
-          titlePart2="Ecosystem"
-          subtitle="We work across the entire Salesforce product suite, developer toolkits, and middleware connectors."
+          titlePart1="Expertise Across the"
+          titlePart2="Salesforce Platform and Integration Landscape"
+          subtitle="We work with Salesforce products, developer technologies, APIs, and supporting tools to build connected CRM environments."
         />
 
         {/* Section 07: Real Businesses. Real Impact. */}
-        <RealBusinessesRealImpact />
+        <RealBusinessesRealImpact
+          title={
+            <>
+              Building Digital Solutions That{' '}
+              <span className="wk-real-impact__title-accent">Deliver Business Value</span>
+            </>
+          }
+          subtitle="We help organizations solve complex business challenges through custom software development, system integrations, and connected digital platforms."
+        />
 
-        {/* Section 08: Domain-Specific Solutions */}
+        {/* Section 08: Industry Section */}
         <DomainSpecificSolutions
           id="salesforce-domain-solutions"
           title={
             <>
-              Salesforce Ecosystems{' '}
-              <span className="wk-domain-sol__title-accent">Tailored to Industry Demands</span>
+              CRM Platforms Designed Around{' '}
+              <span className="wk-domain-sol__title-accent">Industry Workflows</span>
             </>
           }
-          subtitle="We architect certified Salesforce CRM platforms engineered for deep industry compliance, high user adoption, and rapid sales velocity."
+          subtitle="Every industry has different customer management, operational, and data requirements. We customize Salesforce environments to support the workflows and business priorities of each sector."
           engineeringLabel="Webkorps Salesforce Engineering"
           domains={SALESFORCE_DOMAINS}
         />
@@ -142,10 +161,18 @@ export const SalesforceDevelopmentPage: React.FC = () => {
         {/* Section 09: Trusted by Fast-Growing Companies */}
         <BrandTrustStrip variant="services" />
 
-        {/* Section 09: Client Testimonials */}
-        <ClientTestimonials />
+        {/* Section 10: Client Testimonials */}
+        <ClientTestimonials
+          title={
+            <>
+              Building Long-Term Partnerships{' '}
+              <span className="wk-testimonials__title-accent">Through Technology</span>
+            </>
+          }
+          subtitle="Our client relationships reflect our commitment to understanding business requirements, delivering practical technology solutions, and supporting long-term digital initiatives."
+        />
 
-        {/* Section 10 & 11: Frequently Asked Questions & Still Have Questions? */}
+        {/* Section 11 & 12: Frequently Asked Questions & CTA */}
         <FAQ
           id="salesforce-faq"
           title={
@@ -157,9 +184,9 @@ export const SalesforceDevelopmentPage: React.FC = () => {
           items={SALESFORCE_FAQS}
           showCta={true}
           ctaProps={{
-            title: 'Ready to optimize your Salesforce org?',
-            desc: "Speak with our certified Salesforce architects to evaluate your customization and integration requirements.",
-            buttonText: 'Book a Salesforce Consultation',
+            title: 'Ready to Get More From Your Salesforce Investment?',
+            desc: 'Whether you need CRM customization, enterprise integrations, platform modernization, or ongoing Salesforce support, our team can help you plan the right solution.',
+            buttonText: 'Talk to Our Salesforce Experts',
             buttonHref: '/contact-us',
           }}
         />
@@ -173,4 +200,3 @@ export const SalesforceDevelopmentPage: React.FC = () => {
     </div>
   );
 };
-
