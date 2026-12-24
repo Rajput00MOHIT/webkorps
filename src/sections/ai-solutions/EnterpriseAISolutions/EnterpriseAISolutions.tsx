@@ -6,8 +6,14 @@ import genAiImg from '../../../assets/ai-solutions/Generative AI & Enterprise LL
 import agenticImg from '../../../assets/ai-solutions/Agentic AI & Autonomous.png';
 import predictiveImg from '../../../assets/ai-solutions/Predictive Analytics & Machine Learning.png';
 import visionImg from '../../../assets/ai-solutions/Computer Vision & Multimodal AI.png';
-import saasImg from '../../../assets/ai-solutions/SaaS AI Modernization & Copilots.png';
-import governanceImg from '../../../assets/ai-solutions/Enterprise AI Governance & MLOps.png';
+import consultingImg from '../../../assets/ai-solutions/ai-ml-consulting.jpg';
+import nlpImg from '../../../assets/ai-solutions/nlp-solutions.jpg';
+import productDevImg from '../../../assets/ai-solutions/ai-product-dev.jpg';
+import analyticsImg from '../../../assets/ai-solutions/ai-data-analytics-forecasting.jpg';
+import automationImg from '../../../assets/ai-solutions/ai-automation-rpa.jpg';
+import recommendationsImg from '../../../assets/ai-solutions/ai-personalized-recommendations.jpg';
+import fraudImg from '../../../assets/ai-solutions/ai-fraud-detection.jpg';
+import cybersecurityImg from '../../../assets/ai-solutions/ai-cybersecurity.jpg';
 import { getImgSrc } from '../../../utils/image';
 import './EnterpriseAISolutions.css';
 
@@ -27,8 +33,8 @@ const SOLUTIONS: AISolutionItem[] = [
     tags: ['AI Strategy', 'Feasibility', 'Roadmap'],
     description:
       'Identify the right AI-driven strategies for your business with an expert AI-ML consulting firm. Our AI-ML specialists analyze your needs, assess feasibility, and develop a roadmap for seamless AI integration.',
-    image: genAiImg,
-    imageAlt: '3D isometric AI neural processor chip and document RAG pipeline illustration',
+    image: consultingImg,
+    imageAlt: '3D isometric AI strategy compass and ascending roadmap blocks illustration',
   },
   {
     id: 'ml-model-dev',
@@ -45,8 +51,8 @@ const SOLUTIONS: AISolutionItem[] = [
     tags: ['Sentiment Analysis', 'Translation', 'Text AI'],
     description:
       'Leverage AI-powered NLP solutions for sentiment analysis, language translation, chatbot development, and automated content generation, enhancing communication and user experience.',
-    image: saasImg,
-    imageAlt: '3D floating SaaS application interface window with smart chat assistants and graphs',
+    image: nlpImg,
+    imageAlt: '3D isometric speech bubbles, audio waveform bars, and semantic AI core illustration',
   },
   {
     id: 'generative-ai',
@@ -55,7 +61,7 @@ const SOLUTIONS: AISolutionItem[] = [
     description:
       'Harness the power of deep learning and generative AI for advanced content creation, image processing, and next-gen automation tailored to your business.',
     image: genAiImg,
-    imageAlt: '3D isometric AI neural processor chip and document RAG pipeline illustration',
+    imageAlt: '3D isometric AI neural brain processor and generative pipeline illustration',
   },
   {
     id: 'ai-product-dev',
@@ -63,8 +69,8 @@ const SOLUTIONS: AISolutionItem[] = [
     tags: ['AI Products', 'API Integration', 'Scalability'],
     description:
       'Transform ideas into intelligent products with AI-driven innovations. We design, build, and integrate AI solutions to enhance efficiency, scalability, and performance.',
-    image: saasImg,
-    imageAlt: '3D floating SaaS application interface window with smart chat assistants and graphs',
+    image: productDevImg,
+    imageAlt: '3D floating application window with modular API puzzle cubes and AI spark core',
   },
   {
     id: 'ai-chatbots',
@@ -73,7 +79,7 @@ const SOLUTIONS: AISolutionItem[] = [
     description:
       'Enhance customer interactions with intelligent chatbots and virtual assistants that automate responses, provide real-time support, and boost engagement.',
     image: agenticImg,
-    imageAlt: '3D futuristic AI robot head assistant with speech bubbles on glowing round platform',
+    imageAlt: '3D futuristic AI assistant with speech bubbles on glowing round platform',
   },
   {
     id: 'ai-analytics',
@@ -81,8 +87,8 @@ const SOLUTIONS: AISolutionItem[] = [
     tags: ['Data Analytics', 'Forecasting', 'Insights'],
     description:
       'Make data-backed decisions with AI-powered analytics. Gain valuable insights, predict trends, and optimize strategies with intelligent forecasting solutions.',
-    image: predictiveImg,
-    imageAlt: '3D robot displaying glowing dynamic data analytics chart in hands',
+    image: analyticsImg,
+    imageAlt: '3D isometric glass analytics panel with ascending bar charts and predictive curve',
   },
   {
     id: 'ai-automation',
@@ -90,8 +96,8 @@ const SOLUTIONS: AISolutionItem[] = [
     tags: ['RPA', 'Workflow Automation', 'Productivity'],
     description:
       'Increase productivity and reduce operational costs with AI-driven automation, robotic process automation (RPA), and intelligent workflow management.',
-    image: agenticImg,
-    imageAlt: '3D futuristic AI robot head assistant with speech bubbles on glowing round platform',
+    image: automationImg,
+    imageAlt: '3D isometric interlocking gears, automated workflow pipeline, and robotic arm',
   },
   {
     id: 'computer-vision',
@@ -100,7 +106,7 @@ const SOLUTIONS: AISolutionItem[] = [
     description:
       'Harness AI for real-time image and video analysis. From object detection to facial recognition, our solutions support industries like healthcare, security, and retail.',
     image: visionImg,
-    imageAlt: '3D futuristic laptop displaying computer vision analytics and document OCR interface',
+    imageAlt: '3D futuristic laptop displaying computer vision analytics and object recognition',
   },
   {
     id: 'ai-recommendations',
@@ -108,8 +114,8 @@ const SOLUTIONS: AISolutionItem[] = [
     tags: ['Personalization', 'Behavior Analytics', 'Engagement'],
     description:
       'Boost user engagement with AI-driven recommendation systems. Analyze behavior patterns to deliver personalized content, product suggestions, and marketing strategies.',
-    image: saasImg,
-    imageAlt: '3D floating SaaS application interface window with smart chat assistants and graphs',
+    image: recommendationsImg,
+    imageAlt: '3D glossy user sphere surrounded by floating personalized recommendation cards',
   },
   {
     id: 'ai-fraud-detection',
@@ -117,8 +123,8 @@ const SOLUTIONS: AISolutionItem[] = [
     tags: ['Anomaly Detection', 'Risk Mitigation', 'Security'],
     description:
       'Mitigate financial risks with AI-powered fraud detection systems. Our machine-learning algorithms detect anomalies, prevent fraud, and enhance transaction security.',
-    image: governanceImg,
-    imageAlt: '3D AI assistant standing on open hand surrounded by enterprise governance telemetry nodes',
+    image: fraudImg,
+    imageAlt: '3D security shield and radar lens scanning payment blocks for anomalies',
   },
   {
     id: 'ai-cybersecurity',
@@ -126,8 +132,8 @@ const SOLUTIONS: AISolutionItem[] = [
     tags: ['Threat Detection', 'Risk Mitigation', 'Data Protection'],
     description:
       'Protect your business from cyber threats with AI-driven security solutions. Our intelligent threat detection and risk mitigation systems safeguard data and infrastructure.',
-    image: governanceImg,
-    imageAlt: '3D AI assistant standing on open hand surrounded by enterprise governance telemetry nodes',
+    image: cybersecurityImg,
+    imageAlt: '3D digital padlock inside protective neural dome shielding cloud servers',
   },
 ];
 
