@@ -9,12 +9,18 @@ import discoveryPhaseImg from '../../../assets/about/engagement-models/discovery
 import { getImgSrc } from '../../../utils/image';
 import './FlexibleEngagementModels.css';
 
-interface EngagementModelItem {
+export interface EngagementModelItem {
   id: string;
   title: string;
   description: string;
   image: any;
   imageAlt: string;
+}
+
+export interface FlexibleEngagementModelsProps {
+  title?: React.ReactNode;
+  subtitle?: string;
+  models?: EngagementModelItem[];
 }
 
 const ENGAGEMENT_MODELS: EngagementModelItem[] = [
@@ -60,11 +66,19 @@ const ENGAGEMENT_MODELS: EngagementModelItem[] = [
   },
 ];
 
-export const FlexibleEngagementModels: React.FC = () => {
-  const [openId, setOpenId] = useState<string>('fixed-cost');
+export const FlexibleEngagementModels: React.FC<FlexibleEngagementModelsProps> = ({
+  title = (
+    <>
+      <span className="wk-engagement-models__title-accent">Flexible</span> Engagement Models
+    </>
+  ),
+  subtitle = 'Explore flexible engagement options that fit your goals and budget.',
+  models = ENGAGEMENT_MODELS,
+}) => {
+  const [openId, setOpenId] = useState<string>(models[0]?.id || 'fixed-cost');
 
   const activeModel =
-    ENGAGEMENT_MODELS.find((m) => m.id === openId) || ENGAGEMENT_MODELS[0];
+    models.find((m) => m.id === openId) || models[0];
 
   const handleSelect = (id: string) => {
     setOpenId(id);
@@ -80,11 +94,9 @@ export const FlexibleEngagementModels: React.FC = () => {
         {/* Left-Aligned Section Header */}
         <div className="wk-engagement-models__header">
           <h2 id="flexible-engagement-heading" className="wk-engagement-models__title">
-            <span className="wk-engagement-models__title-accent">Flexible</span> Engagement Models
+            {title}
           </h2>
-          <p className="wk-engagement-models__subtitle">
-            Explore flexible engagement options that fit your goals and budget.
-          </p>
+          <p className="wk-engagement-models__subtitle">{subtitle}</p>
         </div>
 
         {/* Two-Column Split Layout */}
@@ -105,7 +117,7 @@ export const FlexibleEngagementModels: React.FC = () => {
 
           {/* Right Column: Interactive 5-Item Accordion */}
           <div className="wk-engagement-models__accordion" role="list">
-            {ENGAGEMENT_MODELS.map((model) => {
+            {models.map((model) => {
               const isOpen = openId === model.id;
               const triggerId = `wk-em-trigger-${model.id}`;
               const panelId = `wk-em-panel-${model.id}`;

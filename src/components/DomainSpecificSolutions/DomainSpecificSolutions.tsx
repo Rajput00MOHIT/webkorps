@@ -103,7 +103,7 @@ export const DomainSpecificSolutions: React.FC<DomainSpecificSolutionsProps> = (
             <div className="wk-domain-sol__panel-body">
               {/* Coordinated Active Industry Eyebrow */}
               <div className="wk-domain-sol__panel-eyebrow">
-                <span className="wk-domain-sol__panel-dot" aria-hidden="true" />
+
                 <span>{activeDomain.name}</span>
               </div>
 
