@@ -1,11 +1,16 @@
-import cloudAppImg from '../../assets/services/services-overview/Cloud_application_development.png';
-import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
-import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
-import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
-import discoveryImg from '../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
-import customSoftwareImg from '../../assets/services/services-overview/custom_software.png';
-import cyberSecurityImg from '../../assets/services/services-overview/cyber cecurity.png';
-import itServiceImg from '../../assets/services/services-overview/IT_service.png';
+import discoveryImg from '../../assets/Webkorps/cloud-application-development/01-cloud-strategy-consulting.png';
+import cloudAppImg from '../../assets/Webkorps/cloud-application-development/02-cloud-app-development.png';
+import cloudMigrationImg from '../../assets/Webkorps/cloud-application-development/03-cloud-migration.png';
+import integrationsImg from '../../assets/Webkorps/cloud-application-development/04-cloud-integration.png';
+import cloudDevopsImg from '../../assets/Webkorps/cloud-application-development/05-cloud-native-development.png';
+import enterpriseImg from '../../assets/Webkorps/cloud-application-development/06-cloud-based-saas-development.png';
+import cyberSecurityImg from '../../assets/Webkorps/cloud-application-development/07-cloud-security-risk-management.png';
+import itServiceImg from '../../assets/Webkorps/cloud-application-development/08-managed-cloud-services.png';
+import cloudArchImg from '../../assets/Webkorps/cloud-application-development/09-cloud-computing-architecture.png';
+import cloudContainerImg from '../../assets/Webkorps/cloud-application-development/10-cloud-app-containerization.png';
+import customSoftwareImg from '../../assets/Webkorps/cloud-application-development/11-cloud-infrastructure-management.png';
+import cloudDeploymentImg from '../../assets/Webkorps/cloud-application-development/12-cloud-deployment.png';
+import cloudSupportImg from '../../assets/Webkorps/cloud-application-development/13-cloud-support-maintenance.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';
@@ -90,7 +95,7 @@ export const CLOUD_APP_CAPABILITIES: CapabilityItem[] = [
     title: 'Cloud Migration',
     description:
       'Facilitate a seamless transition with our comprehensive cloud migration solutions. We manage data migration, optimize infrastructure, and enhance security to minimize downtime and maximize operational performance.',
-    image: integrationsImg,
+    image: cloudMigrationImg,
     imageAlt: 'Cloud migration solutions 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -156,7 +161,7 @@ export const CLOUD_APP_CAPABILITIES: CapabilityItem[] = [
     title: 'Cloud Computing Architecture',
     description:
       'Establish a future-proof cloud computing architecture that supports scalable, secure, and high-performance solutions, thereby ensuring long-term organizational success.',
-    image: cloudAppImg,
+    image: cloudArchImg,
     imageAlt: 'Cloud computing architecture 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -167,7 +172,7 @@ export const CLOUD_APP_CAPABILITIES: CapabilityItem[] = [
     title: 'Cloud App Containerization',
     description:
       'Improve scalability and efficiency through cloud app containerization. Our service offerings enable seamless application deployment and management across diverse cloud environments.',
-    image: cloudDevopsImg,
+    image: cloudContainerImg,
     imageAlt: 'Cloud app containerization 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -189,7 +194,7 @@ export const CLOUD_APP_CAPABILITIES: CapabilityItem[] = [
     title: 'Cloud Deployment',
     description:
       'Expedite your time-to-market with our streamlined cloud deployment solutions. We provide secure, automated, and scalable deployment strategies customized to your specific business requirements.',
-    image: cloudDevopsImg,
+    image: cloudDeploymentImg,
     imageAlt: 'Cloud deployment solutions 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -200,7 +205,7 @@ export const CLOUD_APP_CAPABILITIES: CapabilityItem[] = [
     title: 'Cloud Support & Maintenance',
     description:
       'Maintain optimal cloud operations with our dedicated support and maintenance services. We offer continuous monitoring, timely updates, and troubleshooting to maximize performance.',
-    image: itServiceImg,
+    image: cloudSupportImg,
     imageAlt: 'Cloud support and maintenance 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',

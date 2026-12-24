@@ -1,13 +1,14 @@
-import iotPageImg from '../../assets/services/services-overview/IOT.png';
-import serviceIotImg from '../../assets/services/service-IOT.png';
-import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
-import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
-import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
-import discoveryImg from '../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
-import mobileAppImg from '../../assets/services/custom-software-capabilities/Mobile application development.png';
-import webAppImg from '../../assets/services/custom-software-capabilities/Custom web applications.png';
-import aiMlImg from '../../assets/services/services-overview/AI_ML_development.png';
-import itServiceImg from '../../assets/services/services-overview/IT_service.png';
+import discoveryImg from '../../assets/Webkorps/iot-application-development/01-iot-consulting-services.png';
+import iotPageImg from '../../assets/Webkorps/iot-application-development/02-iot-software-development.png';
+import mobileAppImg from '../../assets/Webkorps/iot-application-development/03-iot-mobile-application-development.png';
+import webAppImg from '../../assets/Webkorps/iot-application-development/04-iot-web-application-development.png';
+import serviceIotImg from '../../assets/Webkorps/iot-application-development/05-iot-wearable-application-development-services.png';
+import aiMlImg from '../../assets/Webkorps/iot-application-development/06-artificial-intelligence-of-things.png';
+import integrationsImg from '../../assets/Webkorps/iot-application-development/07-iot-integration-implementation.png';
+import enterpriseImg from '../../assets/Webkorps/iot-application-development/08-iot-product-development.png';
+import industrialIotImg from '../../assets/Webkorps/iot-application-development/09-industrial-iot-services-solutions.png';
+import cloudDevopsImg from '../../assets/Webkorps/iot-application-development/10-iot-application-upgrade-modernization.png';
+import itServiceImg from '../../assets/Webkorps/iot-application-development/11-iot-application-management-support.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';
@@ -158,7 +159,7 @@ export const IOT_APP_CAPABILITIES: CapabilityItem[] = [
     title: 'Industrial IoT Services & Solutions',
     description:
       'Enhance industrial processes with our customized Industrial IoT solutions. We develop intelligent IoT systems for monitoring, automation, and predictive maintenance, thereby improving productivity and reducing downtime.',
-    image: serviceIotImg,
+    image: industrialIotImg,
     imageAlt: 'Industrial IoT services and solutions 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',

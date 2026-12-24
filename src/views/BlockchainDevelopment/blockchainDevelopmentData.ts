@@ -1,9 +1,9 @@
-import blockchainImg from '../../assets/services/services-overview/blockchain.png';
-import serviceBlockchainImg from '../../assets/services/service-blockchain.png';
-import customWebImg from '../../assets/services/custom-software-capabilities/Custom web applications.png';
-import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
-import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
-import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
+import blockchainImg from '../../assets/Webkorps/blockchain-development/01-smart-contract-architecture-audits.png';
+import serviceBlockchainImg from '../../assets/Webkorps/blockchain-development/02-enterprise-distributed-ledgers-dlt.png';
+import customWebImg from '../../assets/Webkorps/blockchain-development/03-web3-dapps-wallet-integration.png';
+import enterpriseImg from '../../assets/Webkorps/blockchain-development/04-rwa-tokenization-platforms.png';
+import integrationsImg from '../../assets/Webkorps/blockchain-development/05-layer-2-rollups-cross-chain-bridges.png';
+import cloudDevopsImg from '../../assets/Webkorps/blockchain-development/06-chainlink-oracles-decentralized-data.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';

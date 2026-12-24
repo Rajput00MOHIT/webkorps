@@ -1,12 +1,15 @@
-import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
-import enterprisePageImg from '../../assets/services/services-overview/Enterprice_sofware.png';
-import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
-import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
-import customWebImg from '../../assets/services/custom-software-capabilities/Custom web applications.png';
-import discoveryImg from '../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
-import mobileAppImg from '../../assets/services/custom-software-capabilities/Mobile application development.png';
-import cyberSecurityImg from '../../assets/services/services-overview/cyber cecurity.png';
-import itServiceImg from '../../assets/services/services-overview/IT_service.png';
+import discoveryImg from '../../assets/Webkorps/enterprise-software-development/01-enterprise-software-consulting.png';
+import enterpriseImg from '../../assets/Webkorps/enterprise-software-development/02-custom-enterprise-software-development.png';
+import mobileAppImg from '../../assets/Webkorps/enterprise-software-development/03-enterprise-mobile-app-development.png';
+import customWebImg from '../../assets/Webkorps/enterprise-software-development/04-enterprise-web-development.png';
+import integrationsImg from '../../assets/Webkorps/enterprise-software-development/05-software-integration-services.png';
+import enterprisePageImg from '../../assets/Webkorps/enterprise-software-development/06-legacy-application-modernization.png';
+import enterpriseDataImg from '../../assets/Webkorps/enterprise-software-development/07-enterprise-data-management.png';
+import enterpriseMobilityImg from '../../assets/Webkorps/enterprise-software-development/08-enterprise-mobility-services.png';
+import cloudDevopsImg from '../../assets/Webkorps/enterprise-software-development/09-enterprise-software-testing.png';
+import digitalTransformImg from '../../assets/Webkorps/enterprise-software-development/10-digital-transformation-services.png';
+import cyberSecurityImg from '../../assets/Webkorps/enterprise-software-development/11-cybersecurity-services.png';
+import itServiceImg from '../../assets/Webkorps/enterprise-software-development/12-application-maintenance-support.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';
@@ -135,7 +138,7 @@ export const ENTERPRISE_SOFTWARE_CAPABILITIES: CapabilityItem[] = [
     title: 'Enterprise Data Management',
     description:
       'Our enterprise data management solutions enable secure organization, storage, and analysis of your business data. We ensure that you have access to valuable insights, facilitating informed decision-making and driving organizational growth.',
-    image: enterpriseImg,
+    image: enterpriseDataImg,
     imageAlt: 'Enterprise data management 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -146,7 +149,7 @@ export const ENTERPRISE_SOFTWARE_CAPABILITIES: CapabilityItem[] = [
     title: 'Enterprise Mobility Services',
     description:
       "Our enterprise mobility services empower your workforce to access applications and data seamlessly. Our enterprise mobile solutions enhance operational efficiency and collaboration, ensuring the continuity of business in today's fast-paced, mobile-centric environment.",
-    image: mobileAppImg,
+    image: enterpriseMobilityImg,
     imageAlt: 'Enterprise mobility services 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -168,7 +171,7 @@ export const ENTERPRISE_SOFTWARE_CAPABILITIES: CapabilityItem[] = [
     title: 'Digital Transformation Services',
     description:
       'Embrace transformation through our digital transformation services. We assist businesses in modernizing their operations by adopting new technologies, increasing efficiency, and generating data-driven insights that empower informed decision-making and enhance competitive advantage.',
-    image: enterprisePageImg,
+    image: digitalTransformImg,
     imageAlt: 'Enterprise digital transformation services 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',

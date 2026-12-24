@@ -1,11 +1,11 @@
-import managedItImg from '../../assets/services/services-overview/IT_service.png';
-import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
-import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
-import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
-import discoveryImg from '../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
-import customSoftwareImg from '../../assets/services/services-overview/custom_software.png';
-import cyberSecurityImg from '../../assets/services/services-overview/cyber cecurity.png';
-import cloudAppImg from '../../assets/services/services-overview/Cloud_application_development.png';
+import managedItImg from '../../assets/Webkorps/managed-it-services/01-managed-infrastructure-and-application-monitoring.png';
+import discoveryImg from '../../assets/Webkorps/managed-it-services/02-managed-services-desk.png';
+import cloudAppImg from '../../assets/Webkorps/managed-it-services/03-multi-cloud-and-hybrid-infrastructure-management-services.png';
+import cloudDevopsImg from '../../assets/Webkorps/managed-it-services/04-compute-managed-services.png';
+import enterpriseImg from '../../assets/Webkorps/managed-it-services/05-non-compute-managed-services.png';
+import customSoftwareImg from '../../assets/Webkorps/managed-it-services/06-application-managed-support-services.png';
+import cyberSecurityImg from '../../assets/Webkorps/managed-it-services/07-managed-security-services.png';
+import integrationsImg from '../../assets/Webkorps/managed-it-services/08-database-managed-services.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';

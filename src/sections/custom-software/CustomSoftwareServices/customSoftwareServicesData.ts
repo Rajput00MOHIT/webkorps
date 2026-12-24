@@ -1,11 +1,11 @@
-import discoveryImg from '../../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
-import webAppsImg from '../../../assets/services/custom-software-capabilities/Custom web applications.png';
-import mobileAppsImg from '../../../assets/services/custom-software-capabilities/Mobile application development.png';
-import enterpriseImg from '../../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
-import cloudDevopsImg from '../../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
-import integrationsImg from '../../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
-import customSoftwareImg from '../../../assets/services/services-overview/custom_software.png';
-import itStaffImg from '../../../assets/services/services-overview/IT_Staff.png';
+import enterpriseImg from '../../../assets/Webkorps/custom-software-development/01-custom-software-development.png';
+import webAppsImg from '../../../assets/Webkorps/custom-software-development/02-web-development.png';
+import mobileAppsImg from '../../../assets/Webkorps/custom-software-development/03-mobile-app-development.png';
+import itStaffImg from '../../../assets/Webkorps/custom-software-development/04-dedicated-development-team.png';
+import discoveryImg from '../../../assets/Webkorps/custom-software-development/05-product-development.png';
+import customSoftwareImg from '../../../assets/Webkorps/custom-software-development/06-e-commerce-development.png';
+import integrationsImg from '../../../assets/Webkorps/custom-software-development/07-ui-ux-design.png';
+import cloudDevopsImg from '../../../assets/Webkorps/custom-software-development/08-software-testing-and-quality-assurance.png';
 
 export interface CustomSoftwareServiceItem {
   id: string;

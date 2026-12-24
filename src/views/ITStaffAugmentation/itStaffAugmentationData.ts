@@ -1,9 +1,9 @@
-import itStaffImg from '../../assets/services/services-overview/IT_Staff.png';
-import discoveryImg from '../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
-import webAppsImg from '../../assets/services/custom-software-capabilities/Custom web applications.png';
-import mobileAppsImg from '../../assets/services/custom-software-capabilities/Mobile application development.png';
-import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
-import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
+import itStaffImg from '../../assets/Webkorps/it-staff-augmentation/01-short-term-long-term-it-staffing.png';
+import enterpriseImg from '../../assets/Webkorps/it-staff-augmentation/02-dedicated-development-teams.png';
+import webAppsImg from '../../assets/Webkorps/it-staff-augmentation/03-full-time-part-time-it-professionals.png';
+import cloudDevopsImg from '../../assets/Webkorps/it-staff-augmentation/04-on-demand-it-experts-for-critical-projects.png';
+import mobileAppsImg from '../../assets/Webkorps/it-staff-augmentation/05-remote-on-site-it-staffing-solutions.png';
+import discoveryImg from '../../assets/Webkorps/it-staff-augmentation/06-on-demand-staff-augmentation.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';

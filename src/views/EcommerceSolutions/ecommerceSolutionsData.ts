@@ -1,12 +1,12 @@
-import ecomImg from '../../assets/services/industries/e-com.png';
-import customWebImg from '../../assets/services/custom-software-capabilities/Custom web applications.png';
-import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
-import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
-import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
-import discoveryImg from '../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
-import mobileAppImg from '../../assets/services/custom-software-capabilities/Mobile application development.png';
-import webDevImg from '../../assets/services/services-overview/web development.png';
-import itServiceImg from '../../assets/services/services-overview/IT_service.png';
+import discoveryImg from '../../assets/Webkorps/ecommerce-solutions/01-e-commerce-consulting.png';
+import mobileAppImg from '../../assets/Webkorps/ecommerce-solutions/02-e-commerce-mobile-app-development.png';
+import customWebImg from '../../assets/Webkorps/ecommerce-solutions/03-e-commerce-front-end-development.png';
+import enterpriseImg from '../../assets/Webkorps/ecommerce-solutions/04-e-commerce-back-end-development.png';
+import webDevImg from '../../assets/Webkorps/ecommerce-solutions/05-e-commerce-website-design-and-development.png';
+import integrationsImg from '../../assets/Webkorps/ecommerce-solutions/06-e-commerce-integration.png';
+import ecomImg from '../../assets/Webkorps/ecommerce-solutions/07-platform-based-development.png';
+import cloudDevopsImg from '../../assets/Webkorps/ecommerce-solutions/08-e-commerce-migration-and-upgrades.png';
+import itServiceImg from '../../assets/Webkorps/ecommerce-solutions/09-e-commerce-support-and-optimization.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';

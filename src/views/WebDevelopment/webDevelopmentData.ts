@@ -1,11 +1,15 @@
-import webAppsImg from '../../assets/services/custom-software-capabilities/Custom web applications.png';
-import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
-import webDevImg from '../../assets/services/services-overview/web development.png';
-import discoveryImg from '../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
-import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
-import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
-import mobileAppImg from '../../assets/services/services-overview/Mobile_app_development.png';
-import customSoftwareImg from '../../assets/services/services-overview/custom_software.png';
+import webAppsImg from '../../assets/Webkorps/web-development/01-custom-web-app-development.png';
+import webPortalImg from '../../assets/Webkorps/web-development/02-web-portal-development.png';
+import mobileAppImg from '../../assets/Webkorps/web-development/03-progressive-web-applications.png';
+import enterpriseImg from '../../assets/Webkorps/web-development/04-enterprise-web-development.png';
+import frontendDevImg from '../../assets/Webkorps/web-development/05-frontend-development.png';
+import cloudDevopsImg from '../../assets/Webkorps/web-development/06-backend-development.png';
+import fullStackImg from '../../assets/Webkorps/web-development/07-full-stack-development.png';
+import webDevImg from '../../assets/Webkorps/web-development/08-website-development.png';
+import discoveryImg from '../../assets/Webkorps/web-development/09-cms-development.png';
+import customSoftwareImg from '../../assets/Webkorps/web-development/10-e-commerce-platform-development.png';
+import integrationsImg from '../../assets/Webkorps/web-development/11-api-development-and-integration.png';
+import webMaintenanceImg from '../../assets/Webkorps/web-development/12-website-maintenance-and-support.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';
@@ -79,7 +83,7 @@ export const WEB_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'Web Portal Development',
     description:
       'We develop secure, scalable web portals that connect businesses with users, partners, and customers. Our web development solutions enhance engagement, collaboration, and satisfaction while ensuring seamless accessibility, data security, and high-performance functionality.',
-    image: enterpriseImg,
+    image: webPortalImg,
     imageAlt: 'Web portal development 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -112,7 +116,7 @@ export const WEB_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'Frontend Development',
     description:
       'We design intuitive, engaging interfaces with modern frameworks, ensuring responsive, seamless user experiences. Our custom web design and development services prioritize performance, accessibility, and cross-device compatibility, delivering visually appealing, high-functioning web applications for businesses.',
-    image: webDevImg,
+    image: frontendDevImg,
     imageAlt: 'Frontend web development 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -134,7 +138,7 @@ export const WEB_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'Full-Stack Development',
     description:
       'Our full-stack web development services cover both frontend and backend, delivering dynamic, scalable applications. We ensure seamless functionality, secure architectures, and robust performance, addressing diverse business needs with end-to-end development expertise.',
-    image: webAppsImg,
+    image: fullStackImg,
     imageAlt: 'Full-stack web development 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
@@ -189,7 +193,7 @@ export const WEB_DEV_CAPABILITIES: CapabilityItem[] = [
     title: 'Website Maintenance and Support',
     description:
       'We provide ongoing web development services for website maintenance and support, ensuring security, updates, performance optimization, and issue resolution. Our services keep websites functional, reliable, and efficient for an optimal user experience.',
-    image: cloudDevopsImg,
+    image: webMaintenanceImg,
     imageAlt: 'Website maintenance and support 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',

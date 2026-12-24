@@ -1,10 +1,10 @@
-import enterpriseImg from '../../assets/services/custom-software-capabilities/Enterprise software & platforms.png';
-import integrationsImg from '../../assets/services/custom-software-capabilities/Integrations, APIs & legacy modernization.png';
-import customWebImg from '../../assets/services/custom-software-capabilities/Custom web applications.png';
-import discoveryImg from '../../assets/services/custom-software-capabilities/Product discovery & strategy.png';
-import cloudDevopsImg from '../../assets/services/custom-software-capabilities/Cloud & DevOps solutions.png';
-import customSoftwareImg from '../../assets/services/services-overview/custom_software.png';
-import itServiceImg from '../../assets/services/services-overview/IT_service.png';
+import discoveryImg from '../../assets/Webkorps/salesforce-development/01-salesforce-consulting.png';
+import customWebImg from '../../assets/Webkorps/salesforce-development/02-salesforce-customization.png';
+import integrationsImg from '../../assets/Webkorps/salesforce-development/03-salesforce-integration.png';
+import enterpriseImg from '../../assets/Webkorps/salesforce-development/04-salesforce-implementation.png';
+import itServiceImg from '../../assets/Webkorps/salesforce-development/05-salesforce-support.png';
+import customSoftwareImg from '../../assets/Webkorps/salesforce-development/06-salesforce-app-development.png';
+import cloudDevopsImg from '../../assets/Webkorps/salesforce-development/07-force-com-development.png';
 
 import automateImg from '../../assets/services/business-outcomes/automate-operations.png';
 import smarterDecisionsImg from '../../assets/services/business-outcomes/smarter-decisions.png';

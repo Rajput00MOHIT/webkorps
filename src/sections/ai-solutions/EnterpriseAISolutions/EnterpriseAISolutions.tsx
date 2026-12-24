@@ -2,18 +2,18 @@
 
 import React from 'react';
 import Link from 'next/link';
-import genAiImg from '../../../assets/ai-solutions/Generative AI & Enterprise LLMs.png';
-import agenticImg from '../../../assets/ai-solutions/Agentic AI & Autonomous.png';
-import predictiveImg from '../../../assets/ai-solutions/Predictive Analytics & Machine Learning.png';
-import visionImg from '../../../assets/ai-solutions/Computer Vision & Multimodal AI.png';
-import consultingImg from '../../../assets/ai-solutions/ai-ml-consulting.png';
-import nlpImg from '../../../assets/ai-solutions/nlp-solutions.png';
-import productDevImg from '../../../assets/ai-solutions/ai-product-dev.png';
-import analyticsImg from '../../../assets/ai-solutions/ai-data-analytics-forecasting.png';
-import automationImg from '../../../assets/ai-solutions/ai-automation-rpa.png';
-import recommendationsImg from '../../../assets/ai-solutions/ai-personalized-recommendations.png';
-import fraudImg from '../../../assets/ai-solutions/ai-fraud-detection.png';
-import cybersecurityImg from '../../../assets/ai-solutions/ai-cybersecurity.png';
+import consultingImg from '../../../assets/Webkorps/ai-ml-development/01-ai-ml-consulting.png';
+import predictiveImg from '../../../assets/Webkorps/ai-ml-development/02-machine-learning-model-development.png';
+import nlpImg from '../../../assets/Webkorps/ai-ml-development/03-natural-language-processing-solutions.png';
+import genAiImg from '../../../assets/Webkorps/ai-ml-development/04-generative-ai-deep-learning.png';
+import productDevImg from '../../../assets/Webkorps/ai-ml-development/05-ai-product-development-integration.png';
+import agenticImg from '../../../assets/Webkorps/ai-ml-development/06-ai-powered-chatbots-virtual-assistants.png';
+import analyticsImg from '../../../assets/Webkorps/ai-ml-development/07-ai-driven-data-analytics-forecasting.png';
+import automationImg from '../../../assets/Webkorps/ai-ml-development/08-ai-ml-solutions-for-automation.png';
+import visionImg from '../../../assets/Webkorps/ai-ml-development/09-computer-vision-image-recognition.png';
+import recommendationsImg from '../../../assets/Webkorps/ai-ml-development/10-ai-ml-for-personalized-recommendations.png';
+import fraudImg from '../../../assets/Webkorps/ai-ml-development/11-ai-enabled-fraud-detection.png';
+import cybersecurityImg from '../../../assets/Webkorps/ai-ml-development/12-ai-ml-powered-cybersecurity-solutions.png';
 import { getImgSrc } from '../../../utils/image';
 import './EnterpriseAISolutions.css';
 

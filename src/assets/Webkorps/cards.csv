@@ -1,0 +1,119 @@
+Page,Order,Card,PNG
+https://webkorps.vercel.app/services/ai-ml-development,1,AI-ML Consulting,ai-ml-development/01-ai-ml-consulting.png
+https://webkorps.vercel.app/services/ai-ml-development,2,Machine Learning Model Development,ai-ml-development/02-machine-learning-model-development.png
+https://webkorps.vercel.app/services/ai-ml-development,3,Natural Language Processing Solutions,ai-ml-development/03-natural-language-processing-solutions.png
+https://webkorps.vercel.app/services/ai-ml-development,4,Generative AI & Deep Learning,ai-ml-development/04-generative-ai-deep-learning.png
+https://webkorps.vercel.app/services/ai-ml-development,5,AI Product Development & Integration,ai-ml-development/05-ai-product-development-integration.png
+https://webkorps.vercel.app/services/ai-ml-development,6,AI-Powered Chatbots & Virtual Assistants,ai-ml-development/06-ai-powered-chatbots-virtual-assistants.png
+https://webkorps.vercel.app/services/ai-ml-development,7,AI-Driven Data Analytics & Forecasting,ai-ml-development/07-ai-driven-data-analytics-forecasting.png
+https://webkorps.vercel.app/services/ai-ml-development,8,AI&ML Solutions for Automation,ai-ml-development/08-ai-ml-solutions-for-automation.png
+https://webkorps.vercel.app/services/ai-ml-development,9,Computer Vision & Image Recognition,ai-ml-development/09-computer-vision-image-recognition.png
+https://webkorps.vercel.app/services/ai-ml-development,10,AI-ML for Personalized Recommendations,ai-ml-development/10-ai-ml-for-personalized-recommendations.png
+https://webkorps.vercel.app/services/ai-ml-development,11,AI-Enabled Fraud Detection,ai-ml-development/11-ai-enabled-fraud-detection.png
+https://webkorps.vercel.app/services/ai-ml-development,12,AI-ML Powered Cybersecurity Solutions,ai-ml-development/12-ai-ml-powered-cybersecurity-solutions.png
+https://webkorps.vercel.app/services/blockchain-development,1,Smart Contract Architecture & Audits,blockchain-development/01-smart-contract-architecture-audits.png
+https://webkorps.vercel.app/services/blockchain-development,2,Enterprise Distributed Ledgers (DLT),blockchain-development/02-enterprise-distributed-ledgers-dlt.png
+https://webkorps.vercel.app/services/blockchain-development,3,Web3 dApps & Wallet Integration,blockchain-development/03-web3-dapps-wallet-integration.png
+https://webkorps.vercel.app/services/blockchain-development,4,RWA & Tokenization Platforms,blockchain-development/04-rwa-tokenization-platforms.png
+https://webkorps.vercel.app/services/blockchain-development,5,Layer-2 Rollups & Cross-Chain Bridges,blockchain-development/05-layer-2-rollups-cross-chain-bridges.png
+https://webkorps.vercel.app/services/blockchain-development,6,Chainlink Oracles & Decentralized Data,blockchain-development/06-chainlink-oracles-decentralized-data.png
+https://webkorps.vercel.app/services/cloud-application-development,1,Cloud Strategy & Consulting,cloud-application-development/01-cloud-strategy-consulting.png
+https://webkorps.vercel.app/services/cloud-application-development,2,Cloud App Development,cloud-application-development/02-cloud-app-development.png
+https://webkorps.vercel.app/services/cloud-application-development,3,Cloud Migration,cloud-application-development/03-cloud-migration.png
+https://webkorps.vercel.app/services/cloud-application-development,4,Cloud Integration,cloud-application-development/04-cloud-integration.png
+https://webkorps.vercel.app/services/cloud-application-development,5,Cloud Native Development,cloud-application-development/05-cloud-native-development.png
+https://webkorps.vercel.app/services/cloud-application-development,6,Cloud-based SaaS Development,cloud-application-development/06-cloud-based-saas-development.png
+https://webkorps.vercel.app/services/cloud-application-development,7,Cloud Security & Risk Management,cloud-application-development/07-cloud-security-risk-management.png
+https://webkorps.vercel.app/services/cloud-application-development,8,Managed Cloud Services,cloud-application-development/08-managed-cloud-services.png
+https://webkorps.vercel.app/services/cloud-application-development,9,Cloud Computing Architecture,cloud-application-development/09-cloud-computing-architecture.png
+https://webkorps.vercel.app/services/cloud-application-development,10,Cloud App Containerization,cloud-application-development/10-cloud-app-containerization.png
+https://webkorps.vercel.app/services/cloud-application-development,11,Cloud Infrastructure Management,cloud-application-development/11-cloud-infrastructure-management.png
+https://webkorps.vercel.app/services/cloud-application-development,12,Cloud Deployment,cloud-application-development/12-cloud-deployment.png
+https://webkorps.vercel.app/services/cloud-application-development,13,Cloud Support & Maintenance,cloud-application-development/13-cloud-support-maintenance.png
+https://webkorps.vercel.app/services/custom-software-development,1,Custom Software Development,custom-software-development/01-custom-software-development.png
+https://webkorps.vercel.app/services/custom-software-development,2,Web Development,custom-software-development/02-web-development.png
+https://webkorps.vercel.app/services/custom-software-development,3,Mobile App Development,custom-software-development/03-mobile-app-development.png
+https://webkorps.vercel.app/services/custom-software-development,4,Dedicated Development Team,custom-software-development/04-dedicated-development-team.png
+https://webkorps.vercel.app/services/custom-software-development,5,Product Development,custom-software-development/05-product-development.png
+https://webkorps.vercel.app/services/custom-software-development,6,E-Commerce Development,custom-software-development/06-e-commerce-development.png
+https://webkorps.vercel.app/services/custom-software-development,7,UI/UX Design,custom-software-development/07-ui-ux-design.png
+https://webkorps.vercel.app/services/custom-software-development,8,Software Testing and Quality Assurance,custom-software-development/08-software-testing-and-quality-assurance.png
+https://webkorps.vercel.app/services/ecommerce-solutions,1,E-Commerce Consulting,ecommerce-solutions/01-e-commerce-consulting.png
+https://webkorps.vercel.app/services/ecommerce-solutions,2,E-Commerce Mobile App Development,ecommerce-solutions/02-e-commerce-mobile-app-development.png
+https://webkorps.vercel.app/services/ecommerce-solutions,3,E-Commerce Front-End Development,ecommerce-solutions/03-e-commerce-front-end-development.png
+https://webkorps.vercel.app/services/ecommerce-solutions,4,E-Commerce Back-End Development,ecommerce-solutions/04-e-commerce-back-end-development.png
+https://webkorps.vercel.app/services/ecommerce-solutions,5,E-Commerce Website Design and Development,ecommerce-solutions/05-e-commerce-website-design-and-development.png
+https://webkorps.vercel.app/services/ecommerce-solutions,6,E-Commerce Integration,ecommerce-solutions/06-e-commerce-integration.png
+https://webkorps.vercel.app/services/ecommerce-solutions,7,Platform-Based Development,ecommerce-solutions/07-platform-based-development.png
+https://webkorps.vercel.app/services/ecommerce-solutions,8,E-Commerce Migration and Upgrades,ecommerce-solutions/08-e-commerce-migration-and-upgrades.png
+https://webkorps.vercel.app/services/ecommerce-solutions,9,E-Commerce Support and Optimization,ecommerce-solutions/09-e-commerce-support-and-optimization.png
+https://webkorps.vercel.app/services/enterprise-software-development,1,Enterprise Software Consulting,enterprise-software-development/01-enterprise-software-consulting.png
+https://webkorps.vercel.app/services/enterprise-software-development,2,Custom Enterprise Software Development,enterprise-software-development/02-custom-enterprise-software-development.png
+https://webkorps.vercel.app/services/enterprise-software-development,3,Enterprise Mobile App Development,enterprise-software-development/03-enterprise-mobile-app-development.png
+https://webkorps.vercel.app/services/enterprise-software-development,4,Enterprise Web Development,enterprise-software-development/04-enterprise-web-development.png
+https://webkorps.vercel.app/services/enterprise-software-development,5,Software Integration Services,enterprise-software-development/05-software-integration-services.png
+https://webkorps.vercel.app/services/enterprise-software-development,6,Legacy Application Modernization,enterprise-software-development/06-legacy-application-modernization.png
+https://webkorps.vercel.app/services/enterprise-software-development,7,Enterprise Data Management,enterprise-software-development/07-enterprise-data-management.png
+https://webkorps.vercel.app/services/enterprise-software-development,8,Enterprise Mobility Services,enterprise-software-development/08-enterprise-mobility-services.png
+https://webkorps.vercel.app/services/enterprise-software-development,9,Enterprise Software Testing,enterprise-software-development/09-enterprise-software-testing.png
+https://webkorps.vercel.app/services/enterprise-software-development,10,Digital Transformation Services,enterprise-software-development/10-digital-transformation-services.png
+https://webkorps.vercel.app/services/enterprise-software-development,11,Cybersecurity Services,enterprise-software-development/11-cybersecurity-services.png
+https://webkorps.vercel.app/services/enterprise-software-development,12,Application Maintenance & Support,enterprise-software-development/12-application-maintenance-support.png
+https://webkorps.vercel.app/services/iot-application-development,1,IoT Consulting Services,iot-application-development/01-iot-consulting-services.png
+https://webkorps.vercel.app/services/iot-application-development,2,IoT Software Development,iot-application-development/02-iot-software-development.png
+https://webkorps.vercel.app/services/iot-application-development,3,IoT Mobile Application Development,iot-application-development/03-iot-mobile-application-development.png
+https://webkorps.vercel.app/services/iot-application-development,4,IoT Web Application Development,iot-application-development/04-iot-web-application-development.png
+https://webkorps.vercel.app/services/iot-application-development,5,IoT Wearable Application Development Services,iot-application-development/05-iot-wearable-application-development-services.png
+https://webkorps.vercel.app/services/iot-application-development,6,Artificial Intelligence of Things,iot-application-development/06-artificial-intelligence-of-things.png
+https://webkorps.vercel.app/services/iot-application-development,7,IoT Integration & Implementation,iot-application-development/07-iot-integration-implementation.png
+https://webkorps.vercel.app/services/iot-application-development,8,IoT Product Development,iot-application-development/08-iot-product-development.png
+https://webkorps.vercel.app/services/iot-application-development,9,Industrial IoT Services & Solutions,iot-application-development/09-industrial-iot-services-solutions.png
+https://webkorps.vercel.app/services/iot-application-development,10,IoT Application Upgrade & Modernization,iot-application-development/10-iot-application-upgrade-modernization.png
+https://webkorps.vercel.app/services/iot-application-development,11,IoT Application Management & Support,iot-application-development/11-iot-application-management-support.png
+https://webkorps.vercel.app/services/it-staff-augmentation,1,Short-Term & Long-Term IT Staffing,it-staff-augmentation/01-short-term-long-term-it-staffing.png
+https://webkorps.vercel.app/services/it-staff-augmentation,2,Dedicated Development Teams,it-staff-augmentation/02-dedicated-development-teams.png
+https://webkorps.vercel.app/services/it-staff-augmentation,3,Full-Time & Part-Time IT Professionals,it-staff-augmentation/03-full-time-part-time-it-professionals.png
+https://webkorps.vercel.app/services/it-staff-augmentation,4,On-Demand IT Experts for Critical Projects,it-staff-augmentation/04-on-demand-it-experts-for-critical-projects.png
+https://webkorps.vercel.app/services/it-staff-augmentation,5,Remote & On-Site IT Staffing Solutions,it-staff-augmentation/05-remote-on-site-it-staffing-solutions.png
+https://webkorps.vercel.app/services/it-staff-augmentation,6,On-Demand Staff Augmentation,it-staff-augmentation/06-on-demand-staff-augmentation.png
+https://webkorps.vercel.app/services/managed-it-services,1,Managed Infrastructure and Application Monitoring,managed-it-services/01-managed-infrastructure-and-application-monitoring.png
+https://webkorps.vercel.app/services/managed-it-services,2,Managed Services Desk,managed-it-services/02-managed-services-desk.png
+https://webkorps.vercel.app/services/managed-it-services,3,Multi-Cloud and Hybrid Infrastructure Management Services,managed-it-services/03-multi-cloud-and-hybrid-infrastructure-management-services.png
+https://webkorps.vercel.app/services/managed-it-services,4,Compute Managed Services,managed-it-services/04-compute-managed-services.png
+https://webkorps.vercel.app/services/managed-it-services,5,Non-Compute Managed Services,managed-it-services/05-non-compute-managed-services.png
+https://webkorps.vercel.app/services/managed-it-services,6,Application Managed Support Services,managed-it-services/06-application-managed-support-services.png
+https://webkorps.vercel.app/services/managed-it-services,7,Managed Security Services,managed-it-services/07-managed-security-services.png
+https://webkorps.vercel.app/services/managed-it-services,8,Database Managed Services,managed-it-services/08-database-managed-services.png
+https://webkorps.vercel.app/services/mobile-app-development,1,Android App Development,mobile-app-development/01-android-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,2,iOS App Development,mobile-app-development/02-ios-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,3,On-Demand App Development,mobile-app-development/03-on-demand-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,4,Enterprise App Development,mobile-app-development/04-enterprise-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,5,Flutter App Development,mobile-app-development/05-flutter-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,6,React Native App Development,mobile-app-development/06-react-native-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,7,Native Mobile App Development,mobile-app-development/07-native-mobile-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,8,Cross-Platform App Development,mobile-app-development/08-cross-platform-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,9,E-Commerce App Development,mobile-app-development/09-e-commerce-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,10,Progressive Web App Development,mobile-app-development/10-progressive-web-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,11,IoT App Development,mobile-app-development/11-iot-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,12,Wearable App Development,mobile-app-development/12-wearable-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,13,AR/VR App Development,mobile-app-development/13-ar-vr-app-development.png
+https://webkorps.vercel.app/services/mobile-app-development,14,App Migration & Modernization,mobile-app-development/14-app-migration-modernization.png
+https://webkorps.vercel.app/services/salesforce-development,1,Salesforce Consulting,salesforce-development/01-salesforce-consulting.png
+https://webkorps.vercel.app/services/salesforce-development,2,Salesforce Customization,salesforce-development/02-salesforce-customization.png
+https://webkorps.vercel.app/services/salesforce-development,3,Salesforce Integration,salesforce-development/03-salesforce-integration.png
+https://webkorps.vercel.app/services/salesforce-development,4,Salesforce Implementation,salesforce-development/04-salesforce-implementation.png
+https://webkorps.vercel.app/services/salesforce-development,5,Salesforce Support,salesforce-development/05-salesforce-support.png
+https://webkorps.vercel.app/services/salesforce-development,6,Salesforce App Development,salesforce-development/06-salesforce-app-development.png
+https://webkorps.vercel.app/services/salesforce-development,7,Force.com Development,salesforce-development/07-force-com-development.png
+https://webkorps.vercel.app/services/web-development,1,Custom Web App Development,web-development/01-custom-web-app-development.png
+https://webkorps.vercel.app/services/web-development,2,Web Portal Development,web-development/02-web-portal-development.png
+https://webkorps.vercel.app/services/web-development,3,Progressive Web Applications,web-development/03-progressive-web-applications.png
+https://webkorps.vercel.app/services/web-development,4,Enterprise Web Development,web-development/04-enterprise-web-development.png
+https://webkorps.vercel.app/services/web-development,5,Frontend Development,web-development/05-frontend-development.png
+https://webkorps.vercel.app/services/web-development,6,Backend Development,web-development/06-backend-development.png
+https://webkorps.vercel.app/services/web-development,7,Full-Stack Development,web-development/07-full-stack-development.png
+https://webkorps.vercel.app/services/web-development,8,Website Development,web-development/08-website-development.png
+https://webkorps.vercel.app/services/web-development,9,CMS Development,web-development/09-cms-development.png
+https://webkorps.vercel.app/services/web-development,10,E-commerce Platform Development,web-development/10-e-commerce-platform-development.png
+https://webkorps.vercel.app/services/web-development,11,API Development and Integration,web-development/11-api-development-and-integration.png
+https://webkorps.vercel.app/services/web-development,12,Website Maintenance and Support,web-development/12-website-maintenance-and-support.png
