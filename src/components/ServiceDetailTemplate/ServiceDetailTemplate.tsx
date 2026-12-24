@@ -48,6 +48,19 @@ export interface ServiceDetailTemplateConfig {
     titlePart2: string;
     subtitle: string;
   };
+  process?: {
+    title?: React.ReactNode;
+    subtitle?: string;
+    steps?: any[];
+  };
+  realImpact?: {
+    title?: React.ReactNode;
+    subtitle?: string;
+  };
+  testimonials?: {
+    title?: React.ReactNode;
+    subtitle?: string;
+  };
   domains: {
     id: string;
     title: React.ReactNode;
@@ -107,7 +120,11 @@ export const ServiceDetailTemplate: React.FC<{ config: ServiceDetailTemplateConf
         items={config.solutions.items}
       />
 
-      <ProvenDeliveryProcess />
+      <ProvenDeliveryProcess
+        title={config.process?.title}
+        subtitle={config.process?.subtitle}
+        steps={config.process?.steps}
+      />
 
       <TechnologyExpertise
         titlePart1={config.techExpertise?.titlePart1 || 'Supported'}
@@ -118,7 +135,10 @@ export const ServiceDetailTemplate: React.FC<{ config: ServiceDetailTemplateConf
         }
       />
 
-      <RealBusinessesRealImpact />
+      <RealBusinessesRealImpact
+        title={config.realImpact?.title}
+        subtitle={config.realImpact?.subtitle}
+      />
 
       <DomainSpecificSolutions
         id={config.domains.id}
@@ -130,7 +150,10 @@ export const ServiceDetailTemplate: React.FC<{ config: ServiceDetailTemplateConf
 
       <BrandTrustStrip variant="services" />
 
-      <ClientTestimonials />
+      <ClientTestimonials
+        title={config.testimonials?.title}
+        subtitle={config.testimonials?.subtitle}
+      />
 
       <FAQ
         id={config.faq.id}

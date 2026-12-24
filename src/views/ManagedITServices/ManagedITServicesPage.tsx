@@ -9,6 +9,7 @@ import {
   MANAGED_IT_OUTCOMES,
   MANAGED_IT_CAPABILITIES,
   MANAGED_IT_SOLUTIONS,
+  MANAGED_IT_PROCESS_STEPS,
   MANAGED_IT_DOMAINS,
   MANAGED_IT_FAQS,
 } from './managedITServicesData';
@@ -19,21 +20,22 @@ const MANAGED_IT_CONFIG: ServiceDetailTemplateConfig = {
   mainId: 'managed-it-main-content',
   mainClassName: 'wk-managed-it-page__main',
   seo: {
-    title: 'Managed IT Services & 24/7 Infrastructure Support | Webkorps',
+    title: 'Keep Your IT Infrastructure Secure, Reliable, and Running Smoothly | Webkorps',
     description:
-      'Proactive 24/7 IT management, cloud operations, network monitoring, helpdesk support, and cybersecurity defense to ensure uninterrupted business continuity.',
+      'Minimize downtime and simplify IT operations with proactive infrastructure monitoring, cloud management, cybersecurity, and dedicated technical support.',
     canonicalUrl: 'https://www.webkorps.com/services/managed-it-services',
   },
   hero: {
     badge: 'Managed IT Services',
-    titleLine1: '24/7 Managed IT built for',
+    titleLine1: 'Keep Your IT Infrastructure',
     titleLine2: (
       <>
-        total <span className="wk-service-hero__title-accent">uptime</span> &amp; security
+        Secure, Reliable, and{' '}
+        <span className="wk-service-hero__title-accent">Running Smoothly</span>
       </>
     ),
     description:
-      'Proactive infrastructure monitoring, cloud operations management, round-the-clock helpdesk, and enterprise cybersecurity to keep your business running smoothly.',
+      'Minimize downtime and simplify IT operations with proactive infrastructure monitoring, cloud management, cybersecurity, and dedicated technical support. Our managed IT services help businesses maintain reliable systems, protect critical data, and keep their teams productive.',
     ctaText: 'Explore Managed IT Plans',
     ctaHref: '/contact-us',
   },
@@ -41,50 +43,83 @@ const MANAGED_IT_CONFIG: ServiceDetailTemplateConfig = {
     id: 'managed-it-outcomes',
     title: (
       <>
-        Why Organizations Rely on{' '}
-        <span className="wk-service-outcomes__title-accent">Webkorps Managed IT</span>
+        Proactive IT Management That{' '}
+        <span className="wk-service-outcomes__title-accent">Keeps Your Business Moving</span>
       </>
     ),
     subtitle:
-      'Eliminate IT fire drills, prevent costly downtime, and maintain continuous operational security.',
+      'Managing IT infrastructure requires continuous attention. We help businesses reduce operational risks, strengthen security, and maintain reliable technology environments through proactive monitoring and ongoing support.',
     items: MANAGED_IT_OUTCOMES,
   },
   capabilities: {
     id: 'managed-it-capabilities',
     title: (
       <>
-        Proactive <span className="wk-capabilities__title-accent">Managed IT Services</span>
+        Complete IT Management{' '}
+        <span className="wk-capabilities__title-accent">From Infrastructure to End-User Support</span>
       </>
     ),
     subtitle:
-      'From 24/7 network monitoring to strategic vCIO roadmapping, we keep your technology infrastructure healthy.',
+      'We help organizations manage their technology environments through continuous monitoring, security management, technical support, and strategic IT guidance.',
     items: MANAGED_IT_CAPABILITIES,
   },
   solutions: {
     id: 'managed-it-every-business',
-    titleAccent: 'Managed IT',
-    titleRest: 'for Every Business.',
-    subtitle: 'Proactive infrastructure monitoring, cybersecurity, and 24/7 technical operations.',
+    titleAccent: 'IT Operations',
+    titleRest: 'Designed Around Your Business Requirements',
+    subtitle:
+      'Every organization has different infrastructure, security, and support needs. Our managed IT capabilities can be structured to support your existing environment and operational priorities.',
     items: MANAGED_IT_SOLUTIONS,
   },
-  techExpertise: {
-    titlePart1: 'Supported',
-    titlePart2: 'Platforms & Tools',
+  process: {
+    title: (
+      <>
+        From Infrastructure Assessment to{' '}
+        <span className="wk-delivery-proc__title-accent">Ongoing IT Management</span>
+      </>
+    ),
     subtitle:
-      'We monitor and manage industry-standard cloud providers, operating systems, and enterprise tools.',
+      'We follow a structured onboarding and service delivery approach to understand your IT environment, establish operational priorities, and provide consistent support.',
+    steps: MANAGED_IT_PROCESS_STEPS,
+  },
+  techExpertise: {
+    titlePart1: 'Technology Expertise Across',
+    titlePart2: 'Your IT Environment',
+    subtitle:
+      'We work with established infrastructure platforms, cloud technologies, security solutions, and monitoring tools to support reliable IT operations.',
+  },
+  realImpact: {
+    title: (
+      <>
+        Technology Solutions That Deliver{' '}
+        <span className="wk-real-impact__title-accent">Measurable Business Value</span>
+      </>
+    ),
+    subtitle:
+      'We help organizations address technology challenges through reliable software, connected systems, and practical digital solutions.',
   },
   domains: {
     id: 'managed-it-domain-solutions',
     title: (
       <>
-        Managed IT Services for{' '}
-        <span className="wk-domain-sol__title-accent">Regulated Sectors</span>
+        Industry-Focused IT Management,{' '}
+        <span className="wk-domain-sol__title-accent">Security, and Support</span>
       </>
     ),
     subtitle:
-      'We deliver proactive cybersecurity, network monitoring, and helpdesk operations customized to strict regulatory compliance standards.',
+      'Different industries face different technology demands, operational risks, and regulatory responsibilities. We help organizations manage their IT environments with solutions aligned with their business and security requirements.',
     engineeringLabel: 'Webkorps IT Operations',
     domains: MANAGED_IT_DOMAINS,
+  },
+  testimonials: {
+    title: (
+      <>
+        Building Long-Term Partnerships{' '}
+        <span className="wk-testimonials__title-accent">Through Reliable Technology</span>
+      </>
+    ),
+    subtitle:
+      'Our client relationships reflect our commitment to understanding business requirements, delivering practical technology solutions, and supporting long-term digital initiatives.',
   },
   faq: {
     id: 'managed-it-faq',
@@ -92,9 +127,9 @@ const MANAGED_IT_CONFIG: ServiceDetailTemplateConfig = {
       'Clear answers about coverage hours, response SLAs, co-managed options, and compliance support.',
     items: MANAGED_IT_FAQS,
     ctaProps: {
-      title: 'Ready for hassle-free IT operations?',
-      desc: "Let's review your current infrastructure health and recommend a tailored managed service plan.",
-      buttonText: 'Book an IT Infrastructure Audit',
+      title: 'Ready to Improve Your IT Operations?',
+      desc: "Let's review your current infrastructure, understand your support requirements, and identify opportunities to improve security, reliability, and operational efficiency.",
+      buttonText: 'Talk to Our Managed IT Experts',
       buttonHref: '/contact-us',
     },
   },
