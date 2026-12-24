@@ -6,14 +6,14 @@ import genAiImg from '../../../assets/ai-solutions/Generative AI & Enterprise LL
 import agenticImg from '../../../assets/ai-solutions/Agentic AI & Autonomous.png';
 import predictiveImg from '../../../assets/ai-solutions/Predictive Analytics & Machine Learning.png';
 import visionImg from '../../../assets/ai-solutions/Computer Vision & Multimodal AI.png';
-import consultingImg from '../../../assets/ai-solutions/ai-ml-consulting.jpg';
-import nlpImg from '../../../assets/ai-solutions/nlp-solutions.jpg';
-import productDevImg from '../../../assets/ai-solutions/ai-product-dev.jpg';
-import analyticsImg from '../../../assets/ai-solutions/ai-data-analytics-forecasting.jpg';
-import automationImg from '../../../assets/ai-solutions/ai-automation-rpa.jpg';
-import recommendationsImg from '../../../assets/ai-solutions/ai-personalized-recommendations.jpg';
-import fraudImg from '../../../assets/ai-solutions/ai-fraud-detection.jpg';
-import cybersecurityImg from '../../../assets/ai-solutions/ai-cybersecurity.jpg';
+import consultingImg from '../../../assets/ai-solutions/ai-ml-consulting.png';
+import nlpImg from '../../../assets/ai-solutions/nlp-solutions.png';
+import productDevImg from '../../../assets/ai-solutions/ai-product-dev.png';
+import analyticsImg from '../../../assets/ai-solutions/ai-data-analytics-forecasting.png';
+import automationImg from '../../../assets/ai-solutions/ai-automation-rpa.png';
+import recommendationsImg from '../../../assets/ai-solutions/ai-personalized-recommendations.png';
+import fraudImg from '../../../assets/ai-solutions/ai-fraud-detection.png';
+import cybersecurityImg from '../../../assets/ai-solutions/ai-cybersecurity.png';
 import { getImgSrc } from '../../../utils/image';
 import './EnterpriseAISolutions.css';
 
