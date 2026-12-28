@@ -209,15 +209,6 @@ export const BottomNavigation: React.FC<BottomNavigationProps> = () => {
               controlsId="mega-menu-technologies"
               onClick={() => toggleMenu('technologies')}
             />
-
-            <NavigationTrigger
-              id="trigger-insights"
-              label="Insights"
-              isOpen={activeMenu === 'insights'}
-              isCurrentPage={pathname === '/insights'}
-              controlsId="mega-menu-insights"
-              onClick={() => toggleMenu('insights')}
-            />
           </div>
 
           {/* Start the Conversation / AI Assistant CTA */}

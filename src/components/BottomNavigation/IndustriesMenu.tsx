@@ -123,23 +123,29 @@ export const IndustriesMenu: React.FC<IndustriesMenuProps> = ({ onItemClick }) =
       </aside>
 
       {/* Direct Route Action to Full Industries Page */}
-      <div style={{ gridColumn: '1 / -1', marginTop: '16px', textAlign: 'center' }}>
+      <div className="wk-mega-menu__footer">
         <Link
           href="/industries"
+          className="wk-mega-menu__view-all-btn"
           onClick={onItemClick}
-          style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '8px',
-            color: '#1887C9',
-            fontWeight: 600,
-            fontSize: '14.5px',
-            textDecoration: 'none',
-          }}
+          aria-label="Explore all industries"
         >
           <span>Explore All Industries</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
-            <polyline points="9 18 15 12 9 6" />
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 14 14"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M5.25 3.5L8.75 7L5.25 10.5"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
           </svg>
         </Link>
       </div>

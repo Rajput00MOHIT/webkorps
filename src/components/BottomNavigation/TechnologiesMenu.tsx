@@ -184,32 +184,6 @@ export const TechnologiesMenu: React.FC<TechnologiesMenuProps> = ({ onItemClick 
             </a>
           ))}
         </div>
-        <div className="wk-mega-menu__tech-footer">
-          <Link
-            href="/technologies"
-            className="wk-mega-menu__tech-view-all-link"
-            onClick={() => onItemClick && onItemClick()}
-            aria-label="View all technologies and digital services"
-          >
-            <span>View all technologies</span>
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 14 14"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true"
-            >
-              <path
-                d="M5.25 3.5L8.75 7L5.25 10.5"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </Link>
-        </div>
       </div>
 
       {/* Right: Tech Spotlight Card */}
@@ -253,6 +227,33 @@ export const TechnologiesMenu: React.FC<TechnologiesMenuProps> = ({ onItemClick 
           </Link>
         </div>
       </aside>
+
+      <div className="wk-mega-menu__footer">
+        <Link
+          href="/technologies"
+          className="wk-mega-menu__view-all-btn"
+          onClick={() => onItemClick && onItemClick()}
+          aria-label="View all technologies and digital services"
+        >
+          <span>View all technologies</span>
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 14 14"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M5.25 3.5L8.75 7L5.25 10.5"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </Link>
+      </div>
     </div>
   );
 };

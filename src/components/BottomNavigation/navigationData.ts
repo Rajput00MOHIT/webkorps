@@ -53,7 +53,7 @@ export interface CaseStudyNavItem {
   href: string;
 }
 
-export type ActiveMenuType = 'services' | 'industries' | 'case-studies' | 'technologies' | 'insights' | null;
+export type ActiveMenuType = 'services' | 'industries' | 'case-studies' | 'technologies' | null;
 
 export const SERVICES_DATA: ServiceCategory[] = [
   {

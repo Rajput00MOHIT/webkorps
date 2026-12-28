@@ -5,7 +5,6 @@ import type { ActiveMenuType } from './navigationData';
 import { ServicesMenu } from './ServicesMenu';
 import { IndustriesMenu } from './IndustriesMenu';
 import { TechnologiesMenu } from './TechnologiesMenu';
-import { InsightsMenu } from './InsightsMenu';
 import { CaseStudiesMenu } from './CaseStudiesMenu';
 
 interface MegaMenuProps {
@@ -19,7 +18,6 @@ const MENU_ITEMS = [
   { id: 'industries', label: 'Industries' },
   { id: 'case-studies', label: 'Case Studies' },
   { id: 'technologies', label: 'Technologies' },
-  { id: 'insights', label: 'Insights' },
 ] as const;
 
 export const MegaMenu: React.FC<MegaMenuProps> = ({ activeMenu, onClose, onSelectMenu: _onSelectMenu }) => {
@@ -46,9 +44,7 @@ export const MegaMenu: React.FC<MegaMenuProps> = ({ activeMenu, onClose, onSelec
   const title =
     activeMenu === 'technologies'
       ? 'Technologies we work on'
-      : activeMenu === 'insights'
-        ? 'Featured Insights'
-        : MENU_ITEMS.find((item) => item.id === activeMenu)?.label || 'Navigation';
+      : MENU_ITEMS.find((item) => item.id === activeMenu)?.label || 'Navigation';
 
   return (
     <div
@@ -87,7 +83,6 @@ export const MegaMenu: React.FC<MegaMenuProps> = ({ activeMenu, onClose, onSelec
         {activeMenu === 'industries' && <IndustriesMenu onItemClick={onClose} />}
         {activeMenu === 'case-studies' && <CaseStudiesMenu onItemClick={onClose} />}
         {activeMenu === 'technologies' && <TechnologiesMenu onItemClick={onClose} />}
-        {activeMenu === 'insights' && <InsightsMenu onItemClick={onClose} />}
       </div>
     </div>
   );
