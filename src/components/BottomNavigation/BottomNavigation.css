@@ -385,12 +385,13 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr)) 250px;
   gap: 20px;
-  align-items: start;
+  align-items: stretch;
 }
 
 .wk-mega-menu__col {
   display: flex;
   flex-direction: column;
+  height: 100%;
 }
 
 .wk-mega-menu__col-header {
@@ -412,9 +413,10 @@
 }
 
 .wk-mega-menu__items-list {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-auto-rows: minmax(94px, 1fr);
   gap: 10px;
+  flex: 1;
 }
 
 /* Service Item Card / Link */
@@ -422,7 +424,8 @@
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  padding: 11px 13px;
+  padding: 12px 14px;
+  height: 100%;
   border-radius: 12px;
   background: #FFFFFF;
   border: 1px solid #E2E8F0;
@@ -609,6 +612,7 @@
 
 .wk-mega-menu__generic-grid {
   display: grid;
+  grid-auto-rows: 1fr;
   gap: 14px;
 }
 
@@ -622,6 +626,7 @@
 
 .wk-mega-menu__item--card {
   padding: 16px 18px;
+  height: 100%;
   border: 1px solid #E2E8F0;
   border-radius: 14px;
   background: #FFFFFF;
@@ -674,6 +679,7 @@
 .wk-mega-menu__industries-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 12px;
   align-content: start;
 }
@@ -682,6 +688,7 @@
   display: flex;
   align-items: center;
   gap: 14px;
+  height: 100%;
   padding: 13px 16px;
   background: #FFFFFF;
   border: 1px solid #E2E8F0;
@@ -828,6 +835,7 @@
 .wk-mega-menu__tech-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 12px;
   align-content: start;
 }
@@ -836,6 +844,7 @@
   display: flex;
   align-items: center;
   gap: 14px;
+  height: 100%;
   padding: 13px 16px;
   background: #FFFFFF;
   border: 1px solid #E2E8F0;
