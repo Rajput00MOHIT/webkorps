@@ -87,15 +87,28 @@
   margin: clamp(36px, 5vh, 48px) auto;
 }
 
-/* Logos Row: ChatGPT, Claude, Perplexity, NotebookLM */
+/* Logos Row */
 .wk-ai-stack__logos-row {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: clamp(32px, 6vw, 76px);
+  gap: clamp(32px, 5.5vw, 72px);
   max-width: 1040px;
+  min-height: 44px;
   margin: 0 auto;
+  animation: wkAiStackFadeIn 0.22s ease-out;
+}
+
+@keyframes wkAiStackFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .wk-ai-stack__logo-cell {
@@ -111,14 +124,58 @@
 }
 
 .wk-ai-stack__logo-img {
-  height: clamp(24px, 2.2vw, 30px);
+  height: 30px;
   width: auto;
   object-fit: contain;
   display: block;
 }
 
+.wk-ai-stack__logo-img--chatgpt {
+  height: 36px;
+}
+
+.wk-ai-stack__logo-img--claude {
+  height: 33px;
+}
+
+.wk-ai-stack__logo-img--perplexity {
+  height: 29px;
+}
+
 .wk-ai-stack__logo-img--notebooklm {
-  height: clamp(19px, 1.7vw, 23px);
+  height: 20px;
+}
+
+/* Uniform vector lockups for other stage tools */
+.wk-ai-stack__brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.wk-ai-stack__brand-icon {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wk-ai-stack__brand-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.wk-ai-stack__brand-name {
+  font-family: var(--font-family-heading, 'Plus Jakarta Sans', sans-serif);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #1E293B;
+  line-height: 1;
+  white-space: nowrap;
 }
 
 @media (max-width: 768px) {
@@ -135,12 +192,28 @@
     gap: 24px 32px;
   }
 
-  .wk-ai-stack__logo-cell {
-    font-size: 16px;
+  .wk-ai-stack__logo-img--chatgpt {
+    height: 30px;
   }
 
-  .wk-ai-stack__model-icon {
+  .wk-ai-stack__logo-img--claude {
+    height: 28px;
+  }
+
+  .wk-ai-stack__logo-img--perplexity {
+    height: 25px;
+  }
+
+  .wk-ai-stack__logo-img--notebooklm {
+    height: 17px;
+  }
+
+  .wk-ai-stack__brand-icon {
     width: 24px;
     height: 24px;
+  }
+
+  .wk-ai-stack__brand-name {
+    font-size: 17px;
   }
 }
