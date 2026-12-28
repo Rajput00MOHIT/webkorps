@@ -6,23 +6,41 @@ import supplyChainImg from '../../assets/industries/logistics/Supply Chain Manag
 import trackingImg from '../../assets/industries/logistics/Shipment Tracking.png';
 import freightImg from '../../assets/industries/logistics/Freight Management.png';
 import logisticsHeroImg from '../../assets/Logistic.png';
+import procurementEcoImg from '../../assets/industries/logistics/logistic eco system/Procurement & Inbound.png';
+import warehouseEcoImg from '../../assets/industries/logistics/logistic eco system/Warehouse & Inventory.png';
+import orderEcoImg from '../../assets/industries/logistics/logistic eco system/Order Processing.png';
+import freightEcoImg from '../../assets/industries/logistics/logistic eco system/Freight & Transportation.png';
+import trackingEcoImg from '../../assets/industries/logistics/logistic eco system/Shipment Tracking.png';
+import lastMileEcoImg from '../../assets/industries/logistics/logistic eco system/Last-Mile Delivery.png';
+import automateImg from '../../assets/Webkorps 3/custom-software-development/outcomes/01-automate-business-operations.png';
+import smarterDecisionsImg from '../../assets/Webkorps 3/custom-software-development/outcomes/02-make-smarter-business-decisions.png';
+import seamlessExpImg from '../../assets/Webkorps 3/custom-software-development/outcomes/03-create-connected-experiences.png';
+import scaleLimitsImg from '../../assets/Webkorps 3/custom-software-development/outcomes/04-scale-with-confidence.png';
+import iotAssetImg from '../../assets/Webkorps/iot-application-development/02-iot-software-development.png';
+import analyticsImg from '../../assets/Webkorps/ai-ml-development/07-ai-driven-data-analytics-forecasting.png';
+import complianceImg from '../../assets/Webkorps/enterprise-software-development/11-cybersecurity-services.png';
+import orderMgmtImg from '../../assets/Webkorps/ecommerce-solutions/06-e-commerce-integration.png';
+import inventoryImg from '../../assets/Webkorps/ai-ml-development/08-ai-ml-solutions-for-automation.png';
+import routeOptImg from '../../assets/Webkorps/iot-application-development/07-iot-integration-implementation.png';
+import dispatchImg from '../../assets/Webkorps/mobile-app-development/03-on-demand-app-development.png';
+
 import type { CapabilityItem } from '../../components/ServiceCapabilities';
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { DomainSolutionItem } from '../../components/DomainSpecificSolutions';
 import type { SolutionCardItem } from '../../sections/custom-software/SoftwareForEveryBusiness/softwareForEveryBusinessData';
 import type { FAQItemData } from '../../sections/home/FAQ/faqData';
+import type { EcosystemStage } from './components/LogisticsEcosystem';
+import type { PartnerCapabilityRow } from './components/LogisticsPartner';
+import {
+  PROVEN_DELIVERY_STEPS,
+  type DeliveryProcessStep,
+} from '../../sections/custom-software/ProvenDeliveryProcess/provenDeliveryProcessData';
 
-/**
- * Centralized Demo Image Asset for Logistics Service Page
- * Following Phase 4 requirements: One consistent high-resolution demo asset across all placeholders,
- * allowing instant replacement later with specific tailored illustrations.
- */
 export const LOGISTICS_DEMO_PLACEHOLDER = demoPlaceholder;
 export const LOGISTICS_HERO_IMAGE = logisticsHeroImg;
 
 /**
- * SECTION 02: Logistics Industry at a Glance (Verified Research-Based Statistics)
- * Sources: NITI Aayog, DPIIT (National Logistics Policy), Deloitte, NTT DATA 2025, OECD/McKinsey.
+ * SECTION 02: The Numbers Shaping Today's Logistics Industry
  */
 export interface LogisticsStatItem {
   id: string;
@@ -36,50 +54,49 @@ export interface LogisticsStatItem {
 
 export const LOGISTICS_INDUSTRY_STATS: LogisticsStatItem[] = [
   {
-    id: 'gdp-cost',
-    metric: '13–14%',
-    title: 'Logistics Cost as % of GDP',
+    id: 'tech-investment',
+    metric: '78%',
+    title: 'Transportation Technology Investment',
     description:
-      'Logistics historically accounts for 13–14% of India’s GDP compared to ~8% in mature global markets, prompting India’s National Logistics Policy to target a reduction below 10%.',
-    source: 'NITI Aayog & DPIIT Framework Report',
-    year: '2024',
-    region: 'India',
-  },
-  {
-    id: 'visibility-gap',
-    metric: '73%',
-    title: 'Supply Chain Visibility Blindspots',
-    description:
-      '73% of supply chain leaders report a lack of multi-tier end-to-end visibility between freight transit, multi-modal carriers, and regional distribution nodes.',
-    source: 'Deloitte Global Supply Chain Study',
-    year: '2025',
+      "According to Descartes' 2026 transportation benchmark, 78% of surveyed North American organizations planned to increase transportation management technology investment, highlighting the growing importance of digital logistics operations.",
+    source: "Descartes' 2026 Transportation Benchmark",
+    year: '2026',
     region: 'Global',
   },
   {
-    id: 'empty-miles',
-    metric: '20–25%',
-    title: 'Commercial Fleet Empty Deadhead Miles',
+    id: 'competitive-advantage',
+    metric: '85%',
+    title: 'Transportation as a Competitive Advantage',
     description:
-      'Up to one-quarter of commercial transit distance runs with empty load beds due to fragmented carrier networks, static scheduling, and unoptimized return loads.',
-    source: 'NTT DATA 2025 Third-Party Logistics Study',
-    year: '2025',
+      '85% of surveyed organizations view transportation as either a competitive weapon or a customer service differentiator.',
+    source: "Descartes' 2026 Transportation Benchmark",
+    year: '2026',
     region: 'Global',
   },
   {
-    id: 'ai-impact',
-    metric: '15–20%',
-    title: 'Operational Cost Reduction with AI',
+    id: 'ai-at-scale',
+    metric: '19%',
+    title: 'Shippers Using AI at Scale',
     description:
-      'Logistics enterprises integrating dynamic route optimization, predictive maintenance, and automated demand slotting achieve 15–20% operational expense savings.',
-    source: 'OECD AI in Logistics & McKinsey Analysis',
-    year: '2024–2025',
+      'Only 19% of surveyed shippers reported using AI at scale, showing the opportunity for logistics businesses to move beyond experimentation toward practical AI adoption.',
+    source: 'Industry Shipper Benchmark',
+    year: '2026',
+    region: 'Global',
+  },
+  {
+    id: 'spreadsheets-email',
+    metric: '35%',
+    title: 'Shippers Still Rely on Spreadsheets or Email',
+    description:
+      '35% of surveyed shippers still use spreadsheets or post-delivery emails to obtain shipment visibility, highlighting opportunities to modernize tracking and communication workflows.',
+    source: 'Industry Shipper Benchmark',
+    year: '2026',
     region: 'Global',
   },
 ];
 
 /**
- * SECTION 03: How the Logistics Ecosystem Works
- * 7 Lifecycle stages showing the connected flow of goods and information.
+ * SECTION 03: From Procurement to Delivery: One Connected Journey
  */
 export interface LogisticsEcosystemStage {
   id: string;
@@ -92,72 +109,114 @@ export interface LogisticsEcosystemStage {
 
 export const LOGISTICS_ECOSYSTEM_STAGES: LogisticsEcosystemStage[] = [
   {
-    id: 'procurement',
+    id: 'procurement-inbound',
     number: '01',
-    title: 'Procurement & Supplier Coordination',
-    shortDesc: 'Inbound raw materials & purchase orders',
+    title: '01. Procurement & Inbound Logistics',
+    shortDesc: 'Supplier orders & inbound notifications',
     detail:
-      'Synchronize supplier purchase orders, inbound transit schedules, and automated ASN (Advance Shipping Notice) parsing to eliminate loading dock congestion.',
-    dataFlow: 'Inbound EDI 850/856 data feeds directly into warehouse yard management.',
+      'Coordinate supplier orders, delivery schedules, purchase information, and inbound shipment notifications to improve receiving operations.',
+    dataFlow: 'Inbound supplier schedules sync directly into receiving docks.',
   },
   {
-    id: 'warehousing',
+    id: 'warehouse-inventory',
     number: '02',
-    title: 'Inventory & Warehouse Operations',
-    shortDesc: 'Automated slotting & stock balancing',
+    title: '02. Warehouse & Inventory Management',
+    shortDesc: 'Stock movement & barcode/RFID scanning',
     detail:
-      'Dynamic bin assignment, RFID/barcode scanning, automated cross-docking, and real-time inventory synchronization across multi-facility networks.',
-    dataFlow: 'Inventory levels auto-update in ERP and central multi-channel stock ledger.',
+      'Manage stock movement, barcode and RFID scanning, storage allocation, and inventory synchronization across multiple facilities.',
+    dataFlow: 'Stock counts update across multi-facility inventory ledgers.',
   },
   {
     id: 'order-processing',
     number: '03',
-    title: 'Order Processing & Orchestration',
-    shortDesc: 'Multi-channel validation & pick-pack routing',
+    title: '03. Order Processing & Fulfillment',
+    shortDesc: 'Picking, packing & fulfillment workflows',
     detail:
-      'Consolidate B2B and D2C orders from multiple storefronts, validate inventory availability, and trigger optimized wave-picking workflows.',
-    dataFlow: 'Validated orders pass to dispatch engines with priority-ranked SLA timers.',
+      'Connect incoming orders with inventory availability, picking workflows, packing operations, and fulfillment systems.',
+    dataFlow: 'Validated orders route into warehouse picking and dispatch queues.',
   },
   {
-    id: 'freight-planning',
+    id: 'freight-transportation',
     number: '04',
-    title: 'Transportation & Freight Planning',
-    shortDesc: 'Load consolidation & carrier selection',
+    title: '04. Freight & Transportation Management',
+    shortDesc: 'Routes, carriers & load allocation',
     detail:
-      'Algorithmic load consolidation, automated freight rate benchmarking, multi-modal routing, and electronic contract tendering for 3PL carriers.',
-    dataFlow: 'EDI 204 tender requests automatically confirm carrier capacity.',
+      'Plan transportation routes, coordinate carriers, manage freight rates, and optimize load allocation across delivery networks.',
+    dataFlow: 'Carrier rates and load assignments sync with dispatch operations.',
   },
   {
-    id: 'dispatch-management',
+    id: 'realtime-tracking',
     number: '05',
-    title: 'Fleet & Shipment Dispatch Management',
-    shortDesc: 'Live telematics & driver dispatching',
+    title: '05. Real-Time Shipment Tracking',
+    shortDesc: 'Vehicle locations & shipment milestones',
     detail:
-      'Live AIS-140 and OBD-II vehicle telemetry tracking, turn-by-turn mobile dispatching, geofence trigger alerts, and fuel monitoring.',
-    dataFlow: 'Sensor telemetry streams live GPS coordinates every 10 seconds to control tower.',
+      'Monitor vehicle locations, shipment milestones, delivery progress, and environmental conditions through connected tracking systems.',
+    dataFlow: 'Live telemetry streams update shipment status and milestone alerts.',
   },
   {
     id: 'last-mile',
     number: '06',
-    title: 'Dynamic Last-Mile Delivery',
-    shortDesc: 'Real-time ETAs & urban route adaptation',
+    title: '06. Last-Mile Delivery',
+    shortDesc: 'Route planning & digital proof of delivery',
     detail:
-      'Customer SMS/WhatsApp milestone alerts, dynamic traffic re-routing, delivery time-window slotting, and real-time driver mobile sync.',
-    dataFlow: 'Dynamic recalculation updates recipient ETA in real time upon route shifts.',
+      'Improve final-mile operations through route planning, delivery notifications, driver applications, and digital proof of delivery.',
+    dataFlow: 'Digital POD and delivery confirmations close the fulfillment loop.',
+  },
+];
+
+export const LOGISTICS_ECOSYSTEM_CARDS: EcosystemStage[] = [
+  {
+    id: 'procurement-inbound',
+    stepNumber: '01',
+    title: '01. Procurement & Inbound Logistics',
+    description:
+      'Coordinate supplier orders, delivery schedules, purchase information, and inbound shipment notifications to improve receiving operations.',
+    image: procurementEcoImg,
   },
   {
-    id: 'epod-reporting',
-    number: '07',
-    title: 'Proof of Delivery & Real-Time Reporting',
-    shortDesc: 'Digital signature, photo ePOD & instant billing',
-    detail:
-      'Contactless OTP, digital sign-on-glass, geo-tagged photo verification, instant dispute settlement, and automated freight invoice generation.',
-    dataFlow: 'Signed ePOD triggers automated ERP billing and carrier invoice reconciliation.',
+    id: 'warehouse-inventory',
+    stepNumber: '02',
+    title: '02. Warehouse & Inventory Management',
+    description:
+      'Manage stock movement, barcode and RFID scanning, storage allocation, and inventory synchronization across multiple facilities.',
+    image: warehouseEcoImg,
+  },
+  {
+    id: 'order-processing',
+    stepNumber: '03',
+    title: '03. Order Processing & Fulfillment',
+    description:
+      'Connect incoming orders with inventory availability, picking workflows, packing operations, and fulfillment systems.',
+    image: orderEcoImg,
+  },
+  {
+    id: 'freight-transportation',
+    stepNumber: '04',
+    title: '04. Freight & Transportation Management',
+    description:
+      'Plan transportation routes, coordinate carriers, manage freight rates, and optimize load allocation across delivery networks.',
+    image: freightEcoImg,
+  },
+  {
+    id: 'realtime-tracking',
+    stepNumber: '05',
+    title: '05. Real-Time Shipment Tracking',
+    description:
+      'Monitor vehicle locations, shipment milestones, delivery progress, and environmental conditions through connected tracking systems.',
+    image: trackingEcoImg,
+  },
+  {
+    id: 'last-mile',
+    stepNumber: '06',
+    title: '06. Last-Mile Delivery',
+    description:
+      'Improve final-mile operations through route planning, delivery notifications, driver applications, and digital proof of delivery.',
+    image: lastMileEcoImg,
   },
 ];
 
 /**
- * SECTION 04: The Real Challenges in Logistics: Why Logistics Operations Become Difficult to Manage
+ * SECTION 04: The Operational Challenges Holding Logistics Businesses Back
  */
 export interface LogisticsChallengeItem {
   id: string;
@@ -169,137 +228,212 @@ export interface LogisticsChallengeItem {
 
 export const LOGISTICS_CHALLENGES: LogisticsChallengeItem[] = [
   {
-    id: 'visibility',
+    id: 'limited-visibility',
     number: '01',
     title: 'Limited End-to-End Visibility',
     problem:
-      'Logistics leaders manage shipments across fragmented carriers, sub-contractors, and transshipment hubs without centralized telemetry or single-pane control.',
+      'Logistics businesses often coordinate shipments across multiple carriers, suppliers, warehouses, and distribution partners using disconnected tracking systems.',
     impact:
-      'Teams cannot detect transit delays or temperature deviations early, resulting in missed delivery windows and customer dissatisfaction.',
+      'Limited visibility makes it harder to identify delays, monitor shipment progress, and communicate accurate delivery updates to customers.',
   },
   {
-    id: 'transport-costs',
+    id: 'rising-costs',
     number: '02',
     title: 'Rising Transportation & Operating Costs',
     problem:
-      'Fluctuating fuel prices, unoptimized routes, vehicle underutilization, and empty return miles consistently eat into paper-thin freight margins.',
+      'Fuel expenses, inefficient route planning, underutilized vehicles, and unplanned transportation requirements put pressure on logistics margins.',
     impact:
-      'Companies lose up to 20% of their operational budget on avoidable mileage, idling fuel waste, and emergency spot-market carrier surcharges.',
+      'Poor resource utilization increases operating expenses and reduces the profitability of transportation and delivery operations.',
   },
   {
     id: 'disconnected-systems',
     number: '03',
     title: 'Disconnected Systems & Data Silos',
     problem:
-      'Legacy TMS, standalone WMS, ERP accounting systems, and carrier tracking tools operate independently with no standardized data sharing.',
+      'TMS, WMS, ERP, accounting software, and carrier platforms frequently operate independently without consistent data exchange.',
     impact:
-      'Operations teams waste hundreds of hours manually re-keying data between spreadsheets, producing data discrepancies, billing errors, and delayed billing.',
+      'Teams spend additional time managing spreadsheets, reconciling records, and manually transferring information between systems.',
   },
   {
     id: 'manual-processes',
     number: '04',
     title: 'Manual Processes & Operational Errors',
     problem:
-      'Paper consignment notes, manual driver dispatch phone calls, handwritten warehouse manifests, and manual proof-of-delivery paperwork.',
+      'Manual dispatch coordination, paper-based documentation, repetitive data entry, and physical delivery records slow down daily operations.',
     impact:
-      'High administrative overhead, missing delivery documents, slow dispute resolution cycles, and delayed cash collection for completed shipments.',
+      'Administrative overhead increases, documentation becomes harder to track, and resolving delivery or billing disputes takes longer.',
   },
   {
-    id: 'last-mile-delays',
+    id: 'delivery-delays',
     number: '05',
     title: 'Delivery Delays & Last-Mile Complexity',
     problem:
-      'Urban traffic congestion, difficult delivery locations, incorrect recipient addresses, and narrow commercial receiving windows.',
+      'Traffic congestion, changing delivery locations, inaccurate addresses, and limited delivery windows make last-mile operations difficult to manage.',
     impact:
-      'Last-mile accounts for over 40% of total shipping cost, with failed delivery attempts and re-delivery charges eroding order profitability.',
+      'Missed delivery commitments, repeat delivery attempts, and inefficient route planning can affect customer satisfaction and operating costs.',
   },
   {
     id: 'inventory-inaccuracy',
     number: '06',
     title: 'Inventory Inaccuracy & Poor Forecasting',
     problem:
-      'Inaccurate stock tallies, delayed receipt scanning, and static seasonal forecasts fail to anticipate demand fluctuations across fulfillment hubs.',
+      'Delayed stock updates, inaccurate inventory records, and changing customer demand make it difficult to plan replenishment across distribution centers.',
     impact:
-      'Costly stockouts of high-velocity items, expensive emergency replenishment freight, and tied-up capital in slow-moving overstock inventory.',
+      'Businesses face avoidable stockouts, excess inventory, emergency replenishment, and inefficient warehouse utilization.',
   },
 ];
 
 /**
- * SECTION 05: End-to-End Logistics Software Solutions
- * Reusing ServiceCapabilities alternating layout with unified "Know More ↗" buttons.
+ * SECTION 05: Digital Solutions That Keep Your Logistics Moving
  */
 export const LOGISTICS_CAPABILITIES: CapabilityItem[] = [
   {
-    id: 'tms',
+    id: 'logistics-tms',
     number: '01',
-    title: 'Transportation Management Systems (TMS)',
+    title: 'Logistics & Transportation Management Software',
     description:
-      'Comprehensive platforms for algorithmic route dispatching, multi-carrier rate benchmarking, automated freight tendering, and real-time transit status monitoring. Replaces manual dispatch spreadsheets with rule-based automation.',
+      'Our logistics and transportation management software is engineered to bolster operational efficiency through AI-driven route optimization, real-time fleet tracking, automated scheduling, and seamless dispatching. Tailored for logistics providers, this solution facilitates cost-effective and data-centric decision-making aimed at optimizing supply chain performance.',
     image: tmsImg,
-    imageAlt: 'Transportation Management System 3D illustration and automated route dispatching platform',
+    imageAlt: 'Logistics and transportation management software 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
   },
   {
-    id: 'wms',
+    id: 'fleet-management',
     number: '02',
-    title: 'Warehouse Management Systems (WMS)',
+    title: 'Fleet Management & Goods Transportation Tracking Solutions',
     description:
-      'Intelligent warehouse platforms supporting dynamic pallet slotting, barcode and RFID scanning, wave and batch picking, automated cross-docking, and real-time inventory synchronization across multi-facility distribution hubs.',
-    image: wmsImg,
-    imageAlt: 'Warehouse Management System 3D illustration showing smart inventory and automated pick-pack workflows',
-    ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
-  },
-  {
-    id: 'fleet-telematics',
-    number: '03',
-    title: 'Fleet Management Software',
-    description:
-      'Connected vehicle software integrating AIS-140 GPS, CAN-bus engine diagnostics, driver safety scorecards, fuel theft alerts, and predictive maintenance scheduling to extend asset lifecycles and reduce breakdown downtime.',
+      'Enhance fleet performance with our sophisticated fleet management software, which provides real-time vehicle tracking, transportation monitoring, and predictive maintenance capabilities. Our fleet management solutions are designed to improve fuel efficiency, minimize downtime, and bolster driver safety, ensuring smooth logistics operations.',
     image: fleetImg,
-    imageAlt: 'Fleet Management Software 3D illustration with live vehicle GPS telematics and diagnostics',
+    imageAlt: 'Fleet management and goods transportation tracking 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
   },
   {
-    id: 'supply-chain-control',
-    number: '04',
-    title: 'Supply Chain Management',
+    id: 'supply-chain-mgmt',
+    number: '03',
+    title: 'Supply Chain Management Solutions',
     description:
-      'Centralized operational control towers providing unified visibility across multi-tier supplier networks, manufacturing hubs, freight forwarders, and end customers with proactive milestone tracking and delay alerts.',
+      'Increase agility within the supply chain through our advanced supply chain management solutions, which incorporate inventory control, demand forecasting, and supplier collaboration for streamlined operations. Our technological expertise guarantees real-time visibility, optimized workflows, and data-driven decision-making, ultimately maximizing efficiency while lowering costs.',
     image: supplyChainImg,
-    imageAlt: 'Supply Chain Management 3D illustration with multi-modal cargo visibility and milestone alerts',
+    imageAlt: 'Supply chain management solutions 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
   },
   {
-    id: 'shipment-tracking',
+    id: 'warehouse-mgmt',
+    number: '04',
+    title: 'Warehouse Management Solutions',
+    description:
+      'Optimize warehouse operations with our intelligent warehouse management solutions, specifically designed to improve inventory control, maximize storage utilization, and expedite order fulfillment. Our AI-driven system provides real-time stock updates, minimizes errors, and enhances overall operational efficiency.',
+    image: wmsImg,
+    imageAlt: 'Warehouse management solutions 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/contact-us',
+  },
+  {
+    id: 'vehicle-mgmt',
     number: '05',
-    title: 'Shipment Tracking',
+    title: 'Vehicle Management Solutions',
     description:
-      'Consumer and B2B tracking platforms with live interactive maps, dynamic ETA recalculation, geofence entry/exit triggers, and automated notification updates sent via SMS, email, and WhatsApp.',
+      'Increase fleet performance and reduce costs through our advanced vehicle management solutions, which feature real-time diagnostics, predictive maintenance, and AI-driven driver monitoring. This system enhances safety, operational efficiency, and fuel optimization, supporting seamless and cost-effective operations for logistics and transportation providers.',
     image: trackingImg,
-    imageAlt: 'Shipment Tracking 3D illustration with live geofenced map and dynamic ETA monitoring',
+    imageAlt: 'Vehicle management solutions 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
   },
   {
-    id: 'freight-carrier',
+    id: 'smart-inventory-mgmt',
     number: '06',
-    title: 'Freight Management',
+    title: 'Smart Inventory Management Solutions',
     description:
-      'Digital freight marketplaces and contract management platforms featuring instant spot-rate bidding, automated electronic bill of lading (eBOL) generation, carrier performance scoring, and freight audit automation.',
+      'Improve inventory management with our AI-powered smart inventory management solutions, which are designed to achieve optimal stock levels, reduce costs, and enhance accuracy. This inventory management system supports seamless operations across warehouses and supply chains through real-time tracking and automated replenishment processes.',
+    image: inventoryImg,
+    imageAlt: 'Smart inventory management solutions 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/contact-us',
+  },
+  {
+    id: 'compliance-mgmt',
+    number: '07',
+    title: 'Compliance Management Software',
+    description:
+      'Achieve regulatory compliance effortlessly through our AI-driven compliance management software, which automates tracking, documentation, and reporting activities. This solution mitigates risks, streamlines audit processes, and enhances operational efficiency, thereby enabling logistics businesses to maintain compliance while optimizing operations and alleviating administrative burdens.',
+    image: complianceImg,
+    imageAlt: 'Compliance management software 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/contact-us',
+  },
+  {
+    id: 'order-mgmt',
+    number: '08',
+    title: 'Order Management Software',
+    description:
+      'Optimize order processing with our sophisticated order management software, which is designed to streamline workflows, enhance accuracy, and improve fulfillment speed. This AI-powered order management system ensures seamless coordination among inventory, suppliers, and customers, thereby facilitating efficient logistics operations.',
+    image: orderMgmtImg,
+    imageAlt: 'Order management software 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/contact-us',
+  },
+  {
+    id: 'iot-asset-tracking',
+    number: '09',
+    title: 'IoT-Enabled Asset Tracking',
+    description:
+      'Enhance asset visibility and security through our IoT-powered tracking solutions. By utilizing GPS, RFID, and cloud analytics, we enable real-time monitoring, predictive maintenance, and geofencing alerts, ensuring optimal asset utilization and seamless logistics operations.',
+    image: iotAssetImg,
+    imageAlt: 'IoT-enabled asset tracking 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/contact-us',
+  },
+  {
+    id: 'dispatch-delivery-mgmt',
+    number: '10',
+    title: 'Dispatch and Delivery Management Solutions',
+    description:
+      'Improve delivery efficiency with our advanced dispatch and delivery management solutions, which are designed to automate order assignments, optimize routes, and provide real-time tracking. This AI-driven system ensures seamless coordination, minimizes delays, and enhances customer satisfaction through accurate estimated time of arrivals (ETAs) and real-time notifications.',
+    image: dispatchImg,
+    imageAlt: 'Dispatch and delivery management solutions 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/contact-us',
+  },
+  {
+    id: 'freight-mgmt',
+    number: '11',
+    title: 'Freight Management Software',
+    description:
+      'Streamline freight operations with our AI-driven freight management software, which enhances shipment tracking, automates documentation, and improves logistics efficiency. This solution is designed for cost-effective and seamless management, thereby enhancing visibility, reducing delays, and improving overall supply chain performance.',
     image: freightImg,
-    imageAlt: 'Freight Management 3D illustration with spot-rate bidding and automated digital manifest handling',
+    imageAlt: 'Freight management software 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/contact-us',
+  },
+  {
+    id: 'route-optimization',
+    number: '12',
+    title: 'Logistics Route Optimization',
+    description:
+      'Enhance delivery efficiency with our AI-powered logistics route optimization software, which aims to reduce costs and travel time. This solution enables faster, fuel-efficient, and data-driven route planning, ensuring seamless logistics operations and improved supply chain performance.',
+    image: routeOptImg,
+    imageAlt: 'Logistics route optimization 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/contact-us',
+  },
+  {
+    id: 'predictive-analytics',
+    number: '13',
+    title: 'Predictive Analytics Tools',
+    description:
+      'Leverage AI-driven predictive analytics to enhance logistics efficiency and decision-making. Our solutions provide real-time insights, demand forecasting, and risk assessment, ensuring smarter resource allocation, minimized disruptions, and cost-effective operations within seamless supply chain management.',
+    image: analyticsImg,
+    imageAlt: 'Predictive analytics tools 3D illustration',
     ctaLabel: 'Know More',
     ctaHref: '/contact-us',
   },
 ];
 
 /**
- * SECTION 06: How AI Is Transforming Logistics
- * Practical machine learning use cases detailing Problem, AI Approach, Integrations, and Benefit.
+ * SECTION 06: Bring Intelligence into Every Logistics Decision
  */
 export interface LogisticsAIUseCase {
   id: string;
@@ -313,184 +447,195 @@ export interface LogisticsAIUseCase {
 
 export const LOGISTICS_AI_USE_CASES: LogisticsAIUseCase[] = [
   {
-    id: 'ai-route-opt',
+    id: 'ai-route-optimization',
     number: '01',
-    title: 'AI-Powered Dynamic Route Optimization',
+    title: 'AI Route Optimization',
     problem:
-      'Static routing ignores real-time traffic jams, unexpected road closures, weather fluctuations, urban truck-entry time bans, and loading dock bottlenecks.',
+      'Static route planning overlooks live traffic, changing delivery windows, and vehicle load limits.',
     aiApproach:
-      'Machine learning graph optimization algorithms evaluate millions of permutation routes in seconds, factoring in historical speeds, vehicle axle weights, and delivery time-windows.',
+      'Analyze traffic, delivery locations, vehicle capacity, and route restrictions to help plan efficient transportation routes and reduce unnecessary travel.',
     integrations:
-      'Google Maps Platform / HERE Routing APIs, live telematics GPS streams, and traffic feeds.',
+      'Google Maps Platform, HERE Technologies, and live fleet GPS telemetry streams.',
     benefit:
-      'Up to 18% reduction in total transit mileage, 20% lower fuel consumption, and higher on-time deliveries.',
+      'More efficient transportation routes, lower fuel spend, and reduced unnecessary travel.',
   },
   {
-    id: 'demand-forecasting',
+    id: 'predictive-demand-forecasting',
     number: '02',
-    title: 'Predictive Demand & Inventory Forecasting',
+    title: 'Predictive Demand Forecasting',
     problem:
-      'Spreadsheet-based forecasts fail to anticipate regional sales spikes, seasonal variations, and supplier lead-time fluctuations.',
+      'Manual forecasting struggles to account for seasonal swings and shifting customer order patterns.',
     aiApproach:
-      'Time-series forecasting models (deep neural networks and gradient boosting) evaluate past order velocity, localized events, seasonality, and promotional calendars.',
+      'Analyze historical orders, seasonal trends, and market patterns to improve demand planning and inventory allocation.',
     integrations:
-      'ERP historical transaction logs, e-commerce sales feeds, and external market signals.',
+      'ERP order histories, warehouse stock ledgers, and e-commerce demand channels.',
     benefit:
-      '30–45% increase in forecast accuracy, reducing stockouts while preventing capital lockup in dead inventory.',
+      'Improved demand planning accuracy and balanced inventory allocation across facilities.',
   },
   {
-    id: 'predictive-maintenance',
+    id: 'predictive-fleet-maintenance',
     number: '03',
-    title: 'Predictive Fleet Maintenance & Asset Health',
+    title: 'Predictive Fleet Maintenance',
     problem:
-      'Unplanned vehicle breakdowns on long-haul highway routes cause severe delivery SLA penalties, driver downtime, and expensive emergency repairs.',
+      'Unexpected vehicle breakdowns disrupt delivery schedules and increase emergency repair expenses.',
     aiApproach:
-      'IoT sensor telemetry anomaly detection models monitor engine temperature, battery voltage, brake wear, and tire pressure in real time.',
+      'Use vehicle performance data and maintenance history to identify potential equipment issues and support proactive maintenance planning.',
     integrations:
-      'CAN-bus telemetry, OBD-II diagnostic ports, and workshop maintenance management databases.',
+      'AIS-140, OBD-II, CAN-bus telematics, and fleet maintenance schedules.',
     benefit:
-      'Up to 30% reduction in roadside vehicle breakdowns and 15% extended lifespan of fleet assets.',
+      'Proactive maintenance planning, higher fleet availability, and fewer unplanned delays.',
   },
   {
-    id: 'shipment-eta',
+    id: 'intelligent-shipment-monitoring',
     number: '04',
-    title: 'Intelligent Shipment Monitoring & ETA Prediction',
+    title: 'Intelligent Shipment Monitoring',
     problem:
-      'Static distance-over-speed calculations produce inaccurate arrival estimates, leaving warehouse docks unready and customers frustrated.',
+      'Exceptions and transit delays often go unnoticed until customers report missed deliveries.',
     aiApproach:
-      'Predictive regression algorithms calculate dynamic ETAs by modeling driver rest habits, toll booth queues, border check wait times, and weather patterns.',
+      'Analyze shipment activity and tracking information to identify potential delays, detect unusual movement patterns, and improve delivery coordination.',
     integrations:
-      'Active GPS streams, national toll transponder (FASTag) events, and port gate APIs.',
+      'Carrier tracking APIs, GPS/RFID feeds, and automated dispatch alert channels.',
     benefit:
-      '95%+ accurate delivery arrival windows, minimizing truck turnaround time at warehouse loading bays.',
+      'Early anomaly detection and faster coordination when transit disruptions occur.',
   },
   {
     id: 'warehouse-intelligence',
     number: '05',
-    title: 'Warehouse Intelligence & Automated Slotting',
+    title: 'Warehouse Intelligence',
     problem:
-      'Suboptimal inventory slotting forces warehouse pickers to walk excessive distances, creating severe fulfillment bottlenecks during peak volume periods.',
+      'Suboptimal slotting and static picking paths slow down warehouse throughput and fulfillment.',
     aiApproach:
-      'Unsupervised clustering algorithms dynamically rearrange SKU placement based on product affinity, seasonal velocity, and ergonomic bin heights.',
+      'Use operational data to improve inventory placement, picking strategies, resource allocation, and warehouse productivity.',
     integrations:
-      'WMS pick-pack transaction history, SKU physical dimensions, and Automated Guided Vehicle (AGV) telemetry.',
+      'WMS platforms, barcode/RFID scanners, and order fulfillment systems.',
     benefit:
-      'Up to 28% increase in order picking speed and reduced worker fatigue across distribution centers.',
+      'Smarter inventory placement, faster picking workflows, and higher warehouse productivity.',
   },
   {
-    id: 'anomaly-analytics',
+    id: 'ai-logistics-analytics',
     number: '06',
-    title: 'AI-Powered Freight Audit & Fraud Detection',
+    title: 'AI-Powered Logistics Analytics',
     problem:
-      'Manual freight invoice audits overlook subtle carrier billing discrepancies, duplicate accessorial charges, and fuel theft.',
+      'Fragmented operational logs make it difficult to spot bottlenecks across transportation and fulfillment.',
     aiApproach:
-      'Automated OCR document parsing paired with anomaly detection algorithms cross-references GPS routes, fuel receipt logs, and contract rate matrices.',
+      'Convert transportation, inventory, and fulfillment data into actionable insights through predictive dashboards and operational reporting.',
     integrations:
-      'Telematics fuel sensors, carrier electronic invoices, and ERP accounts payable modules.',
+      'TMS, WMS, ERP, and carrier billing data pipelines.',
     benefit:
-      'Elimination of up to 90% of freight billing disputes and prevention of fuel pilferage.',
+      'Actionable operational visibility through predictive dashboards and clear reporting.',
   },
 ];
 
 /**
- * SECTION 07: Software Solutions for Different Logistics Business Models
- * Reusing DomainSpecificSolutions component.
+ * SECTION 07: Technology Designed Around Your Logistics Business
  */
 export const LOGISTICS_BUSINESS_DOMAINS: DomainSolutionItem[] = [
   {
-    id: '3pl-providers',
+    id: '3pl-4pl-providers',
     name: '3PL & 4PL Logistics Providers',
-    badge: 'Multi-Tenant Architecture',
-    solutionTitle: 'Multi-Tenant Portals, Automated Billing & Client Ledgers',
+    badge: '3PL / 4PL PLATFORMS',
+    solutionTitle: 'Multi-Tenant Portals, Automated Billing & Client Management',
     challenge:
-      'Third-party logistics providers juggle hundreds of customer accounts, disparate billing agreements, custom SLAs, and multi-warehouse inventories on disconnected spreadsheets.',
+      'Third-party logistics providers manage multiple customer accounts, warehouse locations, service-level agreements, and complex billing arrangements across different operations.',
     engineering:
-      'Webkorps engineers multi-tenant logistics platforms with granular tenant isolation, automated activity-based billing engines, customer self-service tracking portals, and unified inventory reporting.',
+      'We develop centralized logistics platforms with customer-specific access, automated billing workflows, inventory visibility, and self-service tracking portals.',
     bulletPoints: [
-      '40% faster monthly client billing cycle with zero manual calculations.',
-      'Unified multi-client inventory visibility across all regional hubs.',
-      'Self-service customer portals reducing inbound support inquiries by 60%.',
+      'Multi-client account and user management.',
+      'Customer-specific pricing and billing rules.',
+      'Centralized inventory and shipment visibility.',
+      'Automated operational reporting.',
+      'Customer portals and tracking dashboards.',
     ],
   },
   {
     id: 'freight-forwarders',
-    name: 'Freight Forwarders & Brokers',
-    badge: 'Multimodal EDI & Spot Engine',
-    solutionTitle: 'Spot Freight Engines, Digital Manifests & Carrier Audits',
+    name: 'Freight Forwarders & Logistics Brokers',
+    badge: 'FREIGHT BROKERAGE',
+    solutionTitle: 'Connected Freight Operations & Carrier Coordination',
     challenge:
-      'Managing multimodal ocean, air, and highway shipments involves tedious rate negotiations, manual customs document collation, and opaque multi-carrier handoffs.',
+      'Freight forwarders coordinate shipments across carriers, transportation modes, customs processes, and international delivery networks. Managing these activities through disconnected systems can create delays and documentation challenges.',
     engineering:
-      'We build digital freight brokerage platforms with instant spot-rate quoting engines, automated Bill of Lading (eBOL) processing, carrier compliance scoring, and customs document digital filing.',
+      'We build freight management platforms that simplify shipment coordination, carrier communication, and operational documentation.',
     bulletPoints: [
-      'Sub-second spot freight quote generation across carrier networks.',
-      'Automated OCR document processing eliminating paper manifest errors.',
-      'End-to-end container milestone visibility from port origin to destination.',
+      'Shipment booking and freight management.',
+      'Carrier rate comparison and selection.',
+      'Digital shipping documentation.',
+      'Customs and compliance workflow integrations.',
+      'Freight tracking and billing management.',
     ],
   },
   {
     id: 'fleet-operators',
     name: 'Transportation & Fleet Operators',
-    badge: 'AIS-140 & Telematics Sync',
-    solutionTitle: 'Telematics Control Towers, Driver Apps & Fuel Audits',
+    badge: 'FLEET OPERATIONS',
+    solutionTitle: 'Smarter Fleet Management & Vehicle Visibility',
     challenge:
-      'Commercial fleet owners struggle with high fuel expenses, unauthorized vehicle detours, unverified driver hours, and strict government telematics mandates (e.g. AIS-140).',
+      'Fleet operators need to manage vehicle availability, driver performance, fuel consumption, maintenance, and delivery schedules while controlling operational costs.',
     engineering:
-      'Webkorps creates telematics-connected fleet management systems with live geofencing, driver safety scorecards, automated trip fuel reconciliation, and scheduled preventative maintenance workflows.',
+      'We develop connected fleet management platforms that help businesses monitor vehicles and coordinate transportation activities.',
     bulletPoints: [
-      '14% verifiable reduction in fleet fuel consumption through speed and idle controls.',
-      '100% regulatory compliance with government-mandated vehicle tracking standards.',
-      'Automated driver trip expense and fuel card settlement workflows.',
+      'GPS-based vehicle tracking.',
+      'Driver and trip management.',
+      'Fuel and vehicle performance monitoring.',
+      'Maintenance scheduling and alerts.',
+      'Fleet analytics and operational dashboards.',
     ],
   },
   {
     id: 'warehousing-fulfillment',
     name: 'Warehousing & Fulfillment Centers',
-    badge: 'Smart Slotting & WMS',
-    solutionTitle: 'Barcode / RFID WMS, Wave Picking & Yard Management',
+    badge: 'WAREHOUSE & WMS',
+    solutionTitle: 'Connected Warehouse Operations & Inventory Control',
     challenge:
-      'Distribution centers face labor shortages, slow wave-picking throughput, inventory count discrepancies, and bottlenecked loading docks during peak fulfillment seasons.',
+      'High-volume warehouses manage incoming shipments, stock movement, order picking, packing, and dispatch across multiple storage locations.',
     engineering:
-      'We build cloud-native WMS solutions with barcode and RFID mobile integration, dynamic SKU slotting, automated cross-dock scheduling, and direct ERP inventory synchronization.',
+      'We build warehouse management solutions that improve inventory accuracy and coordinate warehouse workflows.',
     bulletPoints: [
-      '99.8% order picking accuracy with digital barcode validation.',
-      '3x faster inventory receiving and put-away turnaround time.',
-      'Real-time dock appointment scheduling eliminating truck yard congestion.',
+      'Real-time inventory management.',
+      'Barcode and RFID integrations.',
+      'Picking, packing, and dispatch workflows.',
+      'Multi-warehouse stock synchronization.',
+      'Warehouse performance reporting.',
     ],
   },
   {
-    id: 'ecommerce-retail',
-    name: 'E-commerce & Retail Logistics',
-    badge: 'Multi-Carrier Shipping Engine',
-    solutionTitle: 'Distributed Order Routing & Last-Mile Delivery Sync',
+    id: 'ecommerce-retail-logistics',
+    name: 'E-Commerce & Retail Logistics',
+    badge: 'RETAIL & D2C',
+    solutionTitle: 'Faster Order Fulfillment & Last-Mile Coordination',
     challenge:
-      'Retail brands face demanding customer expectations for rapid delivery, cart abandonment driven by slow shipping estimates, and costly reverse logistics for product returns.',
+      'Retailers and e-commerce businesses must coordinate high order volumes, inventory availability, shipping partners, returns, and customer delivery expectations.',
     engineering:
-      'Webkorps builds distributed order routing engines that auto-select the lowest-cost, fastest carrier for each zip code, complete with branded tracking pages and automated return initiation.',
+      'We develop integrated logistics platforms that connect e-commerce systems with fulfillment and delivery operations.',
     bulletPoints: [
-      '25% reduction in last-mile courier shipping expenses.',
-      'Branded real-time tracking pages driving customer re-engagement.',
-      'Frictionless automated return initiation and reverse-pickup coordination.',
+      'E-commerce and marketplace integrations.',
+      'Order and inventory synchronization.',
+      'Shipment tracking and delivery notifications.',
+      'Returns and reverse logistics management.',
+      'Last-mile delivery coordination.',
     ],
   },
   {
     id: 'manufacturing-distribution',
     name: 'Manufacturing & Distribution',
-    badge: 'Just-in-Time Yard Management',
-    solutionTitle: 'Inbound Supplier Portals, Gate Passes & ERP Sync',
+    badge: 'MANUFACTURING LOGISTICS',
+    solutionTitle: 'Connected Material Movement & Distribution Operations',
     challenge:
-      'Assembly plant lines risk costly shutdowns when raw material freight is delayed, while uncoordinated plant truck arrivals generate thousands of dollars in detention fees.',
+      'Manufacturers and distributors coordinate raw materials, finished goods, warehouse inventory, transportation, and delivery schedules across multiple facilities.',
     engineering:
-      'We develop vendor portal platforms with advance shipping notice (ASN) validation, digital gate passes, automated yard management, and bidirectional SAP/Oracle ERP integration.',
+      'We develop systems that connect manufacturing, inventory, and distribution workflows for better operational coordination.',
     bulletPoints: [
-      '45% reduction in plant truck detention charges and gate queue delays.',
-      'Zero production line halts due to synchronized inbound freight schedules.',
-      'Automated vendor compliance scorecards tracking on-time delivery adherence.',
+      'Inbound and outbound logistics management.',
+      'Supplier and purchase order integrations.',
+      'Inventory and warehouse synchronization.',
+      'Distribution planning and tracking.',
+      'ERP and production system integrations.',
     ],
   },
 ];
 
 /**
- * SECTION 08: Connected Logistics Technology & Integrations
+ * SECTION 08: Bring Every Logistics System Together
  */
 export interface LogisticsIntegrationCategory {
   id: string;
@@ -502,199 +647,310 @@ export interface LogisticsIntegrationCategory {
 export const LOGISTICS_INTEGRATIONS: LogisticsIntegrationCategory[] = [
   {
     id: 'erp-systems',
-    category: 'Enterprise ERP & Finance',
-    description: 'Bi-directional synchronization of purchase orders, item masters, invoices, and accounting entries.',
-    systems: ['SAP S/4HANA', 'Oracle NetSuite', 'Microsoft Dynamics 365', 'Tally Prime'],
+    category: 'ERP Systems',
+    description:
+      'Synchronize orders, item masters, inventory ledgers, and financial workflows across enterprise ERP platforms.',
+    systems: ['SAP', 'Oracle', 'NetSuite', 'Microsoft Dynamics'],
   },
   {
-    id: 'telematics-iot',
-    category: 'GPS, Telematics & IoT Hardware',
-    description: 'Direct ingestion of real-time sensor streams, diagnostic codes, and location telemetry.',
-    systems: ['AIS-140 GPS Devices', 'OBD-II & CAN-Bus', 'Teltonika', 'BLE Temperature Beacons'],
+    id: 'crm-platforms',
+    category: 'CRM Platforms',
+    description:
+      'Connect customer accounts, service tickets, and shipment status updates with leading CRM systems.',
+    systems: ['Salesforce', 'HubSpot'],
   },
   {
-    id: 'carrier-apis',
-    category: 'Carrier & Multi-Modal Networks',
-    description: 'Automated booking, label generation, manifest exchange, and milestone tracking.',
-    systems: ['FedEx', 'DHL Express', 'BlueDart', 'Delhivery', 'Maersk / Ocean APIs'],
+    id: 'tms-wms-platforms',
+    category: 'TMS & WMS Platforms',
+    description:
+      'Integrate transportation and warehouse management platforms for unified dispatch and fulfillment visibility.',
+    systems: ['Manhattan Associates', 'Infor', 'Compatible TMS & WMS Systems'],
   },
   {
-    id: 'ecommerce-channels',
-    category: 'E-Commerce & Marketplaces',
-    description: 'Instant order import, inventory allocation, and fulfillment status updates.',
-    systems: ['Shopify Plus', 'Magento Commerce', 'WooCommerce', 'Amazon SP-API'],
+    id: 'gps-telematics',
+    category: 'GPS & Telematics',
+    description:
+      'Ingest real-time vehicle location, diagnostics, and driver behavior telemetry directly from fleet hardware.',
+    systems: ['AIS-140', 'OBD-II', 'CAN bus', 'GPS Tracking Devices'],
+  },
+  {
+    id: 'iot-devices',
+    category: 'IoT Devices',
+    description:
+      'Monitor warehouse assets, cold-chain conditions, and equipment status through connected IoT sensors.',
+    systems: ['RFID Scanners', 'Temperature Sensors', 'Vehicle Tracking Devices', 'Connected Warehouse Equipment'],
   },
   {
     id: 'maps-routing',
-    category: 'Maps, Geocoding & Routing',
-    description: 'High-precision routing engines, reverse geocoding, and traffic matrix lookups.',
-    systems: ['Google Maps Platform', 'Mapbox', 'HERE Technologies', 'OpenStreetMap'],
+    category: 'Maps & Routing',
+    description:
+      'Power route planning, geocoding, ETA calculation, and fleet navigation with enterprise mapping APIs.',
+    systems: ['Google Maps Platform', 'HERE Technologies'],
   },
   {
-    id: 'edi-standards',
-    category: 'EDI & Supply Chain Protocols',
-    description: 'Enterprise message translation and automated compliance with global freight protocols.',
-    systems: ['EDI 204 (Load Tender)', 'EDI 214 (Status Msg)', 'EDI 856 (Ship Notice)', 'REST & MQTT'],
+    id: 'ecommerce-platforms',
+    category: 'E-Commerce Platforms',
+    description:
+      'Sync online store orders, inventory availability, and fulfillment milestones automatically.',
+    systems: ['Shopify', 'Magento / Adobe Commerce', 'WooCommerce'],
+  },
+  {
+    id: 'carrier-shipping-apis',
+    category: 'Carrier & Shipping APIs',
+    description:
+      'Automate label generation, carrier booking, manifest exchange, and live shipment tracking.',
+    systems: ['FedEx', 'DHL', 'Blue Dart', 'Supported Carrier Integrations'],
   },
 ];
 
 /**
- * SECTION 11: Business Outcomes
- * Reusing ServiceOutcomes component.
+ * SECTION 09: Engineering Better Outcomes for Logistics Businesses
+ */
+export const LOGISTICS_PARTNER_CAPABILITIES: PartnerCapabilityRow[] = [
+  {
+    number: '01',
+    title: 'Custom Development',
+    description:
+      'We develop logistics applications around your business workflows, transportation models, carrier agreements, and operational requirements.',
+    highlight: 'Workflows, Carrier Agreements & Models',
+  },
+  {
+    number: '02',
+    title: 'Scalable Architecture',
+    description:
+      'Build cloud-ready systems designed to handle growing shipment volumes, connected devices, multiple facilities, and increasing transaction activity.',
+    highlight: 'Cloud-Ready Multi-Facility Scale',
+  },
+  {
+    number: '03',
+    title: 'Seamless Integration',
+    description:
+      'Connect logistics applications with ERP, CRM, TMS, WMS, GPS, telematics, and third-party carrier systems through reliable integration architecture.',
+    highlight: 'ERP, CRM, TMS, WMS & Carrier APIs',
+  },
+  {
+    number: '04',
+    title: 'Security-Focused Engineering',
+    description:
+      'Protect business information through role-based access, authentication, encryption, secure API design, and activity monitoring.',
+    highlight: 'RBAC, Encryption & Audit Monitoring',
+  },
+  {
+    number: '05',
+    title: 'Ongoing Support & Optimization',
+    description:
+      'Maintain and improve your logistics platforms through technical support, performance monitoring, integration maintenance, and continuous enhancements.',
+    highlight: 'Continuous Monitoring & Enhancements',
+  },
+];
+
+/**
+ * SECTION 10: From Business Requirements to Successful Deployment
+ */
+export const LOGISTICS_PROCESS_STEPS: DeliveryProcessStep[] = [
+  {
+    ...PROVEN_DELIVERY_STEPS[0],
+    id: 'log-discovery-strategy',
+    stepNumber: 1,
+    title: '01. Discovery and Strategy',
+    description:
+      'We assess logistics requirements, analyze prevailing trends, and devise customized software strategies that align with your organizational objectives.',
+  },
+  {
+    ...PROVEN_DELIVERY_STEPS[1],
+    id: 'log-design-prototyping',
+    stepNumber: 2,
+    title: '02. Design and Prototyping',
+    description:
+      'Our team of experts designs intuitive and user-friendly interfaces, ensuring streamlined navigation and an enriched user experience in logistics management.',
+  },
+  {
+    ...PROVEN_DELIVERY_STEPS[2],
+    id: 'log-development-integration',
+    stepNumber: 3,
+    title: '03. Development and Integration',
+    description:
+      'Employing advanced technologies, we develop scalable, cloud-based logistics solutions featuring real-time tracking, automated workflows, and AI-driven optimizations.',
+  },
+  {
+    ...PROVEN_DELIVERY_STEPS[3],
+    id: 'log-testing-qa',
+    stepNumber: 4,
+    title: '04. Testing and Quality Assurance',
+    description:
+      'We conduct comprehensive performance, security, and usability testing to ensure the delivery of an impeccable logistics management system that enhances operational efficiency.',
+  },
+  {
+    ...PROVEN_DELIVERY_STEPS[4],
+    id: 'log-deployment-launch',
+    stepNumber: 5,
+    title: '05. Deployment and Launch',
+    description:
+      'We facilitate the seamless integration of logistics software, enabling smooth adoption within existing supply chain frameworks to ensure uninterrupted operations.',
+  },
+  {
+    ...PROVEN_DELIVERY_STEPS[5],
+    id: 'log-ongoing-support',
+    stepNumber: 6,
+    title: '06. Ongoing Support and Maintenance',
+    description:
+      'We provide 24/7 assistance, alongside regular updates and enhancements, to maintain the optimization, security, and readiness of your logistics software within the industry.',
+  },
+];
+
+/**
+ * SECTION 11: Turn Operational Complexity into Business Efficiency
  */
 export const LOGISTICS_OUTCOMES: OutcomeItem[] = [
   {
-    id: 'faster-deliveries',
+    id: 'faster-deliveries-ontime',
     number: '01',
-    title: 'Faster Deliveries & On-Time Performance',
+    title: '01. Faster Deliveries & Improved On-Time Performance',
     description:
-      'Algorithmic load dispatching and dynamic re-routing around congestion help logistics operators meet stringent delivery SLAs and build customer trust.',
-    image: LOGISTICS_DEMO_PLACEHOLDER,
-    imageAlt: 'Faster deliveries and on-time performance 3D illustration',
+      'Optimize delivery planning, coordinate dispatch operations, and use real-time tracking to improve delivery visibility and support service-level commitments.',
+    image: automateImg,
+    imageAlt: 'Faster deliveries and improved on-time performance 3D illustration',
   },
   {
-    id: 'cost-control',
+    id: 'cost-control-fleet-utilization',
     number: '02',
-    title: 'Better Cost Control & Fuel Efficiency',
+    title: '02. Better Cost Control & Fleet Utilization',
     description:
-      'Eliminate empty return miles, maximize vehicle volume utilization, and stop fuel theft with real-time telematics and automated freight billing audits.',
-    image: LOGISTICS_DEMO_PLACEHOLDER,
-    imageAlt: 'Better cost control and fuel efficiency 3D illustration',
+      'Monitor vehicle performance, plan efficient routes, improve load utilization, and identify opportunities to reduce avoidable transportation expenses.',
+    image: scaleLimitsImg,
+    imageAlt: 'Better cost control and fleet utilization 3D illustration',
   },
   {
-    id: 'operational-visibility',
+    id: 'end-to-end-visibility',
     number: '03',
-    title: 'End-to-End Operational Visibility',
+    title: '03. End-to-End Operational Visibility',
     description:
-      'Empower dispatchers, warehouse managers, and clients with live map tracking, predictive ETAs, and instant geofence arrival alerts.',
-    image: LOGISTICS_DEMO_PLACEHOLDER,
+      'Give dispatchers, warehouse managers, logistics partners, and customers access to relevant shipment, inventory, and delivery information.',
+    image: seamlessExpImg,
     imageAlt: 'End-to-end operational visibility 3D illustration',
   },
   {
-    id: 'smarter-decisions',
+    id: 'data-driven-decisions',
     number: '04',
-    title: 'Data-Driven Business Decisions',
+    title: '04. Data-Driven Business Decisions',
     description:
-      'Replace guesswork with real-time control tower dashboards, carrier performance metrics, and predictive demand analytics.',
-    image: LOGISTICS_DEMO_PLACEHOLDER,
-    imageAlt: 'Smarter logistics decisions with data analytics 3D illustration',
+      'Use centralized dashboards, operational reports, and predictive analytics to identify inefficiencies and make informed logistics decisions.',
+    image: smarterDecisionsImg,
+    imageAlt: 'Data-driven logistics business decisions 3D illustration',
   },
 ];
 
-/**
- * SECTION 04 / 09 helper: Logistics Software Capabilities (for SoftwareForEveryBusiness card grid)
- */
 export const LOGISTICS_SOLUTIONS_FOR_BUSINESS: SolutionCardItem[] = [
   {
-    id: 'dispatch-automation',
+    id: 'sol-tms',
     number: '01',
-    title: 'Automated Dispatch Engines',
-    description: 'Assign shipments to available fleet assets and carriers automatically using distance, capacity, and cost rules.',
+    title: 'Transportation Management Systems',
+    description: 'Centralized load consolidation, dynamic dispatch, carrier rate benchmarking, and transit billing.',
   },
   {
-    id: 'warehouse-slotting',
+    id: 'sol-wms',
     number: '02',
-    title: 'Smart Warehouse Operations',
-    description: 'Accelerate order picking and put-away with barcode scanning, wave-picking workflows, and cross-docking.',
+    title: 'Warehouse Management Systems',
+    description: 'Barcode/RFID automated pick-pack-ship operations, dock scheduling, and multi-site balancing.',
   },
   {
-    id: 'cold-chain-tracking',
+    id: 'sol-fleet',
     number: '03',
-    title: 'Cold-Chain & Sensor Telemetry',
-    description: 'Monitor temperature, humidity, and shock conditions in real time for perishable food and pharma shipments.',
+    title: 'Fleet & Telematics Platforms',
+    description: 'Continuous GPS telemetry, fuel monitoring, driver safety scoring, and predictive servicing alerts.',
   },
   {
-    id: 'customer-tracking-portal',
+    id: 'sol-lastmile',
     number: '04',
-    title: 'Customer Self-Service Portals',
-    description: 'Provide shippers and recipients with self-service tracking, document downloads, and instant milestone alerts.',
+    title: 'Last-Mile Delivery Portals',
+    description: 'Dynamic route sequencing, contactless ePOD, live customer tracking links, and instant proof capture.',
   },
   {
-    id: 'freight-billing-audit',
+    id: 'sol-supplychain',
     number: '05',
-    title: 'Freight Invoicing & Audit',
-    description: 'Automate invoice matching against signed ePODs, contracted tariff tables, and verified transit mileage.',
+    title: 'Supply Chain Control Towers',
+    description: 'Unified cross-network operational visibility across suppliers, freight carriers, and regional hubs.',
   },
   {
-    id: 'multi-carrier-integration',
+    id: 'sol-freight',
     number: '06',
-    title: 'Carrier & 3PL Integrations',
-    description: 'Connect with regional and global carriers through standardized APIs and EDI for unified booking and tracking.',
+    title: 'Freight Audit & Compliance Suites',
+    description: 'Automated freight invoicing, custom rate rule checks, e-way bills, and automated EDI 204/214 sync.',
   },
 ];
 
 /**
- * SECTION 14: Logistics FAQs
+ * SECTION 14: Everything You Need to Know About Logistics Software
  */
 export const LOGISTICS_FAQS: FAQItemData[] = [
   {
-    id: 'faq-1',
-    question: 'What is logistics management software and why do businesses need custom development?',
+    id: 'log-faq-1',
+    question: 'What is logistics management software, and why do businesses need custom development?',
     answer:
-      'Logistics management software coordinates the digital and physical flow of goods, vehicles, and information across supply chains—including dispatch, warehouse operations, freight planning, and delivery verification. Off-the-shelf software often forces businesses to compromise their unique operational workflows, carrier contracts, and custom ERP setups. Custom logistics software is engineered specifically around your operating rules, integrates seamlessly with legacy infrastructure, and eliminates costly recurring per-vehicle SaaS licensing fees.',
+      'Logistics management software helps businesses coordinate transportation, warehousing, inventory, shipments, and delivery operations. Custom development is useful when standard platforms cannot fully support your operational workflows, business rules, system integrations, or reporting requirements.',
     isApproved: true,
   },
   {
-    id: 'faq-2',
+    id: 'log-faq-2',
     question: 'What types of logistics software can Webkorps develop?',
     answer:
-      'Webkorps engineers end-to-end logistics solutions, including Transportation Management Systems (TMS), Warehouse Management Systems (WMS), Fleet Telematics and Driver Management, Real-Time Shipment Tracking Portals, Digital Freight Brokerage Engines, Last-Mile Delivery Apps with digital ePOD, Cold-Chain Temperature Monitoring Systems, and Centralized Supply Chain Control Towers.',
+      'We develop custom Transportation Management Systems (TMS), Warehouse Management Systems (WMS), fleet management applications, shipment tracking portals, freight management platforms, last-mile delivery applications, and supply chain visibility solutions.',
     isApproved: true,
   },
   {
-    id: 'faq-3',
-    question: 'Can you build a custom Transportation Management System (TMS)?',
+    id: 'log-faq-3',
+    question: 'Can you build a custom Transportation Management System?',
     answer:
-      'Yes. We build custom TMS solutions featuring automated load consolidation, multi-carrier rate comparison, algorithmic route planning, electronic load tendering (EDI 204), real-time driver dispatching, and automated freight invoice audits. The system can be configured for private fleet operators, 3PL providers, or freight brokers.',
+      'Yes. We can develop custom TMS platforms with route planning, load management, carrier coordination, freight rate management, dispatch workflows, shipment tracking, and transportation reporting based on your business requirements.',
     isApproved: true,
   },
   {
-    id: 'faq-4',
-    question: 'How does your logistics software provide real-time shipment tracking?',
+    id: 'log-faq-4',
+    question: 'How does logistics software provide real-time shipment tracking?',
     answer:
-      'We integrate data directly from vehicle AIS-140 GPS trackers, OBD-II telemetry, mobile driver apps, and toll transponders (such as FASTag). Our platform processes high-velocity telemetry streams through real-time message brokers like Apache Kafka, calculates dynamic ETAs based on live traffic, and triggers automated geofencing milestone alerts to dispatchers and end customers.',
+      'Logistics platforms can collect location information from GPS devices, mobile applications, telematics systems, and supported tracking APIs. This data can be used to display shipment locations, estimate arrival times, monitor delivery milestones, and generate automated notifications.',
     isApproved: true,
   },
   {
-    id: 'faq-5',
+    id: 'log-faq-5',
     question: 'How can artificial intelligence improve logistics operations?',
     answer:
-      'AI delivers practical business advantages across logistics by optimizing multi-stop routes around live traffic and axle restrictions, forecasting seasonal demand spikes to optimize warehouse stock levels, detecting vehicle mechanical anomalies before breakdowns occur, and automating invoice audits by matching OCR-parsed delivery slips with contracted rates.',
+      'AI can support route optimization, demand forecasting, predictive maintenance, warehouse planning, and shipment monitoring. These capabilities help logistics teams identify patterns, anticipate operational challenges, and make better-informed decisions.',
     isApproved: true,
   },
   {
-    id: 'faq-6',
-    question: 'Can you integrate custom logistics software with our existing ERP and WMS?',
+    id: 'log-faq-6',
+    question: 'Can custom logistics software integrate with existing ERP and WMS platforms?',
     answer:
-      'Yes. We have deep experience integrating with enterprise ERPs (SAP S/4HANA, Oracle NetSuite, Microsoft Dynamics), standalone warehouse systems (Manhattan Associates, Infor), accounting platforms, and standardized supply chain EDI protocols (EDI 204, 214, 856). All integrations are built with bidirectional validation and automated error retry queues.',
+      'Yes. We can integrate logistics applications with compatible enterprise systems such as SAP, Oracle NetSuite, Microsoft Dynamics, Manhattan Associates, and Infor through APIs, middleware, and supported EDI workflows.',
     isApproved: true,
   },
   {
-    id: 'faq-7',
-    question: 'Can you build mobile apps for drivers and delivery teams?',
+    id: 'log-faq-7',
+    question: 'Can you develop mobile applications for drivers and delivery teams?',
     answer:
-      'Yes. We develop cross-platform (Flutter, React Native) and native (iOS, Android) mobile apps for drivers, warehouse workers, and delivery agents. Features include offline-first capability for remote highway areas, turn-by-turn route navigation, electronic Proof of Delivery (ePOD) with barcode scanning, OTP verification, photo capture, and digital signatures.',
+      'Yes. We develop mobile applications for drivers, warehouse employees, and delivery agents. Depending on project requirements, features can include GPS navigation, offline data access, barcode scanning, delivery confirmation, photo capture, OTP verification, and digital signatures.',
     isApproved: true,
   },
   {
-    id: 'faq-8',
-    question: 'Can you modernize an existing legacy logistics platform?',
+    id: 'log-faq-8',
+    question: 'Can you modernize an existing logistics platform?',
     answer:
-      'Yes. We regularly modernize legacy green-screen or monolithic logistics systems. Using an incremental strangler-fig pattern, we can decouple legacy databases, build modern microservices, and deploy intuitive web and mobile interfaces without disrupting your ongoing day-to-day fleet dispatches or warehouse operations.',
+      'Yes. We can help modernize legacy logistics applications through architecture improvements, API development, system integrations, cloud migration, and modern web or mobile interfaces. Migration can be planned incrementally to reduce disruption to ongoing operations.',
     isApproved: true,
   },
   {
-    id: 'faq-9',
-    question: 'How do you ensure data security and compliance for logistics telemetry?',
+    id: 'log-faq-9',
+    question: 'How do you approach security for logistics software?',
     answer:
-      'We follow stringent enterprise security practices, including TLS 1.3 encryption for telemetry in transit, AES-256 for data at rest, role-based access control (RBAC), multi-factor authentication, and compliance with SOC 2, ISO 27001, and Indian AIS-140 server security guidelines. We also ensure audit logging for every dispatch and rate modification.',
+      "We implement security measures based on the application's requirements, including encryption, role-based access control, secure authentication, API protection, audit logging, and infrastructure monitoring. Applicable compliance requirements are assessed according to the operating environment and project scope.",
     isApproved: true,
   },
   {
-    id: 'faq-10',
+    id: 'log-faq-10',
     question: 'How long does it take to develop custom logistics software?',
     answer:
-      'Timelines vary based on scope. An initial Minimum Viable Product (MVP)—such as a real-time tracking portal or custom dispatch mobile app—can typically be designed, built, and launched in 8 to 12 weeks. Comprehensive enterprise platforms like a full TMS or multi-facility WMS typically range from 4 to 6 months using agile, sprint-based delivery.',
+      "Timelines depend on the platform's complexity, features, integrations, and deployment requirements. A focused MVP may take a few weeks to a few months, while comprehensive enterprise platforms involving multiple systems and facilities generally require a longer development cycle. We establish a realistic timeline after technical discovery.",
     isApproved: true,
   },
 ];
