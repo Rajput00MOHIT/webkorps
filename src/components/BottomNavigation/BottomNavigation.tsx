@@ -79,7 +79,7 @@ export const BottomNavigation: React.FC<BottomNavigationProps> = () => {
   return (
     <div
       ref={containerRef}
-      className={`wk-bottom-nav-root ${activeMenu || isAiOpen ? 'wk-bottom-nav-root--open' : ''}`}
+      className={`wk-bottom-nav-root ${activeMenu || isAiOpen ? 'wk-bottom-nav-root--open' : ''} ${activeMenu ? 'wk-bottom-nav-root--menu-open' : ''}`}
       role="region"
       aria-label="Floating Navigation Dock"
     >
