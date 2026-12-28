@@ -61,6 +61,8 @@
   --font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;
 
   /* Font Sizes */
+  --font-size-page-hero: clamp(32px, 4.4vw, 60px);
+  /* 32px - 60px standardized main page hero h1 */
   --font-size-display: clamp(2.5rem, 5vw + 1rem, 4rem);
   /* 40px - 64px */
   --font-size-h1: clamp(2rem, 3.5vw + 0.5rem, 3.25rem);

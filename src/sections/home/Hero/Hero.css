@@ -55,7 +55,7 @@
 
 .wk-hero__title {
   font-family: var(--font-family-heading);
-  font-size: clamp(1.75rem, 5vw, 3.65rem);
+  font-size: var(--font-size-page-hero, clamp(32px, 4.4vw, 60px));
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.025em;

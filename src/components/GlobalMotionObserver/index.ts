@@ -1,0 +1,1 @@
+export { GlobalMotionObserver } from './GlobalMotionObserver';

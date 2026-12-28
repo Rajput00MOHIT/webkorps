@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import React from 'react';
+import { GlobalMotionObserver } from '../components/GlobalMotionObserver';
 
 // Design Tokens & Base Styles
 import '../styles/tokens.css';
@@ -120,7 +121,10 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body suppressHydrationWarning>{children}</body>
+      <body suppressHydrationWarning>
+        <GlobalMotionObserver />
+        {children}
+      </body>
     </html>
   );
 }

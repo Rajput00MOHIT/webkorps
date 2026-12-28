@@ -70,7 +70,7 @@
 
 .wk-careers-hero__title {
   font-family: var(--font-family-heading, 'Plus Jakarta Sans', sans-serif);
-  font-size: clamp(34px, 4.8vw, 68px);
+  font-size: var(--font-size-page-hero, clamp(32px, 4.4vw, 60px));
   font-weight: 700;
   line-height: 1.18;
   letter-spacing: -0.03em;
