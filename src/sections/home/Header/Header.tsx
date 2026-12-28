@@ -10,7 +10,8 @@ export const Header: React.FC = () => {
   const pathname = usePathname();
 
   return (
-    <header className="wk-header" role="banner">
+    <>
+      <header className="wk-header" role="banner">
       <div className="site-container wk-header__inner">
         {/* Brand Logo */}
         <a href="/" className="wk-header__logo-link" aria-label="Webkorps Home">
@@ -94,5 +95,7 @@ export const Header: React.FC = () => {
         </div>
       </div>
     </header>
+      <div className="wk-header-spacer" aria-hidden="true" />
+    </>
   );
 };

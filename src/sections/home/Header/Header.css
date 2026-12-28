@@ -1,11 +1,24 @@
 .wk-header {
-  position: relative;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
   z-index: var(--z-header);
-  background-color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--color-border-subtle);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
   height: 76px;
   display: flex;
   align-items: center;
+}
+
+.wk-header-spacer {
+  height: 76px;
+  width: 100%;
+  flex-shrink: 0;
 }
 
 .wk-header__inner {
@@ -16,7 +29,8 @@
 }
 
 @media (max-width: 480px) {
-  .wk-header {
+  .wk-header,
+  .wk-header-spacer {
     height: 64px;
   }
 
