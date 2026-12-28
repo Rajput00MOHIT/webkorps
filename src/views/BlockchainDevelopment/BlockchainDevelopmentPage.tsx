@@ -9,6 +9,7 @@ import {
   BLOCKCHAIN_OUTCOMES,
   BLOCKCHAIN_CAPABILITIES,
   BLOCKCHAIN_SOLUTIONS,
+  BLOCKCHAIN_PROCESS_STEPS,
   BLOCKCHAIN_DOMAINS,
   BLOCKCHAIN_FAQS,
 } from './blockchainDevelopmentData';
@@ -19,21 +20,21 @@ const BLOCKCHAIN_CONFIG: ServiceDetailTemplateConfig = {
   mainId: 'blockchain-main-content',
   mainClassName: 'wk-blockchain-page__main',
   seo: {
-    title: 'Blockchain & Smart Contract Development Services | Webkorps',
+    title: 'Blockchain Solutions Built for Trust, Transparency & Scale | Webkorps',
     description:
-      'Engineer enterprise Web3 applications, audited smart contracts, asset tokenization platforms, and private distributed ledger solutions built for scale and compliance.',
+      'Build secure, scalable blockchain solutions with Webkorps. From smart contracts and dApps to enterprise platforms and asset tokenization, we help businesses streamline workflows and create transparent digital ecosystems.',
     canonicalUrl: 'https://www.webkorps.com/services/blockchain-development',
   },
   hero: {
     badge: 'Blockchain Solutions',
-    titleLine1: 'Decentralized systems built for',
+    titleLine1: 'Blockchain Solutions Built for',
     titleLine2: (
       <>
-        verified <span className="wk-service-hero__title-accent">trust</span> &amp; scale
+        Trust, <span className="wk-service-hero__title-accent">Transparency</span> &amp; Scale
       </>
     ),
     description:
-      'Engineer enterprise Web3 applications, audited smart contracts, decentralized finance protocols, and private distributed ledger solutions built for regulatory compliance.',
+      'Build secure, scalable blockchain solutions with Webkorps. From smart contracts and dApps to enterprise platforms and asset tokenization, we help businesses streamline workflows and create transparent digital ecosystems.',
     ctaText: 'Discuss Blockchain Architecture',
     ctaHref: '/contact-us',
   },
@@ -46,56 +47,80 @@ const BLOCKCHAIN_CONFIG: ServiceDetailTemplateConfig = {
       </>
     ),
     subtitle:
-      'Unlock immutable trust, autonomous smart contracts, and liquid asset tokenization with audited security.',
+      'Use decentralized technology to improve transparency, automate transactions, and establish trusted digital interactions across your business ecosystem.',
     items: BLOCKCHAIN_OUTCOMES,
   },
   capabilities: {
     id: 'blockchain-capabilities',
     title: (
       <>
-        End-to-End{' '}
-        <span className="wk-capabilities__title-accent">Blockchain Engineering</span>
+        Our End-to-End{' '}
+        <span className="wk-capabilities__title-accent">Blockchain Development</span> Services
       </>
     ),
     subtitle:
-      'From smart contract security auditing to custom Layer-2 rollups and zero-knowledge privacy integrations.',
+      'From decentralized applications to enterprise distributed ledger systems, we develop blockchain solutions around your business requirements.',
     items: BLOCKCHAIN_CAPABILITIES,
   },
   solutions: {
     id: 'blockchain-every-business',
-    titleAccent: 'Blockchain',
-    titleRest: 'for Every Business.',
+    titleAccent: 'Blockchain Solutions',
+    titleRest: 'for Every Business',
     subtitle:
-      'Enterprise distributed ledger solutions, tokenized real-world assets, and audited Web3 architecture.',
+      'Choose the right blockchain application based on your business model, operational requirements, and long-term technology goals.',
     items: BLOCKCHAIN_SOLUTIONS,
   },
-  techExpertise: {
-    titlePart1: 'Supported',
-    titlePart2: 'Protocols & Frameworks',
+  process: {
+    title: (
+      <>
+        Our <span className="wk-process__title-accent">Blockchain Development</span> Process
+      </>
+    ),
     subtitle:
-      'We build across EVM networks, enterprise ledgers, and Layer-2 scaling ecosystems with battle-tested security tooling.',
+      'A structured development approach helps align blockchain architecture, security requirements, and business objectives at every stage.',
+    steps: BLOCKCHAIN_PROCESS_STEPS,
+  },
+  techExpertise: {
+    titlePart1: 'Technologies That Power',
+    titlePart2: 'High-Performance Blockchain Solutions',
+    subtitle:
+      'We work with blockchain ecosystems, development frameworks, and supporting technologies to build decentralized and enterprise-grade applications.',
+  },
+  realImpact: {
+    title: (
+      <>
+        Blockchain Solutions That Solve{' '}
+        <span className="wk-impact__title-accent">Real Business Challenges</span>
+      </>
+    ),
+    subtitle:
+      'We build technology solutions that address complex business challenges, improve operational visibility, and support digital transformation.',
   },
   domains: {
     id: 'blockchain-domain-solutions',
     title: (
       <>
-        Blockchain Solutions for{' '}
-        <span className="wk-domain-sol__title-accent">High-Trust Industries</span>
+        Innovative <span className="wk-domain-sol__title-accent">Blockchain Development</span>{' '}
+        Solutions for Diverse Industries
       </>
     ),
     subtitle:
-      'We engineer auditable, regulatory-ready decentralized platforms tailored to your industry compliance requirements.',
-    engineeringLabel: 'Webkorps Web3 Engineering',
+      'We develop blockchain applications around the transaction, data governance, and transparency requirements of different industries.',
+    engineeringLabel: 'Webkorps Blockchain Engineering',
     domains: BLOCKCHAIN_DOMAINS,
+  },
+  testimonials: {
+    subtitle:
+      'Hear from businesses that have worked with Webkorps to develop digital solutions and improve their technology operations.',
   },
   faq: {
     id: 'blockchain-faq',
     subtitle:
-      'Common questions about smart contract audits, network selection, privacy, and enterprise integration.',
+      'Find answers to common questions about blockchain platforms, smart contract security, network selection, and enterprise implementation.',
     items: BLOCKCHAIN_FAQS,
     ctaProps: {
       title: 'Planning a Blockchain or Web3 Initiative?',
-      desc: 'Connect with our blockchain architects to evaluate ledger options, security requirements, and implementation timelines.',
+      desc: 'Turn your blockchain idea into a practical technology solution. Work with our team to evaluate network options, define the right architecture, and plan a development approach aligned with your business goals.',
       buttonText: 'Schedule a Blockchain Consultation',
       buttonHref: '/contact-us',
     },
