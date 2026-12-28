@@ -95,7 +95,7 @@
 
 /* Thin vertical blue separator on the left */
 .wk-service-outcomes__separator {
-  width: 2px;
+  width: 0.1px;
   background: linear-gradient(180deg, #1887C9 0%, #1579B5 100%);
   flex-shrink: 0;
   height: 100%;
@@ -166,7 +166,8 @@
   letter-spacing: -0.015em;
   color: #0F172A;
   margin: 0 0 12px 0;
-  min-height: 60px; /* Fixed 2-line height so 1-line and 2-line titles reserve the exact same height */
+  min-height: 60px;
+  /* Fixed 2-line height so 1-line and 2-line titles reserve the exact same height */
   display: flex;
   align-items: flex-start;
 }
@@ -204,6 +205,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .wk-service-outcomes__header,
   .wk-service-outcomes__card,
   .wk-service-outcomes__separator,
@@ -214,4 +216,3 @@
     transform: none !important;
   }
 }
-

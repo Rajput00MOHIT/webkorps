@@ -159,6 +159,7 @@
 .wk-service-hero__btn:hover {
   background-color: #1579B5;
   transform: translateY(-2px);
+  color: #FFFFFF;
   box-shadow: 0 8px 22px rgba(24, 135, 201, 0.38);
 }
 
