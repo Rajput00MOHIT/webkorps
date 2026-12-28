@@ -64,7 +64,7 @@
 
 /* Logo Image Proportions */
 .wk-brand-strip__logo-img {
-  max-width: 170px;
+  max-width: 220px;
   width: auto;
   height: auto;
   object-fit: contain;
@@ -77,19 +77,19 @@
 }
 
 .wk-brand-strip__logo-img--microsoft {
-  max-height: 36px;
+  max-height: 52px;
 }
 
 .wk-brand-strip__logo-img--fortinet {
-  max-height: 32px;
+  max-height: 50px;
 }
 
 .wk-brand-strip__logo-img--hubspot {
-  max-height: 42px;
+  max-height: 36px;
 }
 
 .wk-brand-strip__logo-img--manageengine {
-  max-height: 38px;
+  max-height: 44px;
 }
 
 /* Services Page Variant: Slightly enlarged logo display sizes */
@@ -100,40 +100,40 @@
 
 .wk-brand-strip--services .wk-brand-strip__logo-img,
 .wk-brand-strip--case-studies .wk-brand-strip__logo-img {
-  max-width: 185px;
+  max-width: 230px;
 }
 
 .wk-brand-strip--services .wk-brand-strip__logo-img--microsoft {
-  max-height: 38px;
+  max-height: 54px;
 }
 
 .wk-brand-strip--services .wk-brand-strip__logo-img--fortinet {
-  max-height: 34px;
+  max-height: 52px;
 }
 
 .wk-brand-strip--services .wk-brand-strip__logo-img--hubspot {
-  max-height: 44px;
+  max-height: 38px;
 }
 
 .wk-brand-strip--services .wk-brand-strip__logo-img--manageengine {
-  max-height: 40px;
+  max-height: 46px;
 }
 
 /* Case Studies Page Variant: Slightly larger without distortion */
 .wk-brand-strip--case-studies .wk-brand-strip__logo-img--microsoft {
-  max-height: 40px;
+  max-height: 56px;
 }
 
 .wk-brand-strip--case-studies .wk-brand-strip__logo-img--fortinet {
-  max-height: 36px;
+  max-height: 54px;
 }
 
 .wk-brand-strip--case-studies .wk-brand-strip__logo-img--hubspot {
-  max-height: 46px;
+  max-height: 39px;
 }
 
 .wk-brand-strip--case-studies .wk-brand-strip__logo-img--manageengine {
-  max-height: 42px;
+  max-height: 48px;
 }
 
 
