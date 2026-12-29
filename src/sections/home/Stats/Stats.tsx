@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import Image from 'next/image';
 import { Container } from '../../../components/Container/Container';
-import { getImgSrc } from '../../../utils/image';
 import mapImg from '../../../assets/Map_image.png';
 import './Stats.css';
 
@@ -108,11 +108,12 @@ export const Stats: React.FC = () => {
         </div>
 
         <div className="wk-stats__container">
-          <img
-            src={getImgSrc(mapImg)}
+          <Image
+            src={mapImg}
             alt=""
             className="wk-stats__map-bg"
             aria-hidden="true"
+            sizes="(max-width: 768px) 100vw, 1080px"
           />
           {STATS_DATA.map((stat, index) => {
             const rawValue = stat.formatLeadingZero

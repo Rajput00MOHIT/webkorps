@@ -228,7 +228,7 @@ export const Industries: React.FC = () => {
         </div>
 
         {/* Carousel Bottom Track & Controls */}
-        <div className="wk-industries__footer" aria-hidden="true">
+        <div className="wk-industries__footer">
           <div className="wk-industries__track">
             <div
               className="wk-industries__track-bar"

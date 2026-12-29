@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useRef, useCallback, useEffect } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { Container } from '../../../components/Container/Container';
 import integrationIot from '../../../assets/integrations/integration-iot.png';
@@ -9,7 +10,6 @@ import integrationAiml from '../../../assets/integrations/integration-aiml.png';
 import integrationCybersecurity from '../../../assets/integrations/integration-cybersecurity.png';
 import integrationDataanalytics from '../../../assets/integrations/integration-dataanalytics.png';
 import integrationBlockchain from '../../../assets/integrations/integration-blockchain.png';
-import { getImgSrc } from '../../../utils/image';
 import './Integrations.css';
 
 interface TechnologyItem {
@@ -297,14 +297,14 @@ export const Integrations: React.FC = () => {
             className="wk-integrations__display"
           >
             <div className="wk-integrations__image-wrapper">
-              <img
+              <Image
                 key={activeItem.id}
-                src={getImgSrc(activeItem.image)}
+                src={activeItem.image}
                 alt={activeItem.imageAlt}
                 className="wk-integrations__image"
                 width={760}
                 height={480}
-                loading="eager"
+                sizes="(max-width: 768px) 100vw, 760px"
               />
             </div>
           </div>

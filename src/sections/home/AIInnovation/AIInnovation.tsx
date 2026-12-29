@@ -1,12 +1,12 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import { Container } from '../../../components/Container/Container';
 import aiHowWeUse from '../../../assets/ai/ai-how-we-use.png';
 import aiHelpsBusiness from '../../../assets/ai/ai-helps-business.png';
 import aiDlcMethod from '../../../assets/ai/ai-dlc-method.png';
 import aiSaasSmarter from '../../../assets/ai/ai-saas-smarter.png';
-import { getImgSrc } from '../../../utils/image';
 import './AIInnovation.css';
 
 interface AICardItem {
@@ -98,13 +98,13 @@ export const AIInnovation: React.FC = () => {
               tabIndex={0}
             >
               <div className="wk-ai-card__visual">
-                <img
-                  src={getImgSrc(card.image)}
+                <Image
+                  src={card.image}
                   alt={card.imageAlt}
                   className="wk-ai-card__image"
-                  loading="lazy"
-                  width="661"
-                  height="391"
+                  width={661}
+                  height={391}
+                  sizes="(max-width: 768px) 100vw, 540px"
                 />
               </div>
               <div className="wk-ai-card__content">

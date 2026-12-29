@@ -1,5 +1,5 @@
 import React from 'react';
-import { getImgSrc } from '../../../utils/image';
+import Image from 'next/image';
 
 export interface CaseStudyItem {
   id: string;
@@ -20,12 +20,13 @@ export const CaseStudyCard: React.FC<CaseStudyCardProps> = ({ caseStudy, style }
   return (
     <article className="wk-case-study-card" id={`case-study-${caseStudy.id}`} style={style}>
       <div className="wk-case-study-card__visual">
-        <img
-          src={getImgSrc(caseStudy.image)}
+        <Image
+          src={caseStudy.image}
           alt={caseStudy.imageAlt}
           className="wk-case-study-card__image"
-          loading="eager"
-          decoding="async"
+          width={240}
+          height={180}
+          sizes="(max-width: 768px) 220px, 260px"
         />
       </div>
 

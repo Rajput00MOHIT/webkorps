@@ -25,7 +25,7 @@ export const FooterCTA: React.FC = () => {
 
           <div className="wk-footer__social-block">
             <span className="wk-footer__social-heading">Contact us</span>
-            <div className="wk-footer__social-icons" role="list">
+            <div className="wk-footer__social-icons">
               {FOOTER_SOCIAL_LINKS.map((social) => (
                 <a
                   key={social.name}
@@ -34,7 +34,6 @@ export const FooterCTA: React.FC = () => {
                   rel="noopener noreferrer"
                   className="wk-footer__social-link"
                   aria-label={social.ariaLabel}
-                  role="listitem"
                 >
                   {social.icon === 'instagram' && (
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import verizonLogo from '../../../assets/brands/verizon.png';
 import acimaLogo from '../../../assets/brands/acima.png';
 import bhaiBandhuLogo from '../../../assets/brands/bhai-bandhu.png';
@@ -10,7 +11,6 @@ import propertyFinderLogo from '../../../assets/brands/property-finder.png';
 import cloudshotLogo from '../../../assets/brands/cloudshot.png';
 import inKindLogo from '../../../assets/brands/InKind.png';
 import shreeLaxmiLogo from '../../../assets/brands/Shreelaxmi.png';
-import { getImgSrc } from '../../../utils/image';
 import './LeadingBrands.css';
 
 interface Brand {
@@ -73,17 +73,17 @@ export const LeadingBrands: React.FC = () => {
 
         {/* Continuous Marquee Container */}
         <div className="wk-brands__marquee-wrapper" aria-label="Trusted client brands">
-          <div className="wk-brands__marquee-track" role="list">
+          <div className="wk-brands__marquee-track">
             {/* Primary set */}
             {BRANDS.map((brand) => (
-              <div key={brand.name} className="wk-brands__logo-item" role="listitem">
-                <img
-                  src={getImgSrc(brand.logo)}
+              <div key={brand.name} className="wk-brands__logo-item">
+                <Image
+                  src={brand.logo}
                   alt={`${brand.name} logo`}
                   className="wk-brands__logo-image"
                   width={brand.width}
                   height={brand.height}
-                  loading="lazy"
+                  sizes="240px"
                 />
               </div>
             ))}
@@ -94,13 +94,13 @@ export const LeadingBrands: React.FC = () => {
                 className="wk-brands__logo-item"
                 aria-hidden="true"
               >
-                <img
-                  src={getImgSrc(brand.logo)}
+                <Image
+                  src={brand.logo}
                   alt=""
                   className="wk-brands__logo-image"
                   width={brand.width}
                   height={brand.height}
-                  loading="lazy"
+                  sizes="240px"
                 />
               </div>
             ))}

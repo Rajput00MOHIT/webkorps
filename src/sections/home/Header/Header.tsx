@@ -1,9 +1,9 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import mainLogo from '../../../assets/main logo.png';
-import { getImgSrc } from '../../../utils/image';
 import './Header.css';
 
 export const Header: React.FC = () => {
@@ -15,12 +15,14 @@ export const Header: React.FC = () => {
       <div className="site-container wk-header__inner">
         {/* Brand Logo */}
         <a href="/" className="wk-header__logo-link" aria-label="Webkorps Home">
-          <img
-            src={getImgSrc(mainLogo)}
+          <Image
+            src={mainLogo}
             alt="Webkorps"
             className="wk-header__logo"
             width={160}
             height={40}
+            sizes="160px"
+            priority
           />
         </a>
 

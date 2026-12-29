@@ -173,7 +173,7 @@ export const BottomNavigation: React.FC<BottomNavigationProps> = () => {
           </button>
 
           {/* Navigation Triggers (> 880px) */}
-          <div className="wk-bottom-nav__triggers" role="menubar">
+          <div className="wk-bottom-nav__triggers">
             <NavigationTrigger
               id="trigger-services"
               label="Services"

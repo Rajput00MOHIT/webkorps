@@ -1,8 +1,8 @@
 import React from 'react';
+import Image from 'next/image';
 import { Container } from '../../../components/Container/Container';
 import { OEM_PARTNERS_DATA } from './oemPartnersData';
 import logoWebkorps from '../../../assets/oem/logo_webkorps.png';
-import { getImgSrc } from '../../../utils/image';
 import './TrustedOEMPartners.css';
 
 export const TrustedOEMPartners: React.FC = () => {
@@ -81,12 +81,13 @@ export const TrustedOEMPartners: React.FC = () => {
             className="wk-oem__center-anchor"
             aria-label="Webkorps - Centered Technology Ecosystem Anchor"
           >
-            <img
-              src={getImgSrc(logoWebkorps)}
+            <Image
+              src={logoWebkorps}
               alt="Webkorps"
               className="wk-oem__center-logo"
-              loading="eager"
-              decoding="async"
+              width={210}
+              height={53}
+              sizes="210px"
             />
           </div>
 
@@ -110,16 +111,14 @@ export const TrustedOEMPartners: React.FC = () => {
                 <div className="wk-oem__arm">
                   <div
                     className={`wk-oem__badge wk-oem__badge--${partner.id} wk-oem__badge--${partner.id.replace(/-\d+$/, '')}`}
-                    role="img"
-                    aria-label={`${partner.name} partner logo`}
-                    tabIndex={0}
                   >
-                    <img
-                      src={getImgSrc(partner.logo)}
-                      alt={partner.name}
+                    <Image
+                      src={partner.logo}
+                      alt={`${partner.name} partner logo`}
                       className="wk-oem__logo"
-                      loading="eager"
-                      decoding="async"
+                      width={partner.logoMaxWidth}
+                      height={Math.round(partner.badgeSize * 0.6)}
+                      sizes={`${partner.logoMaxWidth}px`}
                     />
                   </div>
                 </div>

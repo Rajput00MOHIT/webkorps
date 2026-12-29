@@ -253,63 +253,53 @@
   }
 }
 
-/* Depth, Scale, and Staggered Horizon Fade Modulation */
+/* Depth, Scale, and Staggered Horizon Fade Modulation (GPU-composited only) */
 @keyframes wk-badge-depth {
 
   /* Left Horizon Entry: Smoothly emerges onto the path */
   0% {
     opacity: 0;
     scale: 1.04;
-    z-index: 8;
   }
 
   3% {
     opacity: 1;
     scale: 1.02;
-    z-index: 8;
   }
 
   /* Rising toward Zenith */
   25% {
     opacity: 1;
     scale: 0.94;
-    z-index: 5;
   }
 
   /* Descending toward Right Horizon */
   47% {
     opacity: 1;
     scale: 1.02;
-    z-index: 8;
   }
 
   /* Right Horizon Exit: Fades out smoothly as it crosses below horizon */
   50% {
     opacity: 0;
     scale: 1.04;
-    z-index: 8;
   }
 
   /* Return Path Underneath: Silent travel back to Left Horizon outside viewport */
   50.1% {
     opacity: 0;
     scale: 1.04;
-    pointer-events: none;
-    z-index: 1;
   }
 
   99.9% {
     opacity: 0;
     scale: 1.04;
-    pointer-events: none;
-    z-index: 1;
   }
 
   /* Seamless Mathematical Loop */
   100% {
     opacity: 0;
     scale: 1.04;
-    z-index: 8;
   }
 }
 

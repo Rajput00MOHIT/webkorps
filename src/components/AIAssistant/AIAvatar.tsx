@@ -1,8 +1,8 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import avatarCenter from '../../assets/ai/avatar-center.png';
-import { getImgSrc } from '../../utils/image';
 
 interface AIAvatarProps {
   size?: 'sm' | 'md' | 'lg';
@@ -29,12 +29,13 @@ export const AIAvatar: React.FC<AIAvatarProps> = ({
       style={{ width: `${px}px`, height: `${px}px` }}
       aria-hidden="true"
     >
-      <img
-        src={getImgSrc(avatarCenter)}
+      <Image
+        src={avatarCenter}
         alt={alt}
         className="wk-ai-avatar__img"
         width={px}
         height={px}
+        sizes={`${px}px`}
       />
     </div>
   );

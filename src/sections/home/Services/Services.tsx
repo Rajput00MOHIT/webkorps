@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import { Container } from '../../../components/Container/Container';
 import serviceMobile from '../../../assets/services/service-mobile.png';
 import serviceWeb from '../../../assets/services/service-web.png';
@@ -8,7 +9,6 @@ import serviceCustom from '../../../assets/services/service-custom.png';
 import serviceIoT from '../../../assets/services/service-IOT.png';
 import serviceEnterprise from '../../../assets/services/service-enterprise.png';
 import serviceAiml from '../../../assets/services/service-aiml.png';
-import { getImgSrc } from '../../../utils/image';
 import './Services.css';
 
 interface ServiceItem {
@@ -117,13 +117,13 @@ export const Services: React.FC = () => {
               tabIndex={0}
             >
               <div className="wk-service-card__visual">
-                <img
-                  src={getImgSrc(service.image)}
+                <Image
+                  src={service.image}
                   alt={service.imageAlt}
                   className="wk-service-card__image"
-                  loading="lazy"
-                  width="460"
-                  height="266"
+                  width={460}
+                  height={266}
+                  sizes="(max-width: 768px) 320px, 380px"
                 />
                 <div className="wk-service-card__overlay">
                   <p className="wk-service-card__overlay-text">Not sure which fits?</p>

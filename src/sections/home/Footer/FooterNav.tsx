@@ -10,7 +10,7 @@ export const FooterNav: React.FC = () => {
             key={group.title}
             className={`wk-footer__nav-col ${index < FOOTER_NAV_GROUPS.length - 1 ? 'wk-footer__nav-col--bordered' : ''}`}
           >
-            <h4 className="wk-footer__nav-title">{group.title}</h4>
+            <h3 className="wk-footer__nav-title">{group.title}</h3>
             <ul className="wk-footer__nav-list">
               {group.links.map((link) => (
                 <li key={link.label} className="wk-footer__nav-item">
