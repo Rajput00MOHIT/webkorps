@@ -36,6 +36,7 @@ import {
   HEALTHCARE_CHALLENGES,
   HEALTHCARE_AI_USE_CASES,
   HEALTHCARE_PARTNER_CAPABILITIES,
+  HEALTHCARE_PROCESS_STEPS,
   aiHealthImg,
   hospitalImg,
 } from './healthcareData';
@@ -45,9 +46,9 @@ import './HealthcarePage.css';
 export const HealthcarePage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Healthcare Software Development & HealthTech Solutions | Webkorps',
+      title: 'Healthcare Software Development & EHR Integration | Webkorps',
       description:
-        'Engineer HIPAA-compliant healthcare software: EHR/EMR platforms, telemedicine portals, remote patient monitoring, and clinical AI diagnostics.',
+        'Build patient portals, telehealth apps and remote monitoring software that connect with your existing healthcare systems.',
       canonicalUrl: 'https://www.webkorps.com/industries/healthcare',
     });
   }, []);
@@ -77,12 +78,12 @@ export const HealthcarePage: React.FC = () => {
       <main id="health-main-content" tabIndex={-1} className="wk-health-page__main">
         {/* SECTION 01: Hero Section */}
         <ServiceHero
-          badge="Healthcare & HealthTech Solutions"
+          badge="Healthcare Software Development"
           titleLine1={
             <span className="wk-health-hero-title">
-              Patient-Centric{' '}
+              Connect Patients and{' '}
               <span className="wk-health-hero-word">
-                H
+                C
                 <span className="wk-health-hero-svg-badge" aria-hidden="true">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -102,151 +103,176 @@ export const HealthcarePage: React.FC = () => {
                     />
                   </svg>
                 </span>
-                ealthcare for
+                are Teams
               </span>
             </span>
           }
           titleLine2={
             <>
-              Next-Gen <span className="wk-service-hero__title-accent">Clinical Workflows</span>
+              Across <span className="wk-service-hero__title-accent">Every Visit</span>
             </>
           }
-          description="Engineer HIPAA-compliant healthcare software: EHR/EMR platforms, telemedicine portals, remote patient monitoring, and clinical AI diagnostics."
+          description="Webkorps develops patient portals, telehealth applications and connected health records. Help patients book care and give clinicians the information they need for follow-up."
           ctaText="Discuss Your Healthcare Project"
           ctaHref="/contact-us"
         />
 
-        {/* SECTION 02: Market Intelligence & Stats */}
+        {/* SECTION 02: Where Patients Encounter Delays */}
         <LogisticsIndustryStats
           id="healthcare-stats"
           title={
             <>
-              Healthcare &amp; Digital Health <span className="wk-logistics-stats__title-accent">at a Glance</span>
+              Where Patients <span className="wk-logistics-stats__title-accent">Encounter Delays</span>
             </>
           }
-          subtitle="Real-time patient intake benchmarks, zero-trust HIPAA compliance metrics, and diagnostic accuracy shaping modern care."
+          subtitle="Follow an example clinic through a day of appointments, from registration to follow-up."
           featured={HEALTHCARE_STATS.featured}
           items={HEALTHCARE_STATS.secondary}
         />
 
-        {/* SECTION 03: How the Healthcare Ecosystem Works (GSAP Horizontal Scroll) */}
+        {/* SECTION 03: From Patient Registration to Follow-Up Care */}
         <LogisticsEcosystem
           id="healthcare-ecosystem"
           title={
             <>
-              How the Modern <span className="wk-logistics-eco__title-accent">Healthcare Ecosystem Works</span>
+              From Patient Registration to{' '}
+              <span className="wk-logistics-eco__title-accent">Follow-Up Care</span>
             </>
           }
-          subtitle="From patient onboarding and EHR intake to AI diagnostics, smart dispensing, remote telemetry, and claims reimbursement."
+          subtitle="Connect appointments, clinical records and care team tasks so patients can move between services without repeating their history."
           stages={HEALTHCARE_ECOSYSTEM_STAGES}
         />
 
-        {/* SECTION 04: Real Challenges in Healthcare */}
+        {/* SECTION 04: What Slows Down Care Delivery */}
         <LogisticsChallenges
           id="healthcare-challenges"
           title={
             <>
-              Why Clinical Systems <span className="wk-logistics-ch__title-accent">Get Complex</span>
+              What Slows Down <span className="wk-logistics-ch__title-accent">Care Delivery</span>
             </>
           }
-          subtitle="Fragmented EHR silos, regulatory compliance hurdles, and clinician charting fatigue create severe operational bottlenecks."
+          subtitle="Delays often begin when records, responsibilities or appointment details fail to follow the patient."
           items={HEALTHCARE_CHALLENGES}
         />
 
-        {/* SECTION 05: Core Healthcare Capabilities */}
+        {/* SECTION 05: Healthcare Software for Providers and Digital Health Teams */}
         <ServiceCapabilities
           id="healthcare-solutions"
           title={
             <>
-              Enterprise Technology for{' '}
-              <span className="wk-capabilities__title-accent">Connected Digital Medicine</span>
+              Healthcare Software for{' '}
+              <span className="wk-capabilities__title-accent">Providers and Digital Health Teams</span>
             </>
           }
-          subtitle="We engineer modular digital health software for telemedicine, SMART-on-FHIR integrations, and remote biometric monitoring."
+          subtitle="Connect new patient services to your existing clinical systems while keeping review and approval with your staff."
           items={HEALTHCARE_CAPABILITIES}
         />
 
-        {/* SECTION 06: How AI Is Transforming Healthcare */}
+        {/* SECTION 06: How AI Supports Clinical and Administrative Teams */}
         <LogisticsAISection
           id="healthcare-ai"
           title={
             <>
-              Smarter Healthcare <span className="wk-logistics-ai__title-accent">with AI</span>
+              How AI Supports{' '}
+              <span className="wk-logistics-ai__title-accent">Clinical and Administrative Teams</span>
             </>
           }
-          subtitle="Applied machine learning automates clinical charting, speeds acute diagnostic triage, and cuts administrative claim rejections."
+          subtitle="Use AI to prepare drafts, prioritize work and find missing information. Clinicians retain responsibility for care decisions."
           image={aiHealthImg}
           useCases={HEALTHCARE_AI_USE_CASES}
         />
 
-        {/* SECTION 07: Solutions for Different Healthcare Business Models */}
+        {/* SECTION 07: Healthcare Software for Different Care Settings */}
         <DomainSpecificSolutions
           id="healthcare-business-models"
           title={
             <>
-              Digital Health Platforms for{' '}
-              <span className="wk-domain-sol__title-accent">Every Clinical Model</span>
+              Healthcare Software for{' '}
+              <span className="wk-domain-sol__title-accent">Different Care Settings</span>
             </>
           }
-          subtitle="Tailored digital health platforms for hospital systems, virtual clinics, and connected medical device manufacturers."
-          engineeringLabel="Webkorps HealthTech Engineering"
+          subtitle="Choose the setting that best reflects your patients, clinical staff and operational needs."
+          engineeringLabel="How Webkorps Helps"
           domains={HEALTHCARE_BUSINESS_DOMAINS}
         />
 
-        {/* SECTION 08: Your Technology Partner for Healthcare */}
+        {/* SECTION 08: Why Webkorps Is Your Trusted Partner */}
         <LogisticsPartner
           id="healthcare-partner"
           title={
             <>
-              Your Strategic <span className="wk-logistics-pt__title-accent">Healthcare Engineering Partner</span>
+              Why Webkorps Is Your Trusted Partner for{' '}
+              <span className="wk-logistics-pt__title-accent">
+                Cutting-Edge Healthcare Software Development Solutions
+              </span>
             </>
           }
-          subtitle="From HL7/FHIR interoperability to FDA-aligned medical device telemetry, Webkorps provides end-to-end health software development."
+          subtitle="Webkorps specializes in custom healthcare software development, providing AI-powered, scalable, and secure solutions for hospitals, clinics, and healthcare enterprises. Our expertise ensures seamless integration, enhanced operational efficiency, real-time data access, and strict compliance with global healthcare regulations, empowering providers to deliver superior patient care."
           image={hospitalImg}
           capabilities={HEALTHCARE_PARTNER_CAPABILITIES}
         />
 
         {/* SECTION 09: Healthcare Delivery Process */}
-        <ProvenDeliveryProcess />
+        <ProvenDeliveryProcess
+          title={
+            <>
+              Building Secure and Compliant Solutions:{' '}
+              <span className="wk-process__title-accent">
+                Our Healthcare Software Development Process
+              </span>
+            </>
+          }
+          subtitle="At Webkorps, we follow a structured, agile-driven healthcare software development process to ensure compliance, scalability, and seamless integration. Our expertise in custom healthcare software development services enables us to deliver secure, AI-powered, and HIPAA-compliant healthcare solutions tailored to providers' needs."
+          steps={HEALTHCARE_PROCESS_STEPS}
+        />
 
-        {/* SECTION 10: Measurable Clinical Outcomes */}
+        {/* SECTION 10: Measuring Improvements in Care Delivery */}
         <ServiceOutcomes
           id="healthcare-outcomes"
           title={
             <>
-              Improve Care Delivery with <span className="wk-service-outcomes__title-accent">HIPAA-Compliant</span> Systems
+              Measuring Improvements in{' '}
+              <span className="wk-service-outcomes__title-accent">Care Delivery</span>
             </>
           }
-          subtitle="Faster patient registration, lower insurance claim denials, and enhanced physician clinical efficiency."
+          subtitle="Compare workflows before and after rollout while checking safety and access across patient groups."
           items={HEALTHCARE_OUTCOMES}
         />
 
-        {/* SECTION 11: Future-Ready Healthcare Stack */}
+        {/* SECTION 11: Technology Behind Our Healthcare Solutions */}
         <TechnologyExpertise
           id="healthcare-tech-stack"
-          titlePart1="Future-Ready"
-          titlePart2="HealthTech Stack"
-          subtitle="We leverage high-performance cloud frameworks, FHIR HL7 brokers, and zero-trust encryption to safeguard Protected Health Information (PHI)."
+          titlePart1="Technology Behind"
+          titlePart2="Our Healthcare Solutions"
+          subtitle="We select tools to fit your current systems, user needs and operating environment."
         />
 
-        {/* SECTION 12: Relevant Case Studies & Client Trust */}
+        {/* SECTION 12: Client Logo Strip & Client Feedback */}
         <BrandTrustStrip variant="services" />
-        <ClientTestimonials />
+        <ClientTestimonials
+          title={
+            <>
+              What Our Clients Say About <span className="wk-testimonials__title-accent">Webkorps</span>
+            </>
+          }
+          subtitle="Clients share how their teams use the software we built together."
+        />
 
-        {/* SECTION 13: Frequently Asked Questions & Primary CTA */}
+        {/* SECTION 13: Everything You Need to Know: Healthcare Software Development FAQs & CTA */}
         <FAQ
           id="healthcare-faq"
           title={
             <>
-              Healthcare Engineering <span className="wk-faq__title-accent">Questions Answered</span>
+              Everything You Need to Know:{' '}
+              <span className="wk-faq__title-accent">Healthcare Software Development FAQs</span>
             </>
           }
-          subtitle="Everything you need to know about building, scaling, and securing enterprise digital health platforms with Webkorps."
+          subtitle="Find answers to common questions about custom healthcare software development, HIPAA compliance, integrations, and costs."
           items={HEALTHCARE_FAQS}
           showCta={true}
           ctaProps={{
-            title: 'Ready to modernize your healthcare technology?',
-            desc: 'Schedule a technical consultation with our senior HealthTech architects. We evaluate HIPAA compliance readiness, design FHIR integration architectures, and deliver production roadmaps.',
+            title: 'Plan Your Next Healthcare Application',
+            desc: 'Tell us which part of the patient journey you want to improve and which clinical systems it needs to connect with.',
             buttonText: 'Discuss Your Healthcare Project',
             buttonHref: '/contact-us',
           }}

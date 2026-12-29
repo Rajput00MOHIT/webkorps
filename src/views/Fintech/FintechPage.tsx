@@ -36,6 +36,7 @@ import {
   FINTECH_CHALLENGES,
   FINTECH_AI_USE_CASES,
   FINTECH_PARTNER_CAPABILITIES,
+  FINTECH_PROCESS_STEPS,
   aiPreviewImg,
   partnerVisualImg,
 } from './fintechData';
@@ -47,7 +48,7 @@ export const FintechPage: React.FC = () => {
     updateSEOMetadata({
       title: 'FinTech Software Development & Banking Solutions | Webkorps',
       description:
-        'Engineer secure, scalable financial software: neo-banking platforms, real-time payment switches, algorithmic wealth tech, and AI-driven fraud defense.',
+        'Webkorps develops custom banking apps, digital wallets, payment gateways and lending platforms with real-time transaction tracking and fraud detection.',
       canonicalUrl: 'https://www.webkorps.com/industries/fintech',
     });
   }, []);
@@ -80,7 +81,7 @@ export const FintechPage: React.FC = () => {
           badge="FinTech & Banking Solutions"
           titleLine1={
             <span className="wk-fintech-hero-title">
-              Bank-Grade{' '}
+              Build Smarter{' '}
               <span className="wk-fintech-hero-word">
                 F
                 <span className="wk-fintech-hero-svg-badge" aria-hidden="true">
@@ -109,151 +110,173 @@ export const FintechPage: React.FC = () => {
                     />
                   </svg>
                 </span>
-                inTech for
+                inTech
               </span>
             </span>
           }
           titleLine2={
             <>
-              Next-Gen <span className="wk-service-hero__title-accent">Financial Rails</span>
+              Solutions for <span className="wk-service-hero__title-accent">Digital Banking</span>
             </>
           }
-          description="Engineer secure, scalable financial software: neo-banking platforms, real-time payment switches, algorithmic wealth tech, and AI-driven fraud defense."
-          ctaText="Discuss Your FinTech Project"
+          description="Simplify payments, automate financial operations and deliver a better digital banking experience. Webkorps develops custom software for banks, payment providers and digital lenders."
+          ctaText="Discuss Your Project"
           ctaHref="/contact-us"
         />
 
-        {/* SECTION 02: Market Intelligence & Stats */}
+        {/* SECTION 02: The Numbers Shaping Digital Financial Services */}
         <LogisticsIndustryStats
           id="fintech-stats"
           title={
             <>
-              Financial Technology &amp; Banking <span className="wk-logistics-stats__title-accent">at a Glance</span>
+              The Numbers Shaping{' '}
+              <span className="wk-logistics-stats__title-accent">Digital Financial Services</span>
             </>
           }
-          subtitle="Real-time transaction benchmarks, sub-second settlement metrics, and fraud prevention rates shaping modern digital banking."
+          subtitle="As more customers bank, save and pay on their phones, financial institutions need to connect mobile experiences with the systems that manage accounts and transactions."
           featured={FINTECH_STATS.featured}
           items={FINTECH_STATS.secondary}
         />
 
-        {/* SECTION 03: How the FinTech & Banking Ecosystem Works (GSAP Horizontal Scroll) */}
+        {/* SECTION 03: From Account Opening to Connected Financial Services */}
         <LogisticsEcosystem
           id="fintech-ecosystem"
           title={
             <>
-              How the Modern <span className="wk-logistics-eco__title-accent">FinTech Ecosystem Works</span>
+              From Account Opening to{' '}
+              <span className="wk-logistics-eco__title-accent">Connected Financial Services</span>
             </>
           }
-          subtitle="From customer onboarding and eKYC to core ledger accounting, algorithmic wealth management, and real-time payment switches."
+          subtitle="Connect customer onboarding, banking operations, payments and partner applications so customers can manage their finances in one place."
           stages={FINTECH_ECOSYSTEM_STAGES}
         />
 
-        {/* SECTION 04: Real Operational Challenges in FinTech */}
+        {/* SECTION 04: Operational Challenges Slowing Down Financial Institutions */}
         <LogisticsChallenges
           id="fintech-challenges"
           title={
             <>
-              Why Financial Infrastructure <span className="wk-logistics-ch__title-accent">Gets Complex</span>
+              Operational Challenges Slowing Down{' '}
+              <span className="wk-logistics-ch__title-accent">Financial Institutions</span>
             </>
           }
-          subtitle="Legacy core banking mainframes, strict compliance mandates, and high latency hurdles stall product innovation."
+          subtitle="As transaction volumes grow, disconnected banking systems and manual processes make it harder to serve customers and manage financial risk."
           items={FINTECH_CHALLENGES}
         />
 
-        {/* SECTION 05: Core Financial Technology Capabilities */}
+        {/* SECTION 05: Custom FinTech Solutions for Modern Financial Institutions */}
         <ServiceCapabilities
           id="fintech-solutions"
           title={
             <>
-              Enterprise-Grade Technology for{' '}
+              Custom FinTech Solutions for{' '}
               <span className="wk-capabilities__title-accent">Modern Financial Institutions</span>
             </>
           }
-          subtitle="We engineer modular financial software for high-throughput payment switching, double-entry core ledgers, and automated regulatory compliance."
+          subtitle="We develop financial software around your business processes, from managing customer accounts to processing payments and reconciling settlements."
           items={FINTECH_CAPABILITIES}
         />
 
-        {/* SECTION 06: How AI Is Transforming FinTech */}
+        {/* SECTION 06: Smarter Financial Operations with AI */}
         <LogisticsAISection
           id="fintech-ai"
           title={
             <>
-              Smarter Financial Services <span className="wk-logistics-ai__title-accent">with AI</span>
+              Smarter Financial Operations <span className="wk-logistics-ai__title-accent">with AI</span>
             </>
           }
-          subtitle="Applied intelligence automates credit underwriting, intercepts synthetic identity fraud, and surfaces real-time wealth advice."
+          subtitle="Help your teams identify emerging risks, review applications and resolve payment discrepancies with insights from the financial data they already use."
           image={aiPreviewImg}
           useCases={FINTECH_AI_USE_CASES}
         />
 
-        {/* SECTION 07: Software Solutions for Different FinTech Business Models */}
+        {/* SECTION 07: FinTech Solutions Built Around Your Business Model */}
         <DomainSpecificSolutions
           id="fintech-business-models"
           title={
             <>
-              Financial Platforms for{' '}
-              <span className="wk-domain-sol__title-accent">Every Business Model</span>
+              FinTech Solutions Built Around{' '}
+              <span className="wk-domain-sol__title-accent">Your Business Model</span>
             </>
           }
-          subtitle="Tailored financial technology platforms for neo-banks, payment switches, and digital lending institutions."
-          engineeringLabel="Webkorps Financial Engineering"
+          subtitle="We tailor banking, payment and lending platforms to the customers you serve, the partners you work with and the way your teams operate."
+          engineeringLabel="How Webkorps Helps"
           domains={FINTECH_BUSINESS_DOMAINS}
         />
 
-        {/* SECTION 08: Your Technology Partner for FinTech */}
+        {/* SECTION 08: Why Webkorps is Your Trusted Partner */}
         <LogisticsPartner
           id="fintech-partner"
           title={
             <>
-              Your Strategic <span className="wk-logistics-pt__title-accent">Financial Engineering Partner</span>
+              Why Webkorps is Your Trusted Partner for{' '}
+              <span className="wk-logistics-pt__title-accent">
+                FinTech Software Development Solutions
+              </span>
             </>
           }
-          subtitle="From high-throughput core ledger development to PCI DSS level 1 certified payment switches, Webkorps provides end-to-end FinTech engineering."
+          subtitle="At Webkorps, we specialize in delivering custom FinTech software solutions designed to enhance financial operations, ensure regulatory compliance, and drive business growth. Leveraging AI, blockchain, and cloud technologies, we empower financial institutions to optimize processes, mitigate risks, and deliver superior customer experiences."
           image={partnerVisualImg}
           capabilities={FINTECH_PARTNER_CAPABILITIES}
         />
 
         {/* SECTION 09: FinTech Delivery Process */}
-        <ProvenDeliveryProcess />
+        <ProvenDeliveryProcess
+          title={
+            <>
+              Our End-to-End{' '}
+              <span className="wk-process__title-accent">
+                FinTech Software Development Process
+              </span>{' '}
+              for High-Performance Solutions
+            </>
+          }
+          subtitle="At Webkorps, we follow an agile-driven approach to FinTech software development, ensuring secure, scalable, and high-performing financial solutions. Our streamlined development process leverages advanced technologies and regulatory compliance to deliver innovative FinTech software that enhances operational efficiency, drives business growth, and ensures seamless financial management."
+          steps={FINTECH_PROCESS_STEPS}
+        />
 
-        {/* SECTION 10: Measurable Business Outcomes */}
+        {/* SECTION 10: How Connected Financial Software Supports Business Growth */}
         <ServiceOutcomes
           id="fintech-outcomes"
           title={
             <>
-              Scale Faster with <span className="wk-service-outcomes__title-accent">Zero-Downtime</span> Financial Infrastructure
+              How Connected Financial Software{' '}
+              <span className="wk-service-outcomes__title-accent">Supports Business Growth</span>
             </>
           }
-          subtitle="Measurable transaction velocity, bank-grade regulatory compliance, and enhanced user authorization rates."
+          subtitle="Give customers a smoother payment experience and help operations teams manage higher transaction volumes with less manual effort."
           items={FINTECH_OUTCOMES}
         />
 
-        {/* SECTION 11: Future-Ready FinTech Stack */}
+        {/* SECTION 11: Technologies Behind Our FinTech Solutions */}
         <TechnologyExpertise
           id="fintech-tech-stack"
-          titlePart1="Future-Ready"
-          titlePart2="FinTech Stack"
-          subtitle="We leverage high-performance cloud platforms, microservices architecture, and zero-trust security to ensure reliability and regulatory compliance."
+          titlePart1="Technologies Behind"
+          titlePart2="Our FinTech Solutions"
+          subtitle="We select frameworks, cloud services and integration tools based on your banking infrastructure, transaction volumes and data protection requirements."
         />
 
-        {/* SECTION 12: Relevant Case Studies & Client Trust */}
+        {/* SECTION 12: Client Logo Strip & Client Feedback */}
         <BrandTrustStrip variant="services" />
-        <ClientTestimonials />
+        <ClientTestimonials
+          subtitle="Hear from clients about their experience working with Webkorps on customer checkout, digital payments and business operations."
+        />
 
-        {/* SECTION 13: Frequently Asked Questions & Primary CTA */}
+        {/* SECTION 13: Everything You Need to Know: FinTech Software Development FAQs & CTA */}
         <FAQ
           id="fintech-faq"
           title={
             <>
-              FinTech Engineering <span className="wk-faq__title-accent">Questions Answered</span>
+              Everything You Need to Know:{' '}
+              <span className="wk-faq__title-accent">FinTech Software Development FAQs</span>
             </>
           }
-          subtitle="Everything you need to know about building, scaling, and securing enterprise financial software platforms with Webkorps."
+          subtitle="Find answers to common questions about FinTech software security, integrations, compliance, and scalability."
           items={FINTECH_FAQS}
           showCta={true}
           ctaProps={{
-            title: 'Ready to build high-scale financial software?',
-            desc: 'Schedule a technical consultation with our senior FinTech architects. We evaluate system bottlenecks, review compliance readiness, and map a production engineering roadmap.',
+            title: "Let's Build Your Next FinTech Solution",
+            desc: "Whether you're launching a digital wallet, expanding payment options or upgrading your core banking software, our team can help you plan the next release.",
             buttonText: 'Discuss Your FinTech Project',
             buttonHref: '/contact-us',
           }}

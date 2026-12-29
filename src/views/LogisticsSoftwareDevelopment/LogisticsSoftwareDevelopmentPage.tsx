@@ -28,6 +28,7 @@ import {
 
 // Logistics Data
 import {
+  LOGISTICS_STATS_DATA,
   LOGISTICS_ECOSYSTEM_CARDS,
   LOGISTICS_CAPABILITIES,
   LOGISTICS_BUSINESS_DOMAINS,
@@ -42,9 +43,9 @@ import './LogisticsSoftwareDevelopmentPage.css';
 export const LogisticsSoftwareDevelopmentPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Powering the Future of Logistics Through Technology | Webkorps',
+      title: 'Logistics Software Development & Fleet Tracking | Webkorps',
       description:
-        'Transform logistics operations with custom software, real-time shipment tracking, connected systems, and intelligent automation. Webkorps helps logistics businesses improve visibility, streamline workflows, and build scalable supply chain solutions.',
+        'Connect dispatch, fleet tracking, warehouses and proof of delivery with custom logistics software from Webkorps.',
       canonicalUrl: 'https://www.webkorps.com/industries/logistics',
     });
   }, []);
@@ -78,205 +79,180 @@ export const LogisticsSoftwareDevelopmentPage: React.FC = () => {
       >
         {/* SECTION 01: Hero Section */}
         <ServiceHero
-          badge="Logistics Technology Solutions"
-          titleLine1={
-            <span className="wk-logistics-hero-title">
-              Powering the Future of{' '}
-              <span className="wk-logistics-hero-word">
-                L
-                <span className="wk-logistics-hero-svg-badge" aria-hidden="true">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="47"
-                    height="47"
-                    viewBox="0 0 47 47"
-                    fill="none"
-                    className="wk-logistics-hero-svg-img"
-                  >
-                    <rect width="47" height="47" rx="23.5" fill="white" />
-                    <path
-                      d="M20.2312 15.6929H33.7717C34.7914 15.6929 35.6181 16.5195 35.6181 17.5393V24.925C35.6181 25.9448 34.7914 26.7714 33.7717 26.7714H20.2312C19.2114 26.7714 18.3848 25.9448 18.3848 24.925V17.5393C18.3848 16.5195 19.2114 15.6929 20.2312 15.6929Z"
-                      strokeWidth="1.5"
-                      strokeLinejoin="round"
-                      stroke="#1A87C8"
-                    />
-                    <path
-                      d="M23.3086 19.3857V23.0786M30.6943 19.3857V23.0786"
-                      strokeWidth="1.5"
-                      strokeLinecap="round"
-                      stroke="#1A87C8"
-                    />
-                    <path
-                      d="M30.6952 15.6929V12H23.3095V15.6929M35.619 30.4643H33.1571M33.1571 30.4643H29.4643M33.1571 30.4643V32.3107C33.1571 32.8004 32.9626 33.2701 32.6163 33.6163C32.2701 33.9626 31.8004 34.1571 31.3107 34.1571C30.821 34.1571 30.3514 33.9626 30.0051 33.6163C29.6588 33.2701 29.4643 32.8004 29.4643 32.3107V30.4643M29.4643 30.4643H22.0786M22.0786 30.4643H18.3857M22.0786 30.4643V32.3107C22.0786 32.8004 21.884 33.2701 21.5378 33.6163C21.1915 33.9626 20.7218 34.1571 20.2321 34.1571C19.7424 34.1571 19.2728 33.9626 18.9265 33.6163C18.5802 33.2701 18.3857 32.8004 18.3857 32.3107V30.4643M18.3857 30.4643H15.9238C15.5973 30.4643 15.2842 30.3346 15.0534 30.1037C14.8225 29.8729 14.6929 29.5598 14.6929 29.2333V15.0774C14.6929 14.7509 14.5632 14.4378 14.3323 14.207C14.1015 13.9761 13.7884 13.8464 13.4619 13.8464H11"
-                      strokeWidth="1.5"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      stroke="#1A87C8"
-                    />
-                  </svg>
-                </span>
-                gistics
-              </span>
-            </span>
-          }
+          badge="Logistics Software Development"
+          titleLine1="Connect Every Shipment"
           titleLine2={
             <>
-              Through <span className="wk-service-hero__title-accent">Technology</span>
+              From Pickup to <span className="wk-service-hero__title-accent">Delivery</span>
             </>
           }
-          description="Transform logistics operations with custom software, real-time shipment tracking, connected systems, and intelligent automation. Webkorps helps logistics businesses improve visibility, streamline workflows, and build scalable supply chain solutions."
-          ctaText="Discuss Your Project"
+          description="Webkorps builds logistics software that connects orders, fleet operations and warehouse teams. Give dispatchers an early warning when a delivery is at risk and customers a reliable arrival time."
+          ctaText="Discuss Your Logistics Project"
           ctaHref="/contact-us"
         />
 
-        {/* SECTION 02: The Numbers Shaping Today's Logistics Industry */}
+        {/* SECTION 02: What a Day on the Road Can Tell You */}
         <LogisticsIndustryStats
           id="logistics-stats"
           title={
             <>
-              The Numbers Shaping Today&apos;s{' '}
-              <span className="wk-logistics-stats__title-accent">Logistics Industry</span>
+              What a Day on the Road{' '}
+              <span className="wk-logistics-stats__title-accent">Can Tell You</span>
             </>
           }
-          subtitle="As supply chains become more complex, technology plays a critical role in improving operational visibility, reducing inefficiencies, and connecting logistics networks."
+          subtitle="Follow a sample fleet through one shift to see where delivery capacity goes."
+          featured={LOGISTICS_STATS_DATA.featured}
+          items={LOGISTICS_STATS_DATA.secondary}
         />
 
-        {/* SECTION 03: From Procurement to Delivery: One Connected Journey */}
+        {/* SECTION 03: From Procurement to Proof of Delivery */}
         <LogisticsEcosystem
           title={
             <>
-              From Procurement to Delivery:{' '}
-              <span className="wk-logistics-eco__title-accent">One Connected Journey</span>
+              From Procurement to{' '}
+              <span className="wk-logistics-eco__title-accent">Proof of Delivery</span>
             </>
           }
-          subtitle="Connect every stage of your logistics operations through integrated systems, real-time data, and automated workflows."
+          subtitle="Give every team the same shipment reference so a change at the dock reaches the dispatcher and the customer."
           stages={LOGISTICS_ECOSYSTEM_CARDS}
         />
 
-        {/* SECTION 04: The Operational Challenges Holding Logistics Businesses Back */}
+        {/* SECTION 04: Where Logistics Teams Lose Time and Margin */}
         <LogisticsChallenges
           title={
             <>
-              The Operational Challenges Holding{' '}
-              <span className="wk-logistics-ch__title-accent">Logistics Businesses Back</span>
+              Where Logistics Teams{' '}
+              <span className="wk-logistics-ch__title-accent">Lose Time and Margin</span>
             </>
           }
-          subtitle="Growing shipment volumes, expanding carrier networks, and disconnected operational systems make it difficult to maintain efficiency and visibility across the supply chain."
+          subtitle="A missed pickup can affect every stop that follows. These gaps make it harder to recover the schedule."
         />
 
-        {/* SECTION 05: Digital Solutions That Keep Your Logistics Moving */}
+        {/* SECTION 05: Logistics Software Built Around Your Network */}
         <ServiceCapabilities
           id="logistics-solutions"
           title={
             <>
-              Digital Solutions That Keep Your{' '}
-              <span className="wk-capabilities__title-accent">Logistics Moving</span>
+              Logistics Software Built{' '}
+              <span className="wk-capabilities__title-accent">Around Your Network</span>
             </>
           }
-          subtitle="We develop custom logistics software that connects transportation, warehousing, fleet operations, and freight management into a unified digital ecosystem."
+          subtitle="Choose the capabilities your operation needs, from a driver app to a transportation management system connected to your ERP."
           items={LOGISTICS_CAPABILITIES}
         />
 
-        {/* SECTION 06: Bring Intelligence into Every Logistics Decision */}
+        {/* SECTION 06: AI for Dispatch and Supply Chain Planning */}
         <LogisticsAISection
           title={
             <>
-              Bring Intelligence into Every{' '}
-              <span className="wk-logistics-ai__title-accent">Logistics Decision</span>
+              AI for Dispatch and{' '}
+              <span className="wk-logistics-ai__title-accent">Supply Chain Planning</span>
             </>
           }
-          subtitle="Use artificial intelligence and predictive analytics to improve logistics planning, optimize resources, and make better operational decisions."
+          subtitle="Use operating history to anticipate delays and decide which shipment needs attention first."
         />
 
-        {/* SECTION 07: Technology Designed Around Your Logistics Business */}
+        {/* SECTION 07: Software for Every Logistics Business Model */}
         <DomainSpecificSolutions
           id="logistics-business-models"
           title={
             <>
-              Technology Designed Around Your{' '}
-              <span className="wk-domain-sol__title-accent">Logistics Business</span>
+              Software for Every{' '}
+              <span className="wk-domain-sol__title-accent">Logistics Business Model</span>
             </>
           }
-          subtitle="Every logistics business operates differently. We build digital platforms around your transportation model, fulfillment requirements, customer workflows, and operational structure."
-          engineeringLabel="Webkorps Logistics Engineering"
+          subtitle="See how Webkorps adapts the same shipment data to the work each team owns."
+          engineeringLabel="How We Help"
           domains={LOGISTICS_BUSINESS_DOMAINS}
         />
 
-        {/* SECTION 08: Bring Every Logistics System Together */}
+        {/* SECTION 08: Connect Your Logistics Systems */}
         <LogisticsIntegrations
           title={
             <>
-              Bring Every{' '}
-              <span className="wk-logistics-int__title-accent">Logistics System</span> Together
+              Connect Your{' '}
+              <span className="wk-logistics-int__title-accent">Logistics Systems</span>
             </>
           }
-          subtitle="Bring your existing business applications, transportation systems, connected devices, and external service providers together through reliable integration architecture."
+          subtitle="Keep orders, inventory and shipment status consistent across the applications your teams already use."
         />
 
-        {/* SECTION 09: Engineering Better Outcomes for Logistics Businesses */}
+        {/* SECTION 09: Why Webkorps is Your Trusted Partner */}
         <LogisticsPartner
           title={
             <>
-              Engineering Better Outcomes for{' '}
-              <span className="wk-logistics-pt__title-accent">Logistics Businesses</span>
+              Why Webkorps is Your Trusted Partner for{' '}
+              <span className="wk-logistics-pt__title-accent">
+                Innovative Logistics Software Development Solutions
+              </span>
             </>
           }
-          subtitle="Build logistics platforms that align with your operational requirements, integrate with your existing systems, and support long-term business growth."
+          subtitle="Webkorps excels in customized logistics software development, providing advanced supply chain solutions that streamline operations, enhance efficiency, and facilitate business growth. Our innovative technology enables real-time tracking, automates workflows, and ensures cost-effective logistics management, promoting seamless coordination and optimized performance for organizations of varying sizes."
           capabilities={LOGISTICS_PARTNER_CAPABILITIES}
         />
 
-        {/* SECTION 10: From Business Requirements to Successful Deployment */}
+        {/* SECTION 10: Our End-to-End Logistics Software Development Process */}
         <ProvenDeliveryProcess
           title={
             <>
-              From Business Requirements to{' '}
-              <span className="wk-process__title-accent">Successful Deployment</span>
+              Our End-to-End{' '}
+              <span className="wk-process__title-accent">
+                Logistics Software Development Process
+              </span>{' '}
+              for Seamless Operations
             </>
           }
-          subtitle="We follow a structured development process to turn logistics challenges into reliable digital solutions."
+          subtitle="At Webkorps, we adopt a strategic, agile-driven methodology for the development of logistics software, guaranteeing high performance, scalability, and real-time efficacy. Our specialization in logistics and transportation software development empowers us to create robust, future-oriented logistics solutions that optimize operations and improve supply chain visibility."
           steps={LOGISTICS_PROCESS_STEPS}
         />
 
-        {/* SECTION 11: Turn Operational Complexity into Business Efficiency */}
+        {/* SECTION 11: How Connected Logistics Operations Perform */}
         <ServiceOutcomes
           id="logistics-outcomes"
           title={
             <>
-              Turn Operational Complexity into{' '}
-              <span className="wk-service-outcomes__title-accent">Business Efficiency</span>
+              How Connected{' '}
+              <span className="wk-service-outcomes__title-accent">Logistics Operations Perform</span>
             </>
           }
-          subtitle="Improve operational coordination, strengthen shipment visibility, and make logistics decisions with better access to business data."
+          subtitle="Follow each measure by lane, customer or depot to see where a change is working."
           items={LOGISTICS_OUTCOMES}
         />
 
-        {/* SECTION 12: The Technology Behind Smarter Supply Chains */}
+        {/* SECTION 12: Technology Behind Our Logistics Solutions */}
         <TechnologyExpertise
           id="logistics-tech-stack"
-          titlePart1="The Technology Behind"
-          titlePart2="Smarter Supply Chains"
-          subtitle="We use modern development frameworks, cloud infrastructure, connected-device technologies, and integration tools to build scalable logistics platforms."
+          titlePart1="Technology Behind"
+          titlePart2="Our Logistics Solutions"
+          subtitle="We select tools to fit your current systems, user needs and operating environment."
         />
 
-        {/* SECTION 13: Experiences That Reflect Our Commitment */}
+        {/* SECTION 13: Client Logo Strip & Client Feedback */}
         <BrandTrustStrip variant="services" />
-        <ClientTestimonials subtitle="Hear from businesses that have worked with Webkorps to improve their technology infrastructure and digital operations." />
+        <ClientTestimonials
+          title={
+            <>
+              What Our Clients Say About <span className="wk-testimonials__title-accent">Webkorps</span>
+            </>
+          }
+          subtitle="Clients share how their teams use the software we built together."
+        />
 
-        {/* SECTION 14 & 15: Everything You Need to Know About Logistics Software & Final CTA */}
+        {/* SECTION 14 & 15: Logistics Software Development FAQs & Final CTA */}
         <FAQ
           id="logistics-faq"
           title={
             <>
-              Everything You Need to Know About{' '}
-              <span className="wk-faq__title-accent">Logistics Software</span>
+              Everything You Need to Know:{' '}
+              <span className="wk-faq__title-accent">Logistics Software Development FAQs</span>
             </>
           }
-          subtitle="Find answers to common questions about custom logistics development, transportation management, tracking, integrations, and ongoing support."
+          subtitle="Find answers to common questions about AI-powered logistics software, fleet management, last-mile delivery, and compliance."
           items={LOGISTICS_FAQS}
           showCta={true}
           ctaProps={{
-            title: "Let's Move Your Logistics Business Forward",
-            desc: 'Connect your logistics workflows, improve operational visibility, and develop technology that supports your business as it grows.',
+            title: 'Connect Your Logistics Operations',
+            desc: "Bring us a route, a fulfillment process or a carrier integration that needs attention. We'll help map the first release.",
             buttonText: 'Discuss Your Logistics Project',
             buttonHref: '/contact-us',
           }}

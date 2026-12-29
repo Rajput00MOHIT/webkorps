@@ -8,58 +8,71 @@ import aiHealthImg from '../../assets/real-world-ai-results/AI health care.png';
 import hospitalImg from '../../assets/services/industries/hospital.png';
 import healthcareHeroImg from '../../assets/industries/hero-visuals/Healthcare.png';
 
+import automateImg from '../../assets/Webkorps 3/custom-software-development/outcomes/01-automate-business-operations.png';
+import smarterDecisionsImg from '../../assets/Webkorps 3/custom-software-development/outcomes/02-make-smarter-business-decisions.png';
+import seamlessExpImg from '../../assets/Webkorps 3/custom-software-development/outcomes/03-create-connected-experiences.png';
+import scaleLimitsImg from '../../assets/Webkorps 3/custom-software-development/outcomes/04-scale-with-confidence.png';
+
 import type { CapabilityItem } from '../../components/ServiceCapabilities';
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { DomainSolutionItem } from '../../components/DomainSpecificSolutions';
 import type { FAQItemData } from '../../sections/home/FAQ/faqData';
+import type { PartnerCapabilityRow } from '../LogisticsSoftwareDevelopment/components/LogisticsPartner';
+import {
+  PROVEN_DELIVERY_STEPS,
+  type DeliveryProcessStep,
+} from '../../sections/custom-software/ProvenDeliveryProcess/provenDeliveryProcessData';
 
 export { ehrImg, clinicalImg, pharmacyImg, aiHealthImg, hospitalImg, healthcareHeroImg };
 
 /**
- * 1. Market Intelligence & Statistics
+ * SECTION 02: Where Patients Encounter Delays
  */
 export const HEALTHCARE_STATS = {
   featured: {
-    badge: 'DIGITAL HEALTH BENCHMARK',
-    value: '84%+',
-    label: 'Telehealth & EHR Adoption',
+    badge: 'ACCESS',
+    value: '80%',
+    label: 'Digital Registration',
     description:
-      'Over 84% of healthcare systems and specialty provider networks now deploy cloud-native, HIPAA-compliant patient intake and remote clinical monitoring platforms.',
-    source: 'HIMSS Global Health Tech & AMA Telehealth Survey • 2024–2025',
+      'Of 100 scheduled patients, 80 complete their forms before arrival. The desk can help the remaining 20 in person.',
+    source: 'Illustrative example • Webkorps',
   },
   secondary: [
     {
-      id: 'compliance-audit',
-      badge: 'SECURITY & TRUST',
-      value: '100%',
-      label: 'HIPAA & HL7/FHIR Compliance',
-      description: 'Zero-trust role-based access, end-to-end data encryption, and strict audit logging across all patient telemetry streams.',
-      source: 'ONC Health IT Interoperability Standards',
-      chartType: 'donut' as const,
-    },
-    {
-      id: 'intake-velocity',
-      badge: 'EFFICIENCY',
-      value: '65% Faster',
-      label: 'Patient Intake & Triage',
-      description: 'Automated digital consent, insurance verification, and EHR pre-population cut clinical registration delays dramatically.',
-      source: 'Healthcare Information Management Review • 2025',
+      id: 'checkin-waiting-time',
+      badge: 'CHECK-IN',
+      value: '12 min',
+      label: 'Waiting Time',
+      description:
+        'A patient arrives at 9 a.m. and finishes registration at 9:12. Check which fields staff entered twice.',
+      source: 'Illustrative example • Webkorps',
       chartType: 'trend' as const,
     },
     {
-      id: 'diagnostics-ai',
-      badge: 'ACCURACY',
-      value: '94.2%',
-      label: 'AI Diagnostic Screening Assistance',
-      description: 'Computer vision and NLP engines assist radiologists and pathologists in prioritizing urgent triage queues.',
-      source: 'Nature Digital Medicine Review • 2025',
+      id: 'missing-reports',
+      badge: 'RECORDS',
+      value: '5',
+      label: 'Missing Reports',
+      description:
+        'Five visits begin without an expected report. Trace each missing result to its sending system.',
+      source: 'Illustrative example • Webkorps',
       chartType: 'bar' as const,
+    },
+    {
+      id: 'confirmed-appointments',
+      badge: 'FOLLOW-UP',
+      value: '18/20',
+      label: 'Confirmed Appointments',
+      description:
+        'Eighteen of 20 patients book the requested return visit. The other two need a call.',
+      source: 'Illustrative example • Webkorps',
+      chartType: 'donut' as const,
     },
   ],
 };
 
 /**
- * 2. Healthcare Ecosystem Stages (Horizontal Scroll)
+ * SECTION 03: From Patient Registration to Follow-Up Care
  */
 export interface HealthcareEcosystemStage {
   id: string;
@@ -73,421 +86,485 @@ export const HEALTHCARE_ECOSYSTEM_STAGES: HealthcareEcosystemStage[] = [
   {
     id: 'patient-intake-ehr',
     stepNumber: '01',
-    title: 'Patient Intake & Smart EHR',
+    title: 'Patient Intake & EHR',
     description:
-      'Self-service digital onboarding, insurance eligibility verification, digital medical history capture, and instant HL7/FHIR record sync.',
+      'Collect forms in advance and ask staff to verify changes before updating the patient record.',
     image: ehrImg,
   },
   {
-    id: 'clinical-diagnostics-telehealth',
+    id: 'consultations-diagnostics',
     stepNumber: '02',
-    title: 'Clinical Diagnostics & Telehealth',
+    title: 'Consultations & Diagnostics',
     description:
-      'HD secure WebRTC video consultations, integrated digital stethoscope telemetry, and automated clinical note transcription.',
+      'Bring referral notes and available results into the consultation, in person or by video.',
     image: clinicalImg,
   },
   {
-    id: 'smart-pharmacy',
+    id: 'pharmacy-management',
     stepNumber: '03',
-    title: 'Smart Pharmacy & Dispensing',
+    title: 'Pharmacy Management',
     description:
-      'Automated e-prescriptions (eRx), drug-drug interaction warning checks, automated refill routing, and medication adherence notifications.',
+      'Route signed prescriptions to the chosen pharmacy and send clarification requests back to the prescriber.',
     image: pharmacyImg,
   },
   {
-    id: 'ai-clinical-decision',
+    id: 'clinical-decision-support',
     stepNumber: '04',
-    title: 'AI Diagnostic Decision Support',
+    title: 'Clinical Decision Support',
     description:
-      'Deep learning models analyze radiological scans, lab values, and vitals history to flag critical anomalies for clinical teams.',
+      "Bring relevant findings to the clinician's attention with links to the original results.",
     image: aiHealthImg,
   },
   {
-    id: 'hospital-operations',
+    id: 'hospital-coordination',
     stepNumber: '05',
-    title: 'Hospital Bed & Staff Coordination',
+    title: 'Hospital Coordination',
     description:
-      'Real-time inpatient bed occupancy tracking, smart nurse scheduling, operating theater utilization, and discharge planning.',
+      'Update bed availability as teams confirm transfers, cleaning and discharge.',
     image: hospitalImg,
   },
   {
-    id: 'wearable-remote-monitoring',
+    id: 'remote-patient-monitoring',
     stepNumber: '06',
-    title: 'Remote Patient Monitoring (RPM)',
+    title: 'Remote Patient Monitoring',
     description:
-      'Continuous streaming of ECG, SpO2, blood pressure, and glucose monitors with automatic emergency threshold alerts.',
+      'Send home readings to the assigned care team and flag gaps in scheduled measurements.',
     image: healthcareHeroImg,
   },
 ];
 
 /**
- * 3. The Real Challenges in Healthcare Technology
+ * SECTION 04: What Slows Down Care Delivery
  */
-export interface HealthcareChallenge {
-  number: string;
-  title: string;
-  description: string;
-  impact: string;
-}
-
-export const HEALTHCARE_CHALLENGES: HealthcareChallenge[] = [
+export const HEALTHCARE_CHALLENGES = [
   {
     number: '01',
-    title: 'Siloed EHR Systems & Interoperability Barriers',
-    description:
-      'Disparate legacy hospital systems (Epic, Cerner, Allscripts) fail to share patient histories smoothly across care transitions.',
-    impact: 'Duplicated diagnostic lab tests, clinician administrative burnout, and dangerous gaps in longitudinal patient care.',
+    title: 'Disconnected Records',
+    description: 'A specialist receives a referral without the latest lab results.',
+    impact: 'Staff must request records again before the visit.',
   },
   {
     number: '02',
-    title: 'Strict Regulatory Compliance & Cyber Threat Surface',
-    description:
-      'Ransomware attacks targeting hospital databases and strict penalties for HIPAA and HITECH privacy breaches.',
-    impact: 'Millions in remediation costs, severe reputational loss, and operational shutdown during security incidents.',
+    title: 'Access and Privacy',
+    description: 'Staff move between departments but retain old permissions.',
+    impact: "Patients' records may remain accessible beyond the care team.",
   },
   {
     number: '03',
-    title: 'Administrative Overload & Clinician Burnout',
-    description:
-      'Doctors and nurses spend over 40% of their shifts entering data into clunky electronic medical record software instead of treating patients.',
-    impact: 'High staff turnover, delayed patient consultations, and increased risk of manual clinical documentation errors.',
+    title: 'Documentation Workload',
+    description: 'Clinicians retype information already collected at intake.',
+    impact: 'Notes take longer to complete after appointments.',
   },
   {
     number: '04',
-    title: 'Fragmented Medical Billing & High Claim Denial Rates',
-    description:
-      'Complex insurance coding (ICD-10, CPT) and manual prior-authorization workflows cause high initial claim rejection rates.',
-    impact: 'Months of delayed reimbursement, cash flow instability, and patient confusion over surprise bills.',
+    title: 'Claim Denials',
+    description: 'Eligibility and authorization details live outside billing.',
+    impact: 'Teams resubmit claims for avoidable omissions.',
   },
   {
     number: '05',
-    title: 'Inadequate Remote Patient Monitoring Infrastructure',
-    description:
-      'Lack of unified telemetry ingest pipelines to process continuous patient biometric data outside the hospital clinic.',
-    impact: 'Unnecessary hospital readmissions for chronic patients and missed early warning signs of acute decompensation.',
+    title: 'Home Monitoring Gaps',
+    description: 'Device readings stop arriving without a clear alert.',
+    impact: 'Staff cannot tell a connection issue from a missed reading.',
   },
   {
     number: '06',
-    title: 'Patient Portal Drop-Off & Low Engagement',
-    description:
-      'Poorly designed, unintuitive mobile apps discourage patients from reviewing test results, scheduling follow-ups, or taking medications.',
-    impact: 'Lower care protocol compliance, higher no-show appointment rates, and diminished clinical outcomes.',
+    title: 'Portal Accessibility',
+    description: 'Complex sign-in and forms discourage patients from finishing registration.',
+    impact: 'More patients need telephone support.',
   },
 ];
 
 /**
- * 4. Healthcare AI Capabilities
+ * SECTION 05: Healthcare Software for Providers and Digital Health Teams
  */
-export interface HealthcareAIUseCase {
-  id: string;
-  number: string;
-  title: string;
-  problem: string;
-  aiApproach: string;
-  integrations: string;
-  benefit: string;
-}
-
-export const HEALTHCARE_AI_USE_CASES: HealthcareAIUseCase[] = [
+export const HEALTHCARE_CAPABILITIES: CapabilityItem[] = [
   {
-    id: 'ai-clinical-notes',
+    id: 'telemedicine-platforms',
     number: '01',
-    title: 'Ambient Clinical Voice Documentation',
-    problem: 'Physicians spend hours after clinical rounds typing notes into EHR systems, leading to exhaustion.',
-    aiApproach: 'Specialized clinical LLMs listen to patient-doctor dialogue and automatically generate structured SOAP notes.',
-    integrations: 'HL7/FHIR EHR gateways, mobile dictation microphones, and Cerner/Epic API adapters.',
-    benefit: 'Saves 2+ hours per physician shift while capturing 99.1% of billing-relevant clinical details.',
+    title: 'Telemedicine Platforms',
+    description:
+      'Manage bookings, video consultations and follow-up instructions through a patient portal with accessible alternatives.',
+    image: clinicalImg,
+    imageAlt: 'Telemedicine platforms 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/services/mobile-app-development',
   },
   {
-    id: 'diagnostic-imaging',
+    id: 'ehr-integration',
     number: '02',
-    title: 'Computer Vision Triage for Imaging',
-    problem: 'Emergency departments face imaging backlogs where critical hemorrhages or fractures wait hours for radiologist review.',
-    aiApproach: 'Convolutional neural networks scan incoming CT and X-ray DICOM slices to flag life-threatening anomalies instantly.',
-    integrations: 'PACS networks, DICOM imaging servers, and emergency triage notification monitors.',
-    benefit: 'Reduces time-to-diagnosis for acute trauma and stroke from hours to under 4 minutes.',
+    title: 'EHR Integration',
+    description:
+      'Exchange appointments, results and clinical documents using HL7 or FHIR interfaces supported by your systems.',
+    image: ehrImg,
+    imageAlt: 'EHR integration 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/services/mobile-app-development',
   },
   {
-    id: 'predictive-readmission',
+    id: 'pharmacy-eprescribing',
     number: '03',
-    title: 'Predictive Hospital Readmission Scoring',
-    problem: 'Hospitals incur significant penalty fines when chronic heart failure or COPD patients are readmitted within 30 days.',
-    aiApproach: 'Ensemble machine learning evaluates vitals trends, lab markers, and social determinants to predict relapse risk.',
-    integrations: 'Hospital discharge records, outpatient medication adherence feeds, and home telemetry.',
-    benefit: 'Reduces 30-day preventable readmissions by 32% through targeted post-discharge outreach.',
+    title: 'Pharmacy & e-Prescribing',
+    description:
+      'Track prescription changes and refill requests from clinician approval to pharmacy confirmation.',
+    image: pharmacyImg,
+    imageAlt: 'Pharmacy and e-Prescribing 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/services/mobile-app-development',
   },
   {
-    id: 'automated-prior-auth',
+    id: 'remote-patient-monitoring',
     number: '04',
-    title: 'Automated Prior Authorization Engine',
-    problem: 'Manual insurance prior authorizations take weeks of faxing documents, delaying critical patient treatments.',
-    aiApproach: 'NLP parsers extract clinical necessity criteria from patient charts and auto-submit electronic payer requests.',
-    integrations: 'Payer clearinghouses, X12 278 EDI transactions, and electronic medical record charts.',
-    benefit: 'Prior authorization turnaround reduced from 7 business days to under 15 minutes.',
+    title: 'Remote Patient Monitoring',
+    description:
+      'Connect supported home devices, identify missing readings and assign follow-up tasks to the care team.',
+    image: healthcareHeroImg,
+    imageAlt: 'Remote patient monitoring 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/services/mobile-app-development',
   },
   {
-    id: 'patient-triage-chatbot',
+    id: 'clinical-decision-support',
     number: '05',
-    title: 'GenAI Patient Navigation & Triage',
-    problem: 'After-hours call lines are inundated with non-urgent queries, overwhelming triage nursing desks.',
-    aiApproach: 'Clinically calibrated conversational AI guides patients through evidence-based triage protocols.',
-    integrations: 'Scheduling engine, telemedicine queue, and secure patient portal messaging.',
-    benefit: 'Provides 24/7 symptom guidance and directs 45% of non-emergent inquiries to scheduled telehealth slots.',
+    title: 'Clinical Decision Support',
+    description:
+      'Present relevant observations and their sources alongside the patient record for clinician review.',
+    image: aiHealthImg,
+    imageAlt: 'Clinical decision support 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/services/mobile-app-development',
   },
   {
-    id: 'drug-interaction-guard',
+    id: 'medical-billing-software',
     number: '06',
-    title: 'AI Medication Safety & Dosing Engine',
-    problem: 'Polypharmacy in elderly patients frequently causes dangerous adverse drug events (ADEs).',
-    aiApproach: 'Knowledge graphs cross-reference active prescriptions, renal function lab data, and genetic markers in real time.',
-    integrations: 'E-prescribing (Surescripts), laboratory information systems (LIS), and genetic registries.',
-    benefit: 'Eliminates preventable prescription conflicts and optimizes dosing based on patient organ function.',
+    title: 'Medical Billing Software',
+    description:
+      'Check eligibility, track prior authorizations and organize rejected claims by reason and next action.',
+    image: hospitalImg,
+    imageAlt: 'Medical billing software 3D illustration',
+    ctaLabel: 'Know More',
+    ctaHref: '/services/mobile-app-development',
   },
 ];
 
 /**
- * 5. Domain-Specific Solutions for Healthcare Business Models
+ * SECTION 06: How AI Supports Clinical and Administrative Teams
+ */
+export const HEALTHCARE_AI_USE_CASES = [
+  {
+    id: 'clinical-documentation',
+    number: '01',
+    title: 'Clinical Documentation',
+    problem: 'Notes take time after each consultation.',
+    aiApproach: 'With consent, draft the visit summary for correction and signature.',
+    integrations: 'Visit audio and encounter template',
+    benefit: 'Editing time and material omissions',
+  },
+  {
+    id: 'imaging-worklists',
+    number: '02',
+    title: 'Imaging Worklists',
+    problem: 'Urgent studies may wait in a busy queue.',
+    aiApproach: 'Flag studies for radiologist review under a validated local protocol.',
+    integrations: 'Imaging archive and worklist',
+    benefit: 'Review delay and missed urgent studies',
+  },
+  {
+    id: 'discharge-planning',
+    number: '03',
+    title: 'Discharge Planning',
+    problem: 'Patients may need extra support after discharge.',
+    aiApproach: 'Highlight documented follow-up needs for care coordinator review.',
+    integrations: 'Care plans and prior admissions',
+    benefit: 'Completed follow-ups by patient group',
+  },
+  {
+    id: 'prior-authorization',
+    number: '04',
+    title: 'Prior Authorization',
+    problem: 'Requests stall when records are incomplete.',
+    aiApproach: 'Compare the submission with payer requirements and list missing documents.',
+    integrations: 'Payer rules and referral records',
+    benefit: 'Requests returned for missing information',
+  },
+  {
+    id: 'patient-navigation',
+    number: '05',
+    title: 'Patient Navigation',
+    problem: 'Patients struggle to find the right department.',
+    aiApproach: 'Answer scheduling questions from approved guidance and route symptoms to clinical staff.',
+    integrations: 'Service directory and scheduling rules',
+    benefit: 'Successful handoffs',
+  },
+  {
+    id: 'medication-review',
+    number: '06',
+    title: 'Medication Review',
+    problem: 'Medication lists differ across visits.',
+    aiApproach: 'Highlight discrepancies for a pharmacist to resolve before sign-off.',
+    integrations: 'Prescription and dispensing records',
+    benefit: 'Unresolved discrepancies',
+  },
+];
+
+/**
+ * SECTION 07: Healthcare Software for Different Care Settings
  */
 export const HEALTHCARE_BUSINESS_DOMAINS: DomainSolutionItem[] = [
   {
     id: 'hospitals-health-systems',
     name: 'Hospitals & Health Systems',
-    badge: 'ENTERPRISE INPATIENT',
-    solutionTitle: 'Unified Hospital Operations & Enterprise EHR Interoperability',
-    challenge:
-      'Large health systems with multiple hospital campuses struggle with disjointed workflows, uneven bed utilization, and fragmented patient handoffs.',
+    badge: 'HOSPITALS & HEALTH SYSTEMS',
+    solutionTitle: 'Connected Care Across Departments',
+    challenge: 'A patient transfer can leave orders and results in separate systems.',
     engineering:
-      'We architect centralized digital control centers connecting EHRs, telemetry monitors, pharmacy dispensing, and surgical suite scheduling into a unified pane.',
+      "We connect admission, transfer and discharge events to the receiving team's worklist.",
     bulletPoints: [
-      'Bidirectional HL7/FHIR integration across Epic, Cerner, and specialized departmental software.',
-      'Real-time bed management algorithms reducing emergency department boarding time by 40%.',
-      'HIPAA and SOC 2 Type II certified zero-trust security architecture protecting PHI.',
+      'Match patient records',
+      'Track pending investigations',
+      'Assign discharge tasks',
     ],
   },
   {
-    id: 'telehealth-virtual-care',
-    name: 'Telehealth & Digital Health Startups',
-    badge: 'VIRTUAL CLINIC',
-    solutionTitle: 'HIPAA-Compliant WebRTC Telemedicine & Patient Portals',
-    challenge:
-      'Digital clinics require frictionless patient onboarding, high-definition video calls on low bandwidth, and instant e-prescription routing.',
-    engineering:
-      'Webkorps builds white-label virtual care platforms with sub-second appointment scheduling, in-call screen sharing, digital intake forms, and automated billing.',
+    id: 'telehealth-providers',
+    name: 'Telehealth Providers',
+    badge: 'TELEHEALTH PROVIDERS',
+    solutionTitle: 'Virtual Visits and Continuity of Care',
+    challenge: 'An online visit ends with no clear route to follow-up.',
+    engineering: 'We connect booking, video and after-visit tasks in one patient journey.',
     bulletPoints: [
-      'Peer-to-peer encrypted WebRTC video sessions with adaptive bitrates for mobile devices.',
-      'Integrated e-prescriptions (eRx) routed instantly to over 65,000 retail and mail-order pharmacies.',
-      'Automated credit card and insurance copay collection with PCI-DSS compliance.',
+      'Confirm visit readiness',
+      'Share signed instructions',
+      'Arrange the next appointment',
     ],
   },
   {
-    id: 'medtech-rpm',
-    name: 'MedTech & Remote Patient Monitoring (RPM)',
-    badge: 'IOT BIOMETRICS',
-    solutionTitle: 'Connected Medical Device Telemetry & RPM Dashboards',
-    challenge:
-      'Medical hardware manufacturers need FDA/HIPAA compliant cloud infrastructure to ingest, store, and visualize patient sensor data continuously.',
+    id: 'medtech-remote-care',
+    name: 'MedTech & Remote Care',
+    badge: 'MEDTECH & REMOTE CARE',
+    solutionTitle: 'Device Data for Care Teams',
+    challenge: 'A dashboard full of readings makes missing information hard to see.',
     engineering:
-      'We engineer Bluetooth Low Energy (BLE) and cellular IoT device ingest pipelines capable of streaming millions of biometric data points with real-time alerting.',
+      'We link devices to the correct patient and show staff which readings need review.',
     bulletPoints: [
-      'Sub-second critical threshold alerts sent directly to on-call clinician pagers and smartphones.',
-      'Automated CMS RPM billing code generation (CPT 99453, 99454, 99457) maximizing practice revenue.',
-      'Encrypted cloud time-series storage designed for clinical research and longitudinal analysis.',
+      'Register supported devices',
+      'Flag gaps in transmission',
+      'Record staff follow-up',
     ],
   },
 ];
 
 /**
- * 6. Core Capabilities
+ * SECTION 08: Why Webkorps Is Your Trusted Partner for Cutting-Edge Healthcare Software Development Solutions
  */
-export const HEALTHCARE_CAPABILITIES: CapabilityItem[] = [
+export const HEALTHCARE_PARTNER_CAPABILITIES: PartnerCapabilityRow[] = [
   {
-    id: 'telehealth-platform',
     number: '01',
-    title: 'HIPAA-Compliant Telemedicine Platforms',
+    title: 'Industry Expertise',
     description:
-      'Secure, high-definition video consultation suites with digital triage, document exchange, and automated clinical summaries.',
-    image: clinicalImg,
-    imageAlt: 'HIPAA compliant telemedicine platform 3D illustration',
-    ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+      '10+ years of experience in developing EHR, telemedicine, and healthcare management solutions.',
   },
   {
-    id: 'ehr-integration',
     number: '02',
-    title: 'EHR & FHIR/HL7 Interoperability',
+    title: 'Proven Track Record',
     description:
-      'Unified API gateways connecting legacy hospital medical records with modern cloud applications, patient apps, and laboratory systems.',
-    image: ehrImg,
-    imageAlt: 'HL7 and FHIR EHR interoperability architecture 3D illustration',
-    ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+      'Successfully delivered 250+ custom healthcare solutions, enhancing patient care and system efficiency.',
   },
   {
-    id: 'smart-pharmacy-rx',
     number: '03',
-    title: 'Smart Pharmacy & e-Prescribing (eRx)',
+    title: 'End-to-End Healthcare Solutions',
     description:
-      'Automated electronic prescription routing, formulary checking, drug interaction warnings, and prescription status tracking.',
-    image: pharmacyImg,
-    imageAlt: 'Electronic prescription and smart pharmacy platform 3D illustration',
-    ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+      'Custom EMR, telemedicine, and remote monitoring software for seamless healthcare system integration.',
   },
   {
-    id: 'rpm-iot',
     number: '04',
-    title: 'Remote Patient Monitoring & IoT',
+    title: 'AI & Predictive Analytics',
     description:
-      'Cellular and BLE device telemetry pipelines connecting glucometers, blood pressure cuffs, and ECG patches to clinical dashboards.',
-    image: healthcareHeroImg,
-    imageAlt: 'Remote patient monitoring and medical IoT telemetry 3D illustration',
-    ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+      'AI-driven insights for predictive diagnostics, personalized treatment, and workflow automation.',
   },
   {
-    id: 'clinical-ai',
     number: '05',
-    title: 'Clinical AI & Diagnostic Decision Engines',
+    title: 'Regulatory Compliance & Security',
     description:
-      'Machine learning algorithms supporting medical imaging anomaly detection, ambient SOAP transcription, and patient risk stratification.',
-    image: aiHealthImg,
-    imageAlt: 'Clinical artificial intelligence and diagnostic algorithms 3D illustration',
-    ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+      'Ensures HIPAA, GDPR, and global healthcare compliance with advanced security and encryption.',
   },
   {
-    id: 'medical-billing',
     number: '06',
-    title: 'Revenue Cycle Management & Medical Billing',
+    title: 'Scalable & Customizable Solutions',
+    description: 'Future-ready healthcare software with robust security and flexible scalability.',
+  },
+  {
+    number: '07',
+    title: 'Seamless System Integration',
     description:
-      'Automated claim scrubbing, insurance eligibility verification, electronic prior authorizations, and patient payment collection.',
-    image: hospitalImg,
-    imageAlt: 'Revenue cycle management and healthcare billing 3D illustration',
-    ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+      'Interoperable solutions integrating with EHR, EMR, medical devices, and third-party applications.',
+  },
+  {
+    number: '08',
+    title: 'Telemedicine & Remote Healthcare',
+    description:
+      'Secure virtual consultations, AI-driven patient engagement, and telehealth solutions for enhanced remote healthcare accessibility.',
+  },
+  {
+    number: '09',
+    title: 'Cloud & On-Premise Deployment',
+    description:
+      'Choose between cloud-based or on-premise healthcare software for scalability, security, and operational flexibility.',
+  },
+  {
+    number: '10',
+    title: 'Workflow Automation & Cost Savings',
+    description:
+      'Automate scheduling, billing, and claims management to reduce manual workload, improve efficiency, and lower costs.',
+  },
+  {
+    number: '11',
+    title: '24/7 Support & Maintenance',
+    description:
+      'Dedicated healthcare IT support for continuous maintenance and system optimization.',
   },
 ];
 
 /**
- * 7. Partner Capabilities
+ * SECTION 09: Building Secure and Compliant Solutions Our Healthcare Software Development Process
  */
-export const HEALTHCARE_PARTNER_CAPABILITIES = [
+export const HEALTHCARE_PROCESS_STEPS: DeliveryProcessStep[] = [
   {
-    number: '01',
-    title: 'HIPAA, HITECH & SOC 2 Type II Security',
+    ...PROVEN_DELIVERY_STEPS[0],
+    id: 'hc-discovery-strategy',
+    stepNumber: 1,
+    title: '01. Discovery and Strategy',
     description:
-      'Strict Zero-Trust security policies, field-level database encryption for Protected Health Information (PHI), and comprehensive BAA support.',
-    highlight: 'Zero-Trust PHI Data Protection',
+      'We assess business objectives, regulatory compliance, and technology needs to craft a tailored healthcare software strategy.',
   },
   {
-    number: '02',
-    title: 'HL7, FHIR & USCDI Interoperability',
+    ...PROVEN_DELIVERY_STEPS[1],
+    id: 'hc-design-prototyping',
+    stepNumber: 2,
+    title: '02. Design and Prototyping',
     description:
-      'Deep expertise implementing SMART-on-FHIR apps and bidirectional synchronization with Epic, Cerner, MEDITECH, and Athenahealth.',
-    highlight: 'SMART-on-FHIR Certified Interconnect',
+      'Our experts create intuitive, accessible interfaces for seamless user experiences in patient care and medical workflows.',
   },
   {
-    number: '03',
-    title: 'Medical Device & Telemetry Engineering',
+    ...PROVEN_DELIVERY_STEPS[2],
+    id: 'hc-development-integration',
+    stepNumber: 3,
+    title: '03. Development and Integration',
     description:
-      'High-reliability IoT pipelines ingesting millions of telemetry readings from FDA-cleared biometric sensors with sub-second alert triggers.',
-    highlight: 'FDA-Aligned Connected IoT Pipelines',
+      'We build scalable, AI-powered, and interoperable healthcare solutions, ensuring seamless EHR, telehealth, and cloud integrations.',
   },
   {
-    number: '04',
-    title: 'Clinical Workflow Optimization',
+    ...PROVEN_DELIVERY_STEPS[3],
+    id: 'hc-testing-qa',
+    stepNumber: 4,
+    title: '04. Testing and Quality Assurance',
     description:
-      'User experiences engineered hand-in-hand with doctors and nursing professionals to reduce charting fatigue and clicks per patient visit.',
-    highlight: '50% Fewer Clicks per Patient Encounter',
+      'Our rigorous testing ensures HIPAA, GDPR, and FDA compliance while optimizing security, performance, and usability.',
   },
   {
-    number: '05',
-    title: '24/7 High-Availability Clinical Support',
+    ...PROVEN_DELIVERY_STEPS[4],
+    id: 'hc-deployment-launch',
+    stepNumber: 5,
+    title: '05. Deployment and Launch',
     description:
-      'Around-the-clock site reliability engineering guaranteeing 99.999% uptime for life-critical healthcare services and urgent care platforms.',
-    highlight: '99.999% Critical Care System Uptime',
+      'We ensure seamless deployment with EHR/EMR integration, telemedicine platforms, and medical devices for uninterrupted operations.',
+  },
+  {
+    ...PROVEN_DELIVERY_STEPS[5],
+    id: 'hc-ongoing-support',
+    stepNumber: 6,
+    title: '06. Ongoing Support and Maintenance',
+    description:
+      'We provide 24/7 support, system updates, and AI-driven enhancements to ensure security, efficiency, and long-term scalability.',
   },
 ];
 
 /**
- * 8. Measurable Business Outcomes
+ * SECTION 10: Measuring Improvements in Care Delivery
  */
 export const HEALTHCARE_OUTCOMES: OutcomeItem[] = [
   {
-    id: 'intake-speed',
+    id: 'registration-time',
     number: '01',
-    title: '65% Faster Patient Registration',
+    title: '01. Registration Time',
     description:
-      'Self-service digital onboarding and automated insurance verification eliminate clipboard paperwork and waiting room congestion.',
-    image: ehrImg,
-    imageAlt: 'Faster patient registration and digital intake 3D illustration',
+      'Measure the time from check-in to completed registration for digital and assisted visits.',
+    image: automateImg,
+    imageAlt: 'Registration time measurement 3D illustration',
   },
   {
-    id: 'claim-denial-reduction',
+    id: 'claim-quality',
     number: '02',
-    title: '42% Lower Insurance Claim Denials',
+    title: '02. Claim Quality',
     description:
-      'Automated coding validation and electronic prior authorizations dramatically reduce rejected claims and accelerate clinic cash flow.',
-    image: hospitalImg,
-    imageAlt: 'Insurance claim denial reduction 3D illustration',
+      'Track claims returned for missing fields or documentation and identify where the information was lost.',
+    image: smarterDecisionsImg,
+    imageAlt: 'Claim quality tracking 3D illustration',
   },
   {
-    id: 'physician-time-saved',
+    id: 'clinical-documentation',
     number: '03',
-    title: '2+ Hours Saved per Doctor Shift',
+    title: '03. Clinical Documentation',
     description:
-      'Ambient clinical AI documentation and automated prescription refills eliminate after-hours pajama time for clinical practitioners.',
-    image: clinicalImg,
-    imageAlt: 'Physician time savings and ambient charting 3D illustration',
+      'Compare time spent finalizing visit notes with the number of corrections clinicians make.',
+    image: seamlessExpImg,
+    imageAlt: 'Clinical documentation workflow 3D illustration',
   },
   {
-    id: 'reduced-readmissions',
+    id: 'continuity-of-care',
     number: '04',
-    title: '32% Decrease in Preventable Readmissions',
+    title: '04. Continuity of Care',
     description:
-      'Remote biometric monitoring and automated medication adherence reminders detect patient decline before emergency intervention is required.',
-    image: healthcareHeroImg,
-    imageAlt: 'Reduced hospital readmissions with remote monitoring 3D illustration',
+      'Check whether patients complete scheduled follow-ups and review reasons for missed appointments.',
+    image: scaleLimitsImg,
+    imageAlt: 'Continuity of care follow-up 3D illustration',
   },
 ];
 
 /**
- * 9. Frequently Asked Questions
+ * SECTION 13: Everything You Need to Know: Healthcare Software Development FAQs
  */
 export const HEALTHCARE_FAQS: FAQItemData[] = [
   {
-    id: 'faq-1',
-    question: 'How do you ensure HIPAA compliance when developing healthcare software?',
+    id: 'hc-faq-1',
+    question: 'What is healthcare software development, and why is it essential?',
     answer:
-      'All our healthcare solutions are built strictly adhering to HIPAA and HITECH security standards. We enforce end-to-end TLS 1.3 data encryption in transit, AES-256 field-level encryption for PHI at rest, role-based access control (RBAC), multi-factor authentication, automated session termination, and immutable audit logs that record every PHI access event.',
+      'Healthcare software development involves creating custom digital solutions, like telehealth platforms, AI diagnostics, and patient management systems, to enhance efficiency, patient care, and regulatory compliance in the medical industry.',
     isApproved: true,
   },
   {
-    id: 'faq-2',
-    question: 'Can you integrate custom software with our existing EHR (Epic, Cerner, etc.)?',
+    id: 'hc-faq-2',
+    question: 'How much does it cost to develop healthcare software?',
     answer:
-      'Yes. We specialize in HL7 v2, v3, and modern HL7 FHIR (Fast Healthcare Interoperability Resources) integrations. We build SMART-on-FHIR applications, custom RESTful gateways, and direct database synchronizers with major EHR providers including Epic Systems, Cerner/Oracle Health, Athenahealth, and Allscripts.',
+      'The cost varies based on complexity, features, security, and integrations. A basic healthcare app starts at $50,000, while an advanced AI-powered or cloud-based solution can exceed $150,000.',
     isApproved: true,
   },
   {
-    id: 'faq-3',
-    question: 'What protocols do you use for secure telemedicine video consultations?',
+    id: 'hc-faq-3',
+    question: 'Why is HIPAA compliance crucial in healthcare applications?',
     answer:
-      'Our telemedicine platforms utilize encrypted WebRTC protocols featuring SRTP (Secure Real-time Transport Protocol) and DTLS encryption. We implement adaptive bitrate streaming, fallback TURN/STUN servers, and bandwidth optimization so clinicians can hold uninterrupted video calls even over mobile cellular networks.',
+      'HIPAA compliance protects patient data, ensures privacy, and prevents security breaches. Without it, healthcare apps risk legal penalties and loss of trust from users and stakeholders.',
     isApproved: true,
   },
   {
-    id: 'faq-4',
-    question: 'Can your platform connect to remote patient monitoring (RPM) medical devices?',
+    id: 'hc-faq-4',
+    question: 'Which platform is ideal for healthcare app development - iOS or Android?',
     answer:
-      'Yes. We build IoT ingest bridges for Bluetooth Low Energy (BLE) and cellular-enabled health devices, including blood pressure monitors, pulse oximeters, continuous glucose monitors (CGMs), and digital weight scales, with automated CMS billing code generation for RPM services.',
+      'iOS offers robust security and seamless Apple HealthKit integration, while Android provides wider reach and flexible customization. We recommend cross-platform healthcare applications for broader user accessibility.',
     isApproved: true,
   },
   {
-    id: 'faq-5',
-    question: 'What is the typical timeframe to launch a custom healthcare application?',
+    id: 'hc-faq-5',
+    question: 'Can healthcare apps integrate with IoT and wearables?',
     answer:
-      'A production-ready MVP for a HIPAA-compliant patient portal or telemedicine application typically requires 12 to 16 weeks, including security threat modeling, compliance audits, and third-party EHR integration testing.',
+      'Yes, our healthcare apps seamlessly connect with smart wearables and IoT devices, enabling real-time health tracking, remote monitoring, and predictive analytics.',
+    isApproved: true,
+  },
+  {
+    id: 'hc-faq-6',
+    question: 'Do you develop AI-powered healthcare solutions?',
+    answer:
+      'Absolutely! We build AI-driven healthcare apps with predictive analytics, automated diagnostics, chatbot assistance, and machine learning algorithms to optimize medical decision-making.',
     isApproved: true,
   },
 ];

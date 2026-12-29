@@ -146,12 +146,22 @@ export interface IndustryPageConfig {
   techStackTitle2: string;
   techStackSubtitle: string;
 
+  // Delivery Process (Optional overrides)
+  processTitle?: React.ReactNode;
+  processSubtitle?: string;
+  processSteps?: any[];
+
+  // Testimonials (Optional overrides)
+  testimonialsTitle?: React.ReactNode;
+  testimonialsSubtitle?: string;
+
   // FAQ
   faqTitle: React.ReactNode;
   faqSubtitle: string;
   faqs: FAQItemData[];
   ctaTitle: string;
   ctaDesc: string;
+  ctaButtonText?: string;
 }
 
 export const IndustryDetailView: React.FC<{ config: IndustryPageConfig }> = ({ config }) => {
@@ -278,7 +288,11 @@ export const IndustryDetailView: React.FC<{ config: IndustryPageConfig }> = ({ c
         />
 
         {/* SECTION 09: Delivery Process */}
-        <ProvenDeliveryProcess />
+        <ProvenDeliveryProcess
+          title={config.processTitle}
+          subtitle={config.processSubtitle}
+          steps={config.processSteps}
+        />
 
         {/* SECTION 10: Measurable Outcomes */}
         <ServiceOutcomes
@@ -298,7 +312,10 @@ export const IndustryDetailView: React.FC<{ config: IndustryPageConfig }> = ({ c
 
         {/* SECTION 12: Trust & Testimonials */}
         <BrandTrustStrip variant="services" />
-        <ClientTestimonials />
+        <ClientTestimonials
+          title={config.testimonialsTitle}
+          subtitle={config.testimonialsSubtitle}
+        />
 
         {/* SECTION 13: FAQ & CTA */}
         <FAQ
@@ -310,7 +327,7 @@ export const IndustryDetailView: React.FC<{ config: IndustryPageConfig }> = ({ c
           ctaProps={{
             title: config.ctaTitle,
             desc: config.ctaDesc,
-            buttonText: 'Discuss Your Project',
+            buttonText: config.ctaButtonText || 'Discuss Your Project',
             buttonHref: '/contact-us',
           }}
         />

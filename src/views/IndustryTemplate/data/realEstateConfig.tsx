@@ -10,14 +10,21 @@ import stage4Img from '../../../assets/industries/real-estate/ecosystem/stage-4.
 import stage5Img from '../../../assets/industries/real-estate/ecosystem/stage-5.png';
 import stage6Img from '../../../assets/industries/real-estate/ecosystem/stage-6.png';
 
+import automateImg from '../../../assets/Webkorps 3/custom-software-development/outcomes/01-automate-business-operations.png';
+import smarterDecisionsImg from '../../../assets/Webkorps 3/custom-software-development/outcomes/02-make-smarter-business-decisions.png';
+import seamlessExpImg from '../../../assets/Webkorps 3/custom-software-development/outcomes/03-create-connected-experiences.png';
+import scaleLimitsImg from '../../../assets/Webkorps 3/custom-software-development/outcomes/04-scale-with-confidence.png';
+
+import { PROVEN_DELIVERY_STEPS } from '../../../sections/custom-software/ProvenDeliveryProcess/provenDeliveryProcessData';
+
 export const realEstateConfig: IndustryPageConfig = {
-  seoTitle: 'Real Estate Software Development & PropTech Solutions | Webkorps',
+  seoTitle: 'Real Estate Software Development & Property Management | Webkorps',
   seoDescription:
-    'Build modern PropTech solutions: property management platforms, automated tenant portals, 3D digital twins, and AI real estate valuation.',
+    'Develop real estate platforms for listings, leasing, rent collection and maintenance with Webkorps. Connect residents and property teams.',
   canonicalUrl: 'https://www.webkorps.com/industries/real-estate',
 
-  badge: 'Real Estate & PropTech Solutions',
-  heroFirstWordPrefix: 'Smart',
+  badge: 'Real Estate Software Development',
+  heroFirstWordPrefix: 'Connect',
   heroFirstWordLetter: 'P',
   heroSvgPath: (
     <path
@@ -28,467 +35,610 @@ export const realEstateConfig: IndustryPageConfig = {
       strokeLinejoin="round"
     />
   ),
-  heroFirstWordSuffix: 'ropTech for',
+  heroFirstWordSuffix: 'roperty Listings,',
   heroTitleLine2: (
     <>
-      Connected <span className="wk-service-hero__title-accent">Real Estate Portfolios</span>
+      Leasing and <span className="wk-service-hero__title-accent">Management</span>
     </>
   ),
   heroDescription:
-    'Build modern PropTech solutions: property management platforms, automated tenant portals, 3D digital twins, and AI real estate valuation.',
-  ctaText: 'Discuss Your PropTech Project',
+    'Webkorps builds real estate platforms that keep listings current, simplify lease approvals and connect residents with the teams managing their properties.',
+  ctaText: 'Discuss Your Real Estate Project',
 
   statsTitle: (
     <>
-      Real Estate & PropTech <span className="wk-ind-stats__title-accent">at a Glance</span>
+      How a Property <span className="wk-ind-stats__title-accent">Portfolio Performs</span>
     </>
   ),
-  statsSubtitle: 'Critical metrics, automated leasing velocity, and occupancy optimization reshaping commercial and residential real estate.',
+  statsSubtitle:
+    'See how a property manager could review leasing, rent and maintenance across a sample 100-unit building.',
   statsData: {
     featured: {
-      badge: 'PROPTECH ADOPTION',
-      value: '72%+',
-      label: 'Digital Property Management',
-      description: 'Over 72% of commercial and multi-family property asset managers utilize digital leasing portals and connected smart building IoT.',
-      source: 'Urban Land Institute & JLL Global PropTech Outlook',
+      badge: 'OCCUPANCY',
+      value: '94%',
+      label: 'Occupied Units',
+      description:
+        'With 94 units occupied, the team can check which of the six remaining units are ready for tours.',
+      source: 'Illustrative example • Webkorps',
     },
     secondary: [
       {
-        id: 'lease-speed',
-        badge: 'VELOCITY',
-        value: '4x Faster',
-        label: 'Digital Lease Signing Cycle',
-        description: 'Automated tenant screening and digital lease execution compress closing times from weeks to under 48 hours.',
-        source: 'National Multifamily Housing Council (NMHC)',
+        id: 'time-to-signature',
+        badge: 'LEASING',
+        value: '3 days',
+        label: 'Time to Signature',
+        description:
+          'A lease sent on Monday and signed on Thursday takes three days. Track which approvals account for the wait.',
+        source: 'Illustrative example • Webkorps',
       },
       {
-        id: 'energy-reduction',
-        badge: 'SUSTAINABILITY',
-        value: '24% Saved',
-        label: 'HVAC Energy Cost Reduction',
-        description: 'Smart building sensor networks dynamically regulate heating, cooling, and lighting based on live foot-traffic density.',
-        source: 'US Green Building Council (USGBC) Report',
+        id: 'rent-received',
+        badge: 'COLLECTIONS',
+        value: '90/94',
+        label: 'Rent Received',
+        description:
+          'Ninety rent payments have cleared. Check pending bank transactions before following up on the remaining four.',
+        source: 'Illustrative example • Webkorps',
       },
       {
-        id: 'rent-collection',
-        badge: 'CASH FLOW',
-        value: '99.1%',
-        label: 'On-Time Rent Collection Rate',
-        description: 'Automated ACH payment auto-drafts and SMS rent reminders eliminate manual checks and overdue receivable queues.',
-        source: 'PropTech Financial Benchmark • 2025',
+        id: 'repair-response',
+        badge: 'MAINTENANCE',
+        value: '6 hrs',
+        label: 'Repair Response',
+        description:
+          'A request arrives at 9 a.m. and a technician attends at 3 p.m. Compare response times by urgency.',
+        source: 'Illustrative example • Webkorps',
       },
     ],
   },
 
   ecosystemTitle: (
     <>
-      How the Modern <span className="wk-ind-eco__title-accent">PropTech Ecosystem Works</span>
+      From Property Search to{' '}
+      <span className="wk-ind-eco__title-accent">Resident Services</span>
     </>
   ),
-  ecosystemSubtitle: 'From automated virtual tours and tenant screening to smart lease contracts, maintenance dispatch, and utility telemetry.',
+  ecosystemSubtitle:
+    'Give leasing, finance and maintenance teams a consistent view of each unit throughout the tenancy.',
   ecosystemStages: [
     {
-      id: 'digital-listing-tours',
+      id: 'listings-virtual-tours',
       stepNumber: '01',
-      title: 'Digital Listings & 3D Virtual Tours',
-      description: 'Photorealistic WebGL 3D property walkthroughs, floor plan configurators, and automated syndication across Zillow and MLS feeds.',
+      title: 'Listings & Virtual Tours',
+      description:
+        'Publish current availability alongside floor plans, photos and guided virtual tours.',
       image: stage1Img,
     },
     {
-      id: 'automated-screening',
+      id: 'rental-applications',
       stepNumber: '02',
-      title: 'AI Tenant Screening & Approval',
-      description: 'Instant credit bureau verification, automated employment income checks, and criminal background reporting in under 3 minutes.',
+      title: 'Rental Applications',
+      description:
+        'Collect supporting documents and flag missing fields for staff review against published criteria.',
       image: stage2Img,
     },
     {
-      id: 'digital-leasing',
+      id: 'lease-management',
       stepNumber: '03',
-      title: 'Digital Leases & e-Signatures',
-      description: 'Compliant lease drafting with dynamic municipal addendums, instant DocuSign/HelloSign integration, and automated deposit escrow.',
+      title: 'Lease Management',
+      description: 'Send approved lease terms for signature and keep a record of amendments.',
       image: stage3Img,
     },
     {
-      id: 'tenant-portal-payments',
+      id: 'rent-collection',
       stepNumber: '04',
-      title: 'Tenant Portal & Rent Collection',
-      description: 'Mobile apps for monthly ACH auto-pay, amenity room reservations, parcel delivery notifications, and concierge messaging.',
+      title: 'Rent Collection',
+      description:
+        'Show residents what they owe and apply cleared payments to the correct unit and lease.',
       image: stage4Img,
     },
     {
-      id: 'maintenance-dispatch',
+      id: 'maintenance-requests',
       stepNumber: '05',
-      title: 'Smart Maintenance Work Orders',
-      description: 'Photo-based maintenance ticketing, automated vendor dispatch, quote approval workflows, and digital invoicing.',
+      title: 'Maintenance Requests',
+      description:
+        'Accept photos, agree on access and update residents when a contractor confirms a visit.',
       image: stage5Img,
     },
     {
-      id: 'smart-building-iot',
+      id: 'building-operations',
       stepNumber: '06',
-      title: 'Smart Building IoT & Telemetry',
-      description: 'Connected smart thermostats, keyless RFID door access, water leak sensors, and automated energy sub-metering.',
+      title: 'Building Operations',
+      description:
+        'Connect equipment alerts to service history so engineers can see recurring faults.',
       image: stage6Img,
     },
   ],
 
   challengesTitle: (
     <>
-      Why Property Portfolios <span className="wk-ind-ch__title-accent">Get Complex</span>
+      Where Property Operations <span className="wk-ind-ch__title-accent">Lose Time</span>
     </>
   ),
-  challengesSubtitle: 'Disconnected property management software, paper leases, and uncoordinated maintenance contractors create high vacancy rates and slow rent reconciliation.',
+  challengesSubtitle:
+    'A change to one unit can affect a listing, a rent schedule and several teams at once.',
   challenges: [
     {
       number: '01',
-      title: 'Fragmented Property Management Systems',
-      description: 'Asset managers juggle disconnected platforms for accounting (Yardi/RealPage), CRM, and maintenance, creating data blindspots.',
-      impact: 'Delayed monthly financial reporting, duplicate data entry, and inaccurate occupancy metrics.',
+      title: 'Disconnected Property Records',
+      description: 'Listings and leases update on separate schedules.',
+      impact: 'Agents offer tours for units already under contract.',
     },
     {
       number: '02',
-      title: 'Slow Lease Turnaround & High Vacancy Costs',
-      description: 'Manual paper application reviews and slow back-and-forth email communications cause prospective tenants to lease elsewhere.',
-      impact: 'Extended vacant unit days, lost monthly rental income, and inflated tenant acquisition costs.',
+      title: 'Slow Lease Approvals',
+      description: 'Revised terms circulate in email attachments.',
+      impact: 'Tenants wait while staff confirm which version to sign.',
     },
     {
       number: '03',
-      title: 'Delayed Maintenance & Expensive Water Damage',
-      description: 'Undetected plumbing leaks and slow maintenance contractor dispatch result in extensive structural damage and tenant disputes.',
-      impact: 'Thousands in emergency remediation bills and high tenant turnover due to poor service ratings.',
+      title: 'Delayed Maintenance',
+      description: 'A leak report reaches a general inbox without a unit number.',
+      impact: 'Contractors lose time locating the fault.',
     },
     {
       number: '04',
-      title: 'Rising Building Energy Costs & ESG Mandates',
-      description: 'Unoptimized commercial HVAC systems run on empty office floors, violating local city carbon emission regulations.',
-      impact: 'Heavy municipal non-compliance penalty fines and inflated building operating expenses.',
+      title: 'Energy Costs',
+      description: 'Heating and cooling schedules continue after occupancy changes.',
+      impact: 'Managers pay to condition unused areas.',
     },
     {
       number: '05',
-      title: 'Manual Rent Reconciliation & Payment Delays',
-      description: 'Paper checks and mismatched wire transfers require property managers to spend days manually balancing ledgers each month.',
-      impact: 'High delinquency rates and delayed distributions to property fund investors.',
+      title: 'Unmatched Rent',
+      description: 'A bank transfer arrives without a lease reference.',
+      impact: 'Residents receive reminders for payments already made.',
     },
     {
       number: '06',
-      title: 'Lack of Real-Time Portfolio Analytics',
-      description: 'Real estate investment trusts (REITs) cannot forecast regional rent yields or maintenance CAPEX without tedious manual modeling.',
-      impact: 'Suboptimal acquisition decisions and missed opportunities to optimize rental yields.',
+      title: 'Portfolio Reporting',
+      description: 'Buildings use different definitions of occupancy and arrears.',
+      impact: 'Owners struggle to compare performance.',
     },
   ],
 
   capabilitiesTitle: (
     <>
-      Comprehensive Software for{' '}
-      <span className="wk-capabilities__title-accent">Modern Real Estate Enterprises</span>
+      Real Estate Software for{' '}
+      <span className="wk-capabilities__title-accent">
+        Owners, Agents and Property Managers
+      </span>
     </>
   ),
-  capabilitiesSubtitle: 'We engineer modular PropTech platforms for property management, tenant experience, and automated lease administration.',
+  capabilitiesSubtitle:
+    'Build a property management platform or connect an existing system to leasing, payments and building services.',
   capabilities: [
     {
-      id: 'property-management',
+      id: 'property-management-software',
       number: '01',
-      title: 'Property Management Platforms (PMS)',
-      description: 'Cloud platforms unifying tenant accounting, rent collection, lease administration, and owner disbursement reporting.',
-      image: realEstateHeroImg,
-      imageAlt: 'Property management system 3D illustration',
+      title: 'Property Management Software',
+      description:
+        'Manage listings, tenants, rent schedules and work orders from a common property record.',
+      image: stage1Img,
+      imageAlt: 'Property management software 3D illustration',
       ctaLabel: 'Know More',
-      ctaHref: '/contact-us',
+      ctaHref: '/services/custom-software-development',
     },
     {
-      id: 'tenant-experience',
+      id: 'resident-portals',
       number: '02',
-      title: 'Tenant Experience & Resident Apps',
-      description: 'White-label iOS/Android apps for keyless smart door entry, rent auto-pay, amenity booking, and community messaging.',
-      image: realEstate3dImg,
-      imageAlt: 'Resident and tenant experience app 3D illustration',
+      title: 'Resident Portals',
+      description:
+        'Let tenants download agreements, pay rent and choose a maintenance appointment from their phone.',
+      image: stage4Img,
+      imageAlt: 'Resident portals 3D illustration',
       ctaLabel: 'Know More',
-      ctaHref: '/contact-us',
+      ctaHref: '/services/custom-software-development',
     },
     {
-      id: '3d-virtual-tours',
+      id: 'virtual-property-tours',
       number: '03',
-      title: 'Interactive 3D Virtual Tours & Twins',
-      description: 'WebGL-powered interactive 3D digital floor plans, space planning tools, and immersive virtual unit walkthroughs.',
-      image: realEstateHeroImg,
-      imageAlt: '3D virtual tour and digital twin 3D illustration',
+      title: 'Virtual Property Tours',
+      description:
+        'Connect interactive floor plans and 3D tours to available units and viewing calendars.',
+      image: stage3Img,
+      imageAlt: 'Virtual property tours 3D illustration',
       ctaLabel: 'Know More',
-      ctaHref: '/contact-us',
+      ctaHref: '/services/custom-software-development',
     },
     {
-      id: 'smart-building-iot',
+      id: 'smart-building-systems',
       number: '04',
-      title: 'Smart Building IoT & Telemetry',
-      description: 'Sensors monitoring water leaks, indoor air quality (CO2/VOC), smart thermostat scheduling, and access control.',
-      image: realEstate3dImg,
-      imageAlt: 'Smart building IoT and sensor integration 3D illustration',
+      title: 'Smart Building Systems',
+      description:
+        'Route meter and equipment alerts to the engineer responsible for that building.',
+      image: stage6Img,
+      imageAlt: 'Smart building systems 3D illustration',
       ctaLabel: 'Know More',
-      ctaHref: '/contact-us',
+      ctaHref: '/services/custom-software-development',
     },
     {
-      id: 'commercial-leasing',
+      id: 'commercial-lease-management',
       number: '05',
-      title: 'Commercial Lease & Asset Management',
-      description: 'Tools for commercial lease comps, tenant stacking plans, CAM reconciliations, and debt amortization schedules.',
-      image: realEstateHeroImg,
-      imageAlt: 'Commercial lease and asset management 3D illustration',
+      title: 'Commercial Lease Management',
+      description:
+        'Track rent reviews, renewal options, service charges and notice dates across commercial units.',
+      image: stage2Img,
+      imageAlt: 'Commercial lease management 3D illustration',
       ctaLabel: 'Know More',
-      ctaHref: '/contact-us',
+      ctaHref: '/services/custom-software-development',
     },
     {
-      id: 'ai-valuation',
+      id: 'property-valuation-tools',
       number: '06',
-      title: 'AI Automated Valuation Models (AVM)',
-      description: 'Machine learning algorithms forecasting property valuations, rental yields, and neighborhood gentrification trends.',
-      image: realEstate3dImg,
-      imageAlt: 'AI automated valuation models 3D illustration',
+      title: 'Property Valuation Tools',
+      description:
+        'Show comparable sales and estimated value ranges with the assumptions an appraiser needs to verify.',
+      image: stage5Img,
+      imageAlt: 'Property valuation tools 3D illustration',
       ctaLabel: 'Know More',
-      ctaHref: '/contact-us',
+      ctaHref: '/services/custom-software-development',
     },
   ],
 
   aiTitle: (
     <>
-      Smarter <span className="wk-ind-ai__title-accent">Real Estate with AI</span>
+      AI for <span className="wk-ind-ai__title-accent">Property Management and Leasing</span>
     </>
   ),
-  aiSubtitle: 'AI predicts property valuations, automates tenant inquiries 24/7, and optimizes building energy efficiency.',
+  aiSubtitle:
+    'Help staff compare properties, review documents and respond to requests with the relevant evidence close at hand.',
   aiImage: realEstateHeroImg,
   aiUseCases: [
     {
-      id: 'ai-avm-valuation',
+      id: 'valuation-estimates',
       number: '01',
-      title: 'Predictive Automated Valuation (AVM)',
-      problem: 'Manual property appraisal comps take weeks and miss hyper-local micro-market price shifts.',
-      aiApproach: 'Gradient boosted algorithms evaluate neighborhood comps, school ratings, transit proximity, and market velocity.',
-      integrations: 'MLS transaction feeds, county tax assessor records, and GIS mapping layers.',
-      benefit: 'Delivers property valuations with under 2.8% median error in seconds.',
+      title: 'Valuation Estimates',
+      problem: 'Recent sales vary in size and condition.',
+      aiApproach:
+        'Rank comparable transactions and flag missing information for an appraiser.',
+      integrations: 'Verified sales and unit records',
+      benefit: 'Difference from reviewed valuations',
     },
     {
-      id: 'ai-leasing-assistant',
+      id: 'leasing-assistant',
       number: '02',
-      title: '24/7 AI Leasing Agent & Tour Booking',
-      problem: 'Over 55% of apartment listing inquiries arrive after business hours and go unanswered.',
-      aiApproach: 'Conversational AI answers tenant questions regarding pet policies and parking, instantly scheduling tours.',
-      integrations: 'Property CRM calendars, SMS messaging, and Zillow/Apartments.com inquiry webhooks.',
-      benefit: 'Engages 100% of after-hours leads and books 3x more confirmed property tours.',
+      title: 'Leasing Assistant',
+      problem: 'Tour requests arrive after office hours.',
+      aiApproach: 'Answer questions from the approved listing and offer open viewing slots.',
+      integrations: 'Listings and calendars',
+      benefit: 'Tours attended',
     },
     {
-      id: 'ai-hvac-optimization',
+      id: 'building-energy-planning',
       number: '03',
-      title: 'Autonomous Building HVAC Optimization',
-      problem: 'Commercial HVAC systems run at full capacity on empty floors, driving up carbon emissions and utility bills.',
-      aiApproach: 'Reinforcement learning balances weather forecasts, occupancy badge swipes, and solar heat gain.',
-      integrations: 'BMS building automation systems, smart thermostats, and weather forecast APIs.',
-      benefit: 'Reduces total building energy consumption by 24% without sacrificing tenant comfort.',
+      title: 'Building Energy Planning',
+      problem: 'Schedules miss changes in occupancy.',
+      aiApproach: 'Recommend settings within approved comfort limits for engineer review.',
+      integrations: 'Meters, schedules and weather',
+      benefit: 'Energy per occupied floor area',
     },
     {
-      id: 'ai-maintenance-triage',
+      id: 'maintenance-triage',
       number: '04',
-      title: 'Visual Maintenance Triage & Dispatch',
-      problem: 'Vague resident repair descriptions ("my sink is broken") lead to incorrect replacement parts and repeat truck rolls.',
-      aiApproach: 'Computer vision classifies uploaded resident photos, identifying pipe models and required repair tools.',
-      integrations: 'Resident mobile portal, plumbing supply catalogs, and contractor dispatch dispatchers.',
-      benefit: '82% first-time maintenance fix rate, eliminating unnecessary contractor visits.',
+      title: 'Maintenance Triage',
+      problem: 'Residents describe the same fault in different ways.',
+      aiApproach:
+        'Group reports by location and suggest the appropriate trade for staff confirmation.',
+      integrations: 'Photos and work orders',
+      benefit: 'Repeat visits',
     },
     {
-      id: 'ai-rent-optimization',
+      id: 'rental-forecasts',
       number: '05',
-      title: 'Dynamic Rental Yield Optimization',
-      problem: 'Static lease pricing results in vacant units during slow seasons and underpriced renewals during peak demand.',
-      aiApproach: 'Dynamic pricing models recalculate optimal asking rents daily based on submarket vacancy rates.',
-      integrations: 'Regional competitor vacancy scrapers, current portfolio rent rolls, and seasonal lease expirations.',
-      benefit: '6.5% average increase in net operating income (NOI) across multi-family portfolios.',
+      title: 'Rental Forecasts',
+      problem: 'Renewals and vacancies change expected income.',
+      aiApproach: "Model occupancy scenarios using the owner's historical leasing data.",
+      integrations: 'Lease dates and internal rent rolls',
+      benefit: 'Forecast error',
     },
     {
-      id: 'ai-lease-abstraction',
+      id: 'lease-review',
       number: '06',
-      title: 'Automated Commercial Lease Abstraction',
-      problem: 'Acquiring an office building requires manually reading hundreds of 80-page commercial lease contracts.',
-      aiApproach: 'Specialized legal LLMs extract key lease dates, termination clauses, CAM caps, and renewal rights in minutes.',
-      integrations: 'PDF lease archives, OCR document extractors, and Yardi/RealPage accounting software.',
-      benefit: 'Reduces commercial lease review due diligence time from 3 weeks to under 4 hours.',
+      title: 'Lease Review',
+      problem: 'Notice dates sit inside lengthy amendments.',
+      aiApproach: 'Extract dates and link each one to its clause for legal review.',
+      integrations: 'Signed leases and amendments',
+      benefit: 'Missed dates and corrections',
     },
   ],
 
   domainsTitle: (
     <>
-      PropTech Platforms for{' '}
-      <span className="wk-domain-sol__title-accent">Every Real Estate Sector</span>
+      Property Software for{' '}
+      <span className="wk-domain-sol__title-accent">Different Portfolios</span>
     </>
   ),
-  domainsSubtitle: 'Tailored solutions for multi-family residential, commercial office, and real estate investment funds.',
-  domainsEngineeringLabel: 'Webkorps PropTech Engineering',
+  domainsSubtitle:
+    'Select your portfolio type to see how the application supports day-to-day decisions.',
+  domainsEngineeringLabel: 'How Webkorps Helps',
   domains: [
     {
-      id: 'multifamily-residential',
-      name: 'Multi-Family Residential Portals',
+      id: 'residential-communities',
+      name: 'Residential Communities',
       badge: 'RESIDENTIAL COMMUNITIES',
-      solutionTitle: 'Digital Leasing, Resident Experience & Rent Collection',
-      challenge: 'Property managers handling hundreds of apartment units face high tenant turnover and administrative phone calls.',
-      engineering: 'We develop branded tenant portals with instant digital lease signing, automated ACH rent collection, and package lockers.',
+      solutionTitle: 'Leasing and Resident Services',
+      challenge: 'New residents often repeat information after signing a lease.',
+      engineering:
+        'We carry approved details into the resident portal and move-in checklist.',
       bulletPoints: [
-        '98%+ digital rent collection via automated ACH and debit card auto-draft.',
-        'Instant background and credit screening reducing application turnaround to under 5 minutes.',
-        'Smart package locker integrations with automated resident pickup SMS PINs.',
+        'Schedule inspections',
+        'Set up rent payments',
+        'Handle service requests',
       ],
     },
     {
-      id: 'commercial-office',
-      name: 'Commercial & Mixed-Use Properties',
-      badge: 'OFFICE & RETAIL ASSETS',
-      solutionTitle: 'Visitor Badging, Space Utilization & Energy Management',
-      challenge: 'Hybrid work patterns require flexible desk booking, tenant billing for after-hours HVAC, and seamless visitor badges.',
-      engineering: 'Webkorps builds connected commercial workplace apps with digital mobile keycards, room booking, and sub-metered billing.',
+      id: 'commercial-mixed-use',
+      name: 'Commercial & Mixed-Use',
+      badge: 'COMMERCIAL & MIXED-USE',
+      solutionTitle: 'Lease Terms and Tenant Billing',
+      challenge: 'Each occupier has different charges and notice periods.',
+      engineering:
+        'We connect contract clauses to billing schedules and reminders.',
       bulletPoints: [
-        'Smartphone NFC/Bluetooth door access eliminating plastic RFID keycards.',
-        'Real-time desk and meeting room occupancy sensors optimizing office square footage.',
-        'Automated tenant utility chargebacks based on actual after-hours energy usage.',
+        'Track rent reviews',
+        'Allocate shared expenses',
+        'Record signed amendments',
       ],
     },
     {
-      id: 'reit-investment',
-      name: 'REITs & Real Estate Investment Funds',
-      badge: 'PORTFOLIO INTELLIGENCE',
-      solutionTitle: 'Investor Portals, Capital Call Distribution & Asset Modeling',
-      challenge: 'Real estate private equity funds require secure investor dashboards, automated K-1 tax distribution, and portfolio yield metrics.',
-      engineering: 'We architect investor relations portals featuring automated distribution waterfall calculators, interactive portfolio maps, and compliance vaults.',
+      id: 'reits-investment-funds',
+      name: 'REITs & Investment Funds',
+      badge: 'REITS & INVESTMENT FUNDS',
+      solutionTitle: 'Portfolio Reporting for Investors',
+      challenge: 'Asset managers spend days consolidating figures from different operators.',
+      engineering: 'We standardize property reports and retain links to source records.',
       bulletPoints: [
-        'Automated distribution waterfalls calculating LP/GP split returns accurately.',
-        'Secure digital document rooms for quarterly investor reports and audited financials.',
-        'Real-time portfolio IRR and cash-on-cash yield tracking across multi-city assets.',
+        'Compare occupancy',
+        'Review operating income',
+        'Export reporting packs',
       ],
     },
   ],
 
   partnerTitle: (
     <>
-      Your PropTech{' '}
-      <span className="wk-ind-pt__title-accent">Technology Partner</span>
+      Webkorps: Your Trusted Partner for{' '}
+      <span className="wk-ind-pt__title-accent">Real Estate Software Development Solutions</span>
     </>
   ),
-  partnerSubtitle: 'We combine real estate domain knowledge with modern cloud, mobile, and IoT engineering.',
-  partnerImage: realEstateHeroImg,
+  partnerSubtitle:
+    'At Webkorps, we deliver custom real estate software solutions designed to optimize property management, automate transactions, and drive business growth. Our real estate software development expertise ensures seamless operations, enhanced decision-making, and superior efficiency for real estate agencies, brokers, and property managers.',
+  partnerImage: realEstate3dImg,
   partnerCapabilities: [
     {
       number: '01',
-      title: 'Seamless PMS & Accounting Integration',
-      description: 'Deep bidirectional API connectors with industry systems including Yardi Voyager, RealPage, Entrata, and AppFolio.',
-      highlight: 'Yardi, RealPage & Entrata Direct API',
+      title: 'Extensive Industry Expertise',
+      description:
+        'Proven 10+ years of experience in real estate software development services, delivering scalable solutions tailored to industry needs.',
     },
     {
       number: '02',
-      title: 'Bank-Grade Payment Security',
-      description: 'PCI-DSS Level 1 compliant digital rent collection supporting NACHA ACH verification, tokenized cards, and escrow accounts.',
-      highlight: 'PCI-DSS & NACHA Compliant Payments',
+      title: 'End-to-End Property Management Solutions',
+      description:
+        'Comprehensive real estate software solutions covering listings, lease tracking, tenant management, and financial automation.',
     },
     {
       number: '03',
-      title: 'Smart Building Hardware Agnostic',
-      description: 'Integrates with leading smart lock manufacturers (Salto, Brivo, Latch), thermostats (Honeywell, ecobee), and leak detectors.',
-      highlight: 'Open IoT Hardware Interoperability',
+      title: 'AI-Powered Market Analytics',
+      description:
+        'Leverage AI and predictive insights for property valuation, investment trends, and market forecasting.',
     },
     {
       number: '04',
-      title: 'Mobile-First Resident Design',
-      description: 'Award-winning user interfaces engineered specifically to delight residents and achieve 90%+ daily active adoption.',
-      highlight: '4.8+ Star App Store Rated UIs',
+      title: 'Seamless CRM & ERP Integration',
+      description:
+        'Enhance efficiency with custom real estate software development solutions that integrate with your existing business systems.',
     },
     {
       number: '05',
-      title: '24/7 Cloud Uptime & Resident SLAs',
-      description: 'High-availability infrastructure ensuring residents can always unlock doors, report emergencies, and pay rent on time.',
-      highlight: '99.99% Uptime SLA for Smart Access',
+      title: 'Customizable & Scalable Platforms',
+      description:
+        'Flexible real estate software development solutions tailored to evolving business needs and market trends.',
+    },
+    {
+      number: '06',
+      title: 'Immersive Virtual Tours & Smart Property Showcasing',
+      description:
+        'Enhance engagement with 3D virtual tours, AI-driven recommendations, and interactive property displays.',
+    },
+    {
+      number: '07',
+      title: 'Regulatory Compliance & Data Security',
+      description:
+        'Ensure secure transactions and legal adherence with automated compliance checks and advanced data protection.',
+    },
+    {
+      number: '08',
+      title: 'Cloud & On-Premise Deployment Options',
+      description:
+        'Choose from scalable cloud-based or on-premise real estate software solutions for maximum flexibility.',
+    },
+    {
+      number: '09',
+      title: 'Automated Workflows & Cost Optimization',
+      description:
+        'Boost productivity and reduce operational costs with AI-driven automation and workflow optimization.',
+    },
+    {
+      number: '10',
+      title: '24/7 Support & Continuous Maintenance',
+      description:
+        'Dedicated support ensures uninterrupted performance for real estate software development solutions.',
+    },
+  ],
+
+  processTitle: (
+    <>
+      Our Strategic Process for{' '}
+      <span className="wk-process__title-accent">
+        Developing Scalable Real Estate Software Solutions
+      </span>
+    </>
+  ),
+  processSubtitle:
+    'At Webkorps, we implement a strategic, agile-driven approach to real estate software development, ensuring efficiency, automation, and seamless scalability. Our advanced solutions empower businesses with AI-driven insights, streamlined property management, and future-ready digital transformation.',
+  processSteps: [
+    {
+      ...PROVEN_DELIVERY_STEPS[0],
+      id: 're-discovery-strategy',
+      stepNumber: 1,
+      title: '01. Discovery and Strategy',
+      description:
+        'We analyze business needs, industry trends, and compliance requirements to craft a tailored real estate software development plan.',
+    },
+    {
+      ...PROVEN_DELIVERY_STEPS[1],
+      id: 're-design-prototyping',
+      stepNumber: 2,
+      title: '02. Design and Prototyping',
+      description:
+        'Our team creates intuitive, user-friendly interfaces, ensuring seamless property browsing, management, and transaction experiences.',
+    },
+    {
+      ...PROVEN_DELIVERY_STEPS[2],
+      id: 're-development-integration',
+      stepNumber: 3,
+      title: '03. Development and Integration',
+      description:
+        'We develop AI-powered, cloud-enabled real estate solutions with CRM, MLS, and third-party service integrations for maximum efficiency.',
+    },
+    {
+      ...PROVEN_DELIVERY_STEPS[3],
+      id: 're-testing-qa',
+      stepNumber: 4,
+      title: '04. Testing and Quality Assurance',
+      description:
+        'Comprehensive testing ensures security, performance, and compliance, delivering a seamless and reliable real estate software experience.',
+    },
+    {
+      ...PROVEN_DELIVERY_STEPS[4],
+      id: 're-deployment-launch',
+      stepNumber: 5,
+      title: '05. Deployment and Launch',
+      description:
+        'We ensure smooth software adoption by integrating with CRMs, payment gateways, and property listing platforms for uninterrupted operations.',
+    },
+    {
+      ...PROVEN_DELIVERY_STEPS[5],
+      id: 're-ongoing-support',
+      stepNumber: 6,
+      title: '06. Ongoing Support and Maintenance',
+      description:
+        'Our team provides 24/7 support, security updates, and performance enhancements to keep your real estate software optimized and future-ready.',
     },
   ],
 
   outcomesTitle: (
     <>
-      Scale Portfolio Returns with <span className="wk-service-outcomes__title-accent">Connected PropTech</span>
+      Measure What Changes <span className="wk-service-outcomes__title-accent">Across Your Portfolio</span>
     </>
   ),
-  outcomesSubtitle: '4x faster leasing cycles, 24% lower energy utility overhead, and 99.1% on-time automated rent collection.',
+  outcomesSubtitle: 'Compare buildings using the same reporting period and definitions.',
   outcomes: [
     {
-      id: 'faster-leasing',
+      id: 'lease-turnaround',
       number: '01',
-      title: '4x Faster Digital Lease Execution',
-      description: 'Instant mobile applications, automated credit checks, and e-signatures compress unit turnaround from weeks to hours.',
-      image: realEstateHeroImg,
-      imageAlt: 'Faster digital leasing outcome 3D illustration',
+      title: '01. Lease Turnaround',
+      description:
+        'Track days between approved terms and the final signature, including time spent on revisions.',
+      image: automateImg,
+      imageAlt: 'Lease turnaround tracking 3D illustration',
     },
     {
-      id: 'energy-savings',
+      id: 'energy-use',
       number: '02',
-      title: '24% Building Energy Cost Reduction',
-      description: 'Automated thermostat schedules and smart sensor setback policies lower monthly electrical and natural gas bills.',
-      image: realEstate3dImg,
-      imageAlt: 'Building energy savings 3D illustration',
+      title: '02. Energy Use',
+      description: 'Compare consumption per occupied square foot across similar seasons and buildings.',
+      image: smarterDecisionsImg,
+      imageAlt: 'Building energy use analytics 3D illustration',
     },
     {
-      id: 'rent-reconciliation',
+      id: 'on-time-collections',
       number: '03',
-      title: '99.1% On-Time Rent Collection',
-      description: 'Automated ACH auto-pay and instant digital payment reminders eliminate manual paper check processing delays.',
-      image: realEstateHeroImg,
-      imageAlt: 'On-time rent collection outcome 3D illustration',
+      title: '03. On-Time Collections',
+      description:
+        'Count cleared payments by due date and separate disputed items from genuine arrears.',
+      image: seamlessExpImg,
+      imageAlt: 'On-time rent collections 3D illustration',
     },
     {
-      id: 'tenant-retention',
+      id: 'resident-retention',
       number: '04',
-      title: '18% Higher Resident Lease Renewals',
-      description: 'Delightful mobile resident apps and responsive digital maintenance ticketing improve resident satisfaction scores.',
-      image: realEstate3dImg,
-      imageAlt: 'Higher resident renewal outcome 3D illustration',
+      title: '04. Resident Retention',
+      description:
+        'Track renewals against expiring leases and review recurring maintenance issues before renewal season.',
+      image: scaleLimitsImg,
+      imageAlt: 'Resident retention tracking 3D illustration',
     },
   ],
 
-  techStackTitle1: 'Future-Ready',
-  techStackTitle2: 'PropTech Stack',
-  techStackSubtitle: 'We combine mobile frameworks (React Native/Flutter), cloud microservices, and smart building IoT protocols to build resilient real estate software.',
+  techStackTitle1: 'Technology Behind',
+  techStackTitle2: 'Our Real Estate Solutions',
+  techStackSubtitle:
+    'We select tools to fit your current systems, user needs and operating environment.',
+
+  testimonialsTitle: (
+    <>
+      What Our Clients Say About <span className="wk-testimonials__title-accent">Webkorps</span>
+    </>
+  ),
+  testimonialsSubtitle: 'Clients share how their teams use the software we built together.',
 
   faqTitle: (
     <>
-      PropTech Software <span className="wk-faq__title-accent">FAQs</span>
+      Everything You Need to Know:{' '}
+      <span className="wk-faq__title-accent">Real Estate Software Development FAQs</span>
     </>
   ),
-  faqSubtitle: 'Answers to common questions regarding Yardi/RealPage integrations, smart lock connectivity, and deployment timelines.',
+  faqSubtitle:
+    'Find answers to common questions about real estate software solutions, MLS/IDX integration, IoT, and security.',
   faqs: [
     {
-      id: 'faq-1',
-      question: 'Can your custom resident app integrate with our existing Yardi or RealPage accounting?',
+      id: 're-faq-1',
+      question: 'What is real estate software, and how does it benefit businesses?',
       answer:
-        'Yes. We have extensive experience integrating custom tenant-facing mobile apps with core property accounting systems like Yardi Voyager, RealPage, and Entrata. Rent balances, lease agreements, and payment records synchronize in real time via secure API connectors.',
+        'Real estate software is a digital solution designed to streamline property management, automate workflows, and enhance client interactions. It helps realtors, brokers, and property managers improve operational efficiency, optimize sales processes, and ensure seamless transactions.',
       isApproved: true,
     },
     {
-      id: 'faq-2',
-      question: 'How do you connect smart door locks and thermostats to the platform?',
+      id: 're-faq-2',
+      question: 'What types of real estate software solutions are available?',
       answer:
-        'We integrate with leading commercial access control and smart building hubs using standard protocols including Zigbee, Z-Wave, and direct cloud-to-cloud APIs (Brivo, Salto, Latch, Honeywell). Residents can unlock building doors and adjust apartment temperatures seamlessly from their mobile app.',
+        'Real estate software includes Property Management Systems (PMS), Real Estate CRM, MLS integration platforms, HOA management software, Virtual Tour software, and Smart Contract solutions for secure and automated transactions.',
       isApproved: true,
     },
     {
-      id: 'faq-3',
-      question: 'How does your automated tenant screening process work?',
+      id: 're-faq-3',
+      question: 'How can AI-powered real estate software enhance decision-making?',
       answer:
-        'When an applicant submits an online rental form, our system triggers secure API calls to credit bureaus (TransUnion/Experian) and national criminal registries. Income is verified via Plaid instant bank account analysis, returning an automated approval decision within 3 minutes.',
+        'AI-driven real estate solutions leverage predictive analytics, automate property valuation, improve lead scoring, and enhance customer engagement by offering personalized property recommendations based on user preferences.',
       isApproved: true,
     },
     {
-      id: 'faq-4',
-      question: 'Is digital rent collection secure and compliant with banking laws?',
+      id: 're-faq-4',
+      question: 'Can real estate software integrate with MLS and IDX systems?',
       answer:
-        'Yes. All payment processing is PCI-DSS Level 1 compliant and follows NACHA banking rules for ACH debit transactions. Sensitive bank details and card numbers are tokenized so raw financial data is never stored on application servers.',
+        'Yes, MLS and IDX integrations ensure real-time property updates, seamless listing management, and better visibility across multiple real estate platforms, improving customer engagement and property exposure.',
       isApproved: true,
     },
     {
-      id: 'faq-5',
-      question: 'What is the typical timeframe to deploy a custom property portal?',
+      id: 're-faq-5',
+      question: 'How does IoT improve real estate property management?',
       answer:
-        'A custom branded resident portal with digital lease signing, rent payments, and maintenance dispatch typically deploys in 8 to 12 weeks, including complete synchronization with your back-office property accounting system.',
+        'IoT-enabled real estate solutions enhance smart home automation, energy efficiency, security monitoring, and predictive maintenance, allowing property managers to offer a seamless and connected living experience.',
+      isApproved: true,
+    },
+    {
+      id: 're-faq-6',
+      question: 'What security measures should real estate software have?',
+      answer:
+        'Robust real estate software includes multi-layer encryption, role-based access control, compliance with data privacy laws (GDPR, HIPAA), secure cloud storage, and regular security audits to protect sensitive information.',
       isApproved: true,
     },
   ],
-  ctaTitle: 'Ready to Modernize Your Real Estate Operations?',
-  ctaDesc: 'Streamline property leasing, delight residents, and automate building management with custom PropTech engineering.',
+
+  ctaTitle: 'Bring Your Property Operations Together',
+  ctaDesc:
+    'Tell us how you manage properties today and where information gets lost between agents, residents and owners.',
+  ctaButtonText: 'Discuss Your Real Estate Project',
 };
