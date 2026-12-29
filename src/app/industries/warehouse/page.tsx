@@ -3,16 +3,16 @@ import { IndustryDetailView } from '../../../views/IndustryTemplate/IndustryDeta
 import { warehouseConfig } from '../../../views/IndustryTemplate/data/warehouseConfig';
 
 export const metadata: Metadata = {
-  title: 'Warehouse Management Software & Automation Solutions | Webkorps',
+  title: 'Warehouse Management Software Development | Webkorps',
   description:
-    'Engineer intelligent warehouse software: custom WMS platforms, automated AGV/AMR robotic dispatch, dynamic bin slotting, and real-time inventory tracking.',
+    'Build a custom WMS with barcode tracking, directed putaway, picking, robotics integration and carrier dispatch for single or multi-site operations.',
   alternates: {
     canonical: '/industries/warehouse',
   },
   openGraph: {
-    title: 'Warehouse Management Software & Automation Solutions | Webkorps',
+    title: 'Warehouse Management Software Development | Webkorps',
     description:
-      'Engineer intelligent warehouse software: custom WMS platforms, automated AGV/AMR robotic dispatch, dynamic bin slotting, and real-time inventory tracking.',
+      'Build a custom WMS with barcode tracking, directed putaway, picking, robotics integration and carrier dispatch for single or multi-site operations.',
     url: 'https://www.webkorps.com/industries/warehouse',
     siteName: 'Webkorps',
     type: 'website',

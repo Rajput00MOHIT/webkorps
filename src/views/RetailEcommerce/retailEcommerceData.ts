@@ -13,6 +13,10 @@ import type { CapabilityItem } from '../../components/ServiceCapabilities';
 import type { OutcomeItem } from '../../components/ServiceOutcomes';
 import type { DomainSolutionItem } from '../../components/DomainSpecificSolutions';
 import type { FAQItemData } from '../../sections/home/FAQ/faqData';
+import {
+  PROVEN_DELIVERY_STEPS,
+  type DeliveryProcessStep,
+} from '../../sections/custom-software/ProvenDeliveryProcess/provenDeliveryProcessData';
 
 export { storefrontImg, catalogSearchImg, checkoutImg, fulfillmentImg, lastMileImg, cartImg, retailHeroImg };
 
@@ -21,474 +25,536 @@ export { storefrontImg, catalogSearchImg, checkoutImg, fulfillmentImg, lastMileI
  */
 export const RETAIL_STATS = {
   featured: {
-    badge: 'OMNICHANNEL BENCHMARK',
-    value: '73%+',
-    label: 'Shoppers Use Multiple Channels',
+    badge: 'Product discovery',
+    value: '25%',
+    label: 'Search to Cart',
     description:
-      'Nearly three-quarters of global retail buyers interact across mobile storefronts, physical retail POS, and social commerce before completing an order.',
-    source: 'National Retail Federation (NRF) & Harvard Business Review • 2024–2025',
+      'Of 400 shoppers who search, 100 add an item. Check which queries return no available products.',
+    source: 'Illustrative example • Webkorps',
   },
   secondary: [
     {
-      id: 'checkout-speed',
-      badge: 'CONVERSION',
-      value: '35% Lift',
-      label: '1-Click Checkout Conversion',
-      description: 'Headless storefront architectures paired with digital wallet tokenization reduce checkout drop-off significantly.',
-      source: 'Baymard Institute Checkout Usability Study • 2025',
-      chartType: 'trend' as const,
+      id: 'checkout',
+      badge: 'Checkout',
+      value: '75%',
+      label: 'Completed Orders',
+      description:
+        'Of 100 carts, 75 become paid orders. Compare drop-offs before and after delivery fees appear.',
+      source: 'Illustrative example • Webkorps',
     },
     {
-      id: 'inventory-accuracy',
-      badge: 'FULFILLMENT',
-      value: '99.4%',
-      label: 'Real-Time Inventory Precision',
-      description: 'Distributed Order Management (DOM) unifies stock across distribution centers, dark stores, and retail outlets.',
-      source: 'Retail Systems Research Inventory Accuracy Benchmark',
-      chartType: 'donut' as const,
+      id: 'inventory',
+      badge: 'Inventory',
+      value: '72/75',
+      label: 'Orders Filled in Full',
+      description:
+        'Three orders need an alternative location or a stock correction. Check the last reservation event.',
+      source: 'Illustrative example • Webkorps',
     },
     {
-      id: 'search-relevance',
-      badge: 'INTELLIGENCE',
-      value: '4.2x',
-      label: 'Search-to-Cart Conversion with AI',
-      description: 'Semantic vector search and neural personalization engines predict shopper intent and recommend relevant items instantly.',
-      source: 'Gartner Digital Commerce Technology Review • 2025',
-      chartType: 'bar' as const,
+      id: 'delivery',
+      badge: 'Delivery',
+      value: '68',
+      label: 'Single Parcels',
+      description:
+        'Sixty-eight orders ship in one parcel. Compare the cost of splitting the rest with the promised delivery date.',
+      source: 'Illustrative example • Webkorps',
     },
   ],
 };
 
 /**
- * 2. Retail Ecosystem Stages (Horizontal Scroll)
+ * 2. How the Retail Ecosystem Works (6 Stages)
  */
-export interface RetailEcosystemStage {
+export const RETAIL_ECOSYSTEM_STAGES: {
   id: string;
-  stepNumber: string;
+  stageNumber: string;
   title: string;
   description: string;
-  image: StaticImageData | string;
-}
-
-export const RETAIL_ECOSYSTEM_STAGES: RetailEcosystemStage[] = [
+  image: StaticImageData;
+  imageAlt: string;
+}[] = [
   {
-    id: 'omnichannel-storefront',
-    stepNumber: '01',
-    title: 'Omnichannel Storefront',
+    id: 'connected-storefronts',
+    stageNumber: '01',
+    title: 'Connected Storefronts',
     description:
-      'Lightning-fast headless PWA storefronts, mobile shopping apps, and social commerce channels providing unified branding and cart synchronization.',
+      'Display local stock, prices and collection options for the customer’s preferred store.',
     image: storefrontImg,
+    imageAlt: 'Connected retail storefront 3D illustration',
   },
   {
-    id: 'smart-catalog-search',
-    stepNumber: '02',
-    title: 'AI Smart Catalog & Discovery',
+    id: 'product-discovery',
+    stageNumber: '02',
+    title: 'Product Discovery',
     description:
-      'Vector semantic search, visual image search, real-time facet filtering, and automated SKU categorization for millions of product variants.',
+      'Recognize common search terms and show available sizes, colors and alternatives.',
     image: catalogSearchImg,
+    imageAlt: 'Product discovery and search 3D illustration',
   },
   {
-    id: 'frictionless-checkout',
-    stepNumber: '03',
-    title: 'Frictionless 1-Click Checkout',
+    id: 'checkout-payments',
+    stageNumber: '03',
+    title: 'Checkout & Payments',
     description:
-      'Global payment switches supporting Apple Pay, Google Pay, Buy Now Pay Later (BNPL), and automated sales tax calculation in milliseconds.',
+      'Show taxes and delivery charges early and let shoppers reuse saved payment details with consent.',
     image: checkoutImg,
+    imageAlt: 'Checkout and payments 3D illustration',
   },
   {
-    id: 'multi-hub-fulfillment',
-    stepNumber: '04',
-    title: 'Multi-Hub Inventory & DOM',
+    id: 'order-allocation',
+    stageNumber: '04',
+    title: 'Order Allocation',
     description:
-      'Distributed Order Management (DOM) routing orders to the optimal warehouse, regional distribution hub, or local retail store for fulfillment.',
+      'Reserve stock at a location that can meet the delivery promise at a reasonable cost.',
     image: fulfillmentImg,
+    imageAlt: 'Order allocation and fulfillment 3D illustration',
   },
   {
-    id: 'last-mile-dispatch',
-    stepNumber: '05',
-    title: 'Last-Mile Delivery & Tracking',
+    id: 'delivery-tracking',
+    stageNumber: '05',
+    title: 'Delivery Tracking',
     description:
-      'Carrier rate shopping, automated shipping label generation, live SMS/WhatsApp order tracking, and contactless electronic proof-of-delivery (ePOD).',
+      'Send dispatch updates and make missed deliveries visible to customer service.',
     image: lastMileImg,
+    imageAlt: 'Delivery tracking 3D illustration',
   },
   {
     id: 'loyalty-retention',
-    stepNumber: '06',
-    title: 'Unified Loyalty & Retention',
+    stageNumber: '06',
+    title: 'Loyalty & Retention',
     description:
-      'Tiered rewards programs, personalized promotional coupons, automated cart-recovery push notifications, and lifetime customer analytics.',
+      'Apply rewards across channels and adjust the balance after exchanges or returns.',
     image: cartImg,
+    imageAlt: 'Loyalty and retention 3D illustration',
   },
 ];
 
 /**
- * 3. The Real Challenges in Retail & E-Commerce
+ * 3. Retail Business Challenges
  */
-export interface RetailChallenge {
-  number: string;
-  title: string;
-  description: string;
-  impact: string;
-}
-
-export const RETAIL_CHALLENGES: RetailChallenge[] = [
+export const RETAIL_CHALLENGES = [
   {
     number: '01',
-    title: 'High Cart Abandonment & Checkout Friction',
-    description:
-      'Multi-step checkout forms, surprise shipping fees, and slow payment authorization cause nearly 70% of online carts to be abandoned.',
-    impact: 'Millions in lost revenue and wasted customer acquisition ad spend.',
+    title: 'Checkout Friction',
+    description: 'Shipping costs appear only after account registration.',
+    impact: 'Shoppers may leave before payment.',
   },
   {
     number: '02',
-    title: 'Disconnected Omnichannel Inventory Silos',
-    description:
-      'Physical store registers and online warehouse platforms update on batch cycles, leading to overselling and canceled customer orders.',
-    impact: 'Damaged customer reviews, expensive rush fulfillment, and inventory stockouts during holiday flash sales.',
+    title: 'Inconsistent Stock',
+    description: 'A store sells the last unit while it is still available online.',
+    impact: 'Staff must cancel a paid order.',
   },
   {
     number: '03',
-    title: 'Monolithic E-Commerce Platform Bottlenecks',
-    description:
-      'Legacy all-in-one e-commerce suites crash during high-traffic Black Friday traffic surges and hinder rapid frontend feature releases.',
-    impact: 'Severe revenue downtime during peak commercial windows and high developer maintenance costs.',
+    title: 'Slow Storefront Updates',
+    description: 'A small promotion requires a full platform release.',
+    impact: 'Merchandising misses a selling window.',
   },
   {
     number: '04',
-    title: 'Inefficient Order Routing & Rising Shipping Costs',
-    description:
-      'Splitting single customer orders across multiple remote warehouses increases packaging overhead and shipping expenses.',
-    impact: 'Erosion of gross margins and delayed delivery windows that frustrate online shoppers.',
+    title: 'Split Shipments',
+    description: 'Every item is allocated independently.',
+    impact: 'One order generates several shipping charges.',
   },
   {
     number: '05',
-    title: 'Irrelevant Product Search & Low Discovery Conversion',
-    description:
-      'Keyword-only search engines fail to understand natural language intent, synonyms, or misspelled search queries.',
-    impact: 'High bounce rates as shoppers leave for competitor storefronts when they cannot find relevant products.',
+    title: 'Poor Search Results',
+    description: 'The catalog uses technical names shoppers rarely type.',
+    impact: 'Available products stay hidden.',
   },
   {
     number: '06',
-    title: 'Complex Cross-Border Currency & Tax Compliance',
-    description:
-      'Selling internationally requires handling localized checkout languages, dynamic currency conversion, VAT, and customs duties.',
-    impact: 'High compliance fines, checkout abandonment from foreign shoppers, and delayed international expansion.',
+    title: 'Cross-Border Pricing',
+    description: 'Taxes and currency conversions vary between storefront and checkout.',
+    impact: 'Customers question the final charge.',
   },
 ];
 
 /**
- * 4. Retail AI Capabilities
+ * 4. AI Use Cases in Retail
  */
-export interface RetailAIUseCase {
-  id: string;
-  number: string;
-  title: string;
-  problem: string;
-  aiApproach: string;
-  integrations: string;
-  benefit: string;
-}
-
-export const RETAIL_AI_USE_CASES: RetailAIUseCase[] = [
+export const RETAIL_AI_USE_CASES = [
   {
-    id: 'ai-search-discovery',
+    id: 'visual-text-search',
     number: '01',
-    title: 'Neural Semantic Search & Visual Lookup',
-    problem: 'Keyword search engines return zero results for conversational queries like "red summer wedding guest dress".',
-    aiApproach: 'Vector embeddings and CLIP multimodal neural models match product imagery and natural language descriptions.',
-    integrations: 'Elasticsearch/Pinecone vector databases, PIM product catalogs, and storefront search APIs.',
-    benefit: '42% reduction in zero-result searches and a 28% increase in search-to-cart conversions.',
+    title: 'Visual & Text Search',
+    problem: 'Shoppers describe products differently from suppliers.',
+    approach: 'Match a phrase or photo with catalog attributes and available variants.',
+    dataUsed: 'Product images, descriptions and stock',
+    benefit: 'Searches ending in a purchase',
   },
   {
-    id: 'dynamic-pricing',
+    id: 'pricing-analysis',
     number: '02',
-    title: 'Algorithmic Dynamic Pricing & Margin Defense',
-    problem: 'Static prices fail to react to competitor promotions, stock velocity, and changing supplier costs.',
-    aiApproach: 'Reinforcement learning algorithms optimize prices dynamically within predefined gross-margin guardrails.',
-    integrations: 'Competitor web scraping feeds, ERP inventory cost tables, and storefront checkout pricing engines.',
-    benefit: '8.4% improvement in overall gross profit margins without sacrificing sales volume.',
+    title: 'Pricing Analysis',
+    problem: 'Discounts can erode margin on fast sellers.',
+    approach: 'Estimate the margin effect of a proposed promotion before approval.',
+    dataUsed: 'Costs, sales and discount rules',
+    benefit: 'Gross margin after returns',
   },
   {
-    id: 'ai-demand-forecasting',
+    id: 'regional-demand-planning',
     number: '03',
-    title: 'Predictive Regional Demand & Restocking',
-    problem: 'Ordering too much inventory ties up working capital, while under-ordering causes costly out-of-stock spikes.',
-    aiApproach: 'Time-series machine learning models forecast SKU demand by zip code factoring in seasonality and local trends.',
-    integrations: 'WMS inventory ledgers, historical POS transactions, and regional marketing campaign calendars.',
-    benefit: '26% reduction in excess safety stock holding costs and 98.8% SKU in-stock availability.',
+    title: 'Regional Demand Planning',
+    problem: 'One branch sells out while another holds excess stock.',
+    approach: 'Forecast demand by store and recommend transfers.',
+    dataUsed: 'Local sales, events and lead times',
+    benefit: 'Stockout days',
   },
   {
     id: 'personalized-recommendations',
     number: '04',
-    title: '1-to-1 Real-Time Hyper-Personalization',
-    problem: 'Generic "You May Also Like" carousels show irrelevant products, failing to increase average order value (AOV).',
-    aiApproach: 'Graph neural networks analyze clickstream sessions, past purchases, and real-time category dwell time.',
-    integrations: 'Customer Data Platforms (CDP), Shopify/Magento storefronts, and email marketing engines.',
-    benefit: '19% increase in Average Order Value (AOV) and 3.5x higher click-through on recommendation widgets.',
+    title: 'Personalized Recommendations',
+    problem: 'Suggestions include products that cannot ship locally.',
+    approach: 'Rank eligible items by relevance and consented preferences.',
+    dataUsed: 'Browsing signals and local availability',
+    benefit: 'Relevant items added to cart',
   },
   {
-    id: 'automated-product-tagging',
+    id: 'catalog-enrichment',
     number: '05',
-    title: 'Automated Catalog Enrichment & Copywriting',
-    problem: 'Writing descriptions and assigning attributes for 50,000+ new SKUs manually requires massive copywriter teams.',
-    aiApproach: 'Vision-language models automatically generate SEO-optimized product copy, bullet points, and category tags.',
-    integrations: 'Product Information Management (PIM) systems, digital asset managers (DAM), and CMS engines.',
-    benefit: 'Accelerates new seasonal catalog onboarding from 4 weeks to under 48 hours.',
+    title: 'Catalog Enrichment',
+    problem: 'Supplier feeds omit searchable attributes.',
+    approach: 'Draft missing attributes from verified specifications for review.',
+    dataUsed: 'Supplier records and product images',
+    benefit: 'Corrections per listing',
   },
   {
-    id: 'conversational-shopping-agent',
+    id: 'shopping-returns-assistant',
     number: '06',
-    title: 'GenAI Shopping Concierge & Returns Assistant',
-    problem: 'Customer service teams are buried under repetitive size inquiries, shipping status calls, and return requests.',
-    aiApproach: 'Fine-tuned conversational shopping agents guide customers to the right product size and process returns.',
-    integrations: 'Zendesk/Gorgias help desks, Shopify order APIs, and reverse logistics return portals.',
-    benefit: '68% of routine support requests resolved autonomously with zero human agent escalation.',
+    title: 'Shopping & Returns Assistant',
+    problem: 'Customers struggle to find exchange terms.',
+    approach: 'Retrieve the order and explain the applicable return window from policy.',
+    dataUsed: 'Order history and return rules',
+    benefit: 'Repeat contacts per return',
   },
 ];
 
 /**
- * 5. Domain-Specific Solutions for Retail Business Models
+ * 5. Solutions for Different Retail Business Models
  */
 export const RETAIL_BUSINESS_DOMAINS: DomainSolutionItem[] = [
   {
-    id: 'd2c-brands',
-    name: 'Direct-to-Consumer (D2C) Brands',
-    badge: 'HEADLESS COMMERCE',
-    solutionTitle: 'High-Converting Next.js Storefronts & Subscription Engines',
-    challenge:
-      'Fast-growing D2C lifestyle brands face rising customer acquisition costs and need high-converting, lightning-fast storefronts that build brand loyalty.',
-    engineering:
-      'We engineer headless Next.js e-commerce storefronts paired with Shopify Plus or Commercelayer, featuring 1-click checkout, personalized bundles, and automated subscription billing.',
+    id: 'dtc-brands',
+    name: 'Direct-to-Consumer Brands',
+    badge: 'D2C COMMERCE',
+    solutionTitle: 'Storefronts and Subscriptions',
+    challenge: 'A subscriber needs to skip a delivery after a payment date changes.',
+    engineering: 'We connect customer controls to billing and fulfillment deadlines.',
     bulletPoints: [
-      'Sub-second page load times with 95+ Google Lighthouse Core Web Vitals score.',
-      'Custom recurring subscription billing with recharge, Stripe Billing, and automated churn prevention.',
-      'Integrated SMS and email marketing automation driven by real-time customer behavioral triggers.',
+      'Manage subscriptions',
+      'Update delivery dates',
+      'Show renewal totals',
     ],
   },
   {
-    id: 'b2b-wholesale',
-    name: 'B2B Wholesale & Distributor Portals',
-    badge: 'ENTERPRISE COMMERCE',
-    solutionTitle: 'Self-Service B2B Ordering, Custom Pricing & Credit Terms',
-    challenge:
-      'Wholesalers and manufacturers still rely on manual email quotes, paper catalogs, and phone orders, causing high error rates and slow order turnaround.',
-    engineering:
-      'Webkorps develops custom B2B e-commerce portals with tiered customer pricing, net-payment credit terms, bulk CSV order uploads, and automated quote-to-order approval workflows.',
+    id: 'b2b-wholesalers',
+    name: 'B2B Wholesalers',
+    badge: 'B2B & WHOLESALE',
+    solutionTitle: 'Account Pricing and Bulk Orders',
+    challenge: 'Buyers require negotiated rates and internal approvals.',
+    engineering: 'We apply customer contracts to quotes, repeat orders and invoices.',
     bulletPoints: [
-      'Customer-specific contract price books and volume discount tier management.',
-      'PunchOut catalog integration (cXML / OCI) with enterprise procurement systems like SAP Ariba and Coupa.',
-      'ERP bidirectional synchronization updating orders, invoices, and credit lines in real time.',
+      'Import item lists',
+      'Route approvals',
+      'Check credit limits',
     ],
   },
   {
-    id: 'marketplace-platforms',
+    id: 'multi-vendor-marketplaces',
     name: 'Multi-Vendor Marketplaces',
-    badge: 'MULTI-TENANT COMMERCE',
-    solutionTitle: 'Scalable Vendor Portals, Split Payments & Catalog Management',
-    challenge:
-      'Marketplace operators need to onboard thousands of independent sellers, automate multi-vendor order routing, and calculate seller commissions with zero reconciliation errors.',
-    engineering:
-      'We architect multi-tenant marketplace platforms featuring automated vendor onboarding, automated Stripe Connect split payments, dispute management, and central catalog moderation.',
+    badge: 'MARKETPLACE',
+    solutionTitle: 'Seller Operations and Payouts',
+    challenge: 'One basket includes goods from several sellers.',
+    engineering: 'We split fulfillment by seller and keep a single customer order history.',
     bulletPoints: [
-      'Automated vendor payout calculations with dynamic marketplace commission deduction.',
-      'Split order fulfillment routing shipments to individual sellers with consolidated customer tracking.',
-      'Unified seller analytics dashboard displaying sales velocity, return rates, and customer reviews.',
+      'Approve listings',
+      'Calculate commissions',
+      'Reconcile refunds',
     ],
   },
 ];
 
 /**
- * 6. Core Capabilities
+ * 6. Core Retail Capabilities
  */
 export const RETAIL_CAPABILITIES: CapabilityItem[] = [
   {
     id: 'headless-commerce',
     number: '01',
-    title: 'Headless E-Commerce Architecture',
+    title: 'Headless Commerce Development',
     description:
-      'Decoupled frontend PWAs powered by Next.js and React that deliver sub-second page loads and seamless cross-device shopping experiences.',
+      'Update the shopping experience independently while keeping catalog, pricing and order services connected.',
     image: storefrontImg,
-    imageAlt: 'Headless e-commerce architecture and modern web storefront 3D illustration',
+    imageAlt: 'Headless commerce development 3D illustration',
     ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+    ctaHref: '/services/ecommerce-solutions',
   },
   {
-    id: 'dom-inventory',
+    id: 'distributed-order-management',
     number: '02',
-    title: 'Distributed Order Management (DOM)',
+    title: 'Distributed Order Management',
     description:
-      'Intelligent routing engines synchronizing real-time inventory across distribution centers, physical retail stores, and dark stores.',
+      'Allocate orders across stores and warehouses using stock availability, cutoff times and delivery costs.',
     image: fulfillmentImg,
-    imageAlt: 'Distributed order management and multi-hub inventory 3D illustration',
+    imageAlt: 'Distributed order management 3D illustration',
     ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+    ctaHref: '/services/ecommerce-solutions',
   },
   {
-    id: 'checkout-payments',
+    id: 'checkout-payment-integration',
     number: '03',
-    title: 'Frictionless 1-Click Payments',
+    title: 'Checkout & Payment Integration',
     description:
-      'Global payment switches integrating Apple Pay, Google Pay, Klarna BNPL, and local payment methods with PCI-DSS tokenization.',
+      'Support guest checkout, saved payment methods and refunds linked to the original transaction.',
     image: checkoutImg,
-    imageAlt: 'Frictionless 1-click checkout and mobile wallet payments 3D illustration',
+    imageAlt: 'Checkout and payment integration 3D illustration',
     ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+    ctaHref: '/services/ecommerce-solutions',
   },
   {
-    id: 'ai-search-rec',
+    id: 'product-search-recommendations',
     number: '04',
-    title: 'AI Search & Personalization Engines',
+    title: 'Product Search & Recommendations',
     description:
-      'Vector semantic search, visual lookup, dynamic product bundles, and personalized recommendation widgets that lift average order value.',
+      'Use descriptions, images and customer preferences to surface available products that meet the shopper’s needs.',
     image: catalogSearchImg,
-    imageAlt: 'AI semantic search and personalized product discovery 3D illustration',
+    imageAlt: 'Product search and recommendations 3D illustration',
     ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+    ctaHref: '/services/ecommerce-solutions',
   },
   {
-    id: 'last-mile-logistics',
+    id: 'shipping-returns',
     number: '05',
-    title: 'Shipping, Tracking & Returns Automation',
+    title: 'Shipping & Returns',
     description:
-      'Multi-carrier rate shopping, automated return portal generation, and live SMS/WhatsApp transit updates for uninterrupted post-purchase peace of mind.',
+      'Generate labels, track parcels and tell customers when an inspected return qualifies for a refund.',
     image: lastMileImg,
-    imageAlt: 'Last-mile delivery and automated returns portal 3D illustration',
+    imageAlt: 'Shipping and returns 3D illustration',
     ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+    ctaHref: '/services/ecommerce-solutions',
   },
   {
-    id: 'loyalty-retention-tech',
+    id: 'omnichannel-loyalty',
     number: '06',
-    title: 'Omnichannel Loyalty & Customer Retention',
+    title: 'Omnichannel Loyalty Programs',
     description:
-      'Tiered rewards programs, points redemption engines, automated abandoned-cart recovery, and unified Customer Data Platforms (CDP).',
+      'Connect online purchases and till receipts to one rewards account with clear redemption rules.',
     image: cartImg,
-    imageAlt: 'Omnichannel customer loyalty and retention engine 3D illustration',
+    imageAlt: 'Omnichannel loyalty programs 3D illustration',
     ctaLabel: 'Know More',
-    ctaHref: '/contact-us',
+    ctaHref: '/services/ecommerce-solutions',
   },
 ];
 
 /**
- * 7. Partner Capabilities
+ * 7. Partner Capabilities (Why Choose Webkorps)
  */
 export const RETAIL_PARTNER_CAPABILITIES = [
   {
     number: '01',
-    title: 'High-Concurrence Peak Traffic Scaling',
+    title: 'Proven Industry Expertise',
     description:
-      'Cloud-native autoscaling infrastructure engineered to handle 100x traffic surges during Black Friday, Cyber Monday, and product drop events without slowdown.',
-    highlight: '100x Traffic Surge Resilience',
+      'Extensive 10+ years of experience in developing retail software solutions to streamline operations and boost growth.',
+    highlight: '10+ Years Experience',
   },
   {
     number: '02',
-    title: 'Unified Omnichannel Architecture',
+    title: 'Scalable & Flexible Solutions',
     description:
-      'Seamless bidirectional synchronization between physical in-store POS (Square, Clover, Shopify POS), e-commerce storefronts, and enterprise ERPs.',
-    highlight: 'Real-Time Store & Digital Sync',
+      'Our custom retail software adapts to evolving business needs, ensuring seamless scalability.',
+    highlight: 'Adaptive Architecture',
   },
   {
     number: '03',
-    title: 'Conversion Rate Optimization (CRO)',
+    title: 'Omnichannel Integration',
     description:
-      'Data-driven UX design and rapid A/B testing frameworks engineered to eliminate checkout friction, boost add-to-cart rates, and maximize lifetime customer value.',
-    highlight: 'Data-Driven Conversion Engineering',
+      'Enable smooth integration with ERP, CRM, POS, and third-party platforms for efficient operations.',
+    highlight: 'ERP, CRM & POS Sync',
   },
   {
     number: '04',
-    title: 'Enterprise ERP & Supply Chain Integrations',
+    title: 'AI-Driven Insights',
     description:
-      'Deep domain proficiency integrating directly with SAP, NetSuite, Microsoft Dynamics, and major third-party logistics (3PL) carrier APIs.',
-    highlight: 'ERP & 3PL Carrier Connect',
+      'Leverage AI-powered analytics for accurate demand forecasting and enhanced decision-making capabilities.',
+    highlight: 'Demand Forecasting',
   },
   {
     number: '05',
-    title: '24/7 Peak Season SRE Support',
+    title: 'Enhanced Customer Experience',
     description:
-      'Dedicated engineering pods actively monitoring system health, payment gateway latency, and database query throughput during critical holiday retail events.',
-    highlight: '99.99% Guaranteed Peak Uptime',
+      'Provide personalized shopping experiences through advanced customer insights and data-driven strategies.',
+    highlight: 'Personalized Shopping',
+  },
+  {
+    number: '06',
+    title: 'Cost Optimization',
+    description:
+      'Reduce operational costs by automating processes and optimizing inventory management.',
+    highlight: 'Automated Efficiency',
+  },
+  {
+    number: '07',
+    title: 'Data Security & Compliance',
+    description:
+      'Ensure maximum data protection and regulatory compliance with secure, cloud-based solutions.',
+    highlight: 'Cloud Data Protection',
+  },
+  {
+    number: '08',
+    title: 'Faster Time-to-Market',
+    description:
+      'Accelerate software deployment with agile development processes for rapid product delivery.',
+    highlight: 'Agile Delivery',
+  },
+  {
+    number: '09',
+    title: 'Real-Time Inventory Management',
+    description:
+      'Track stock levels accurately to avoid overstocking or stockouts for business continuity.',
+    highlight: 'Live Stock Tracking',
+  },
+  {
+    number: '10',
+    title: 'Customizable Solutions',
+    description:
+      'Develop tailored software solutions designed to meet your specific retail business requirements.',
+    highlight: 'Tailored Retail Fit',
   },
 ];
 
 /**
- * 8. Measurable Business Outcomes
+ * 8. Delivery Process Steps
+ */
+const RETAIL_STEP_DESCRIPTIONS = [
+  {
+    title: 'Discovery and Strategy',
+    description:
+      'We assess business requirements, analyze retail trends, and formulate tailored software strategies to boost operational efficiency and growth.',
+  },
+  {
+    title: 'Design and Prototyping',
+    description:
+      'Our team creates intuitive, user-centric designs ensuring seamless navigation, enhanced user experience, and simplified retail operations.',
+  },
+  {
+    title: 'Development and Integration',
+    description:
+      'We develop scalable, AI-powered retail solutions integrated with predictive analytics, demand planning, and personalized search capabilities.',
+  },
+  {
+    title: 'Testing and Quality Assurance',
+    description:
+      'We conduct rigorous performance, security, and usability tests, ensuring the delivery of flawless, high-performing retail software solutions.',
+  },
+  {
+    title: 'Deployment and Launch',
+    description:
+      'We ensure hassle-free deployment with smooth software integration, allowing uninterrupted business operations and optimized performance.',
+  },
+  {
+    title: 'Ongoing Support and Maintenance',
+    description:
+      'We provide 24/7 technical support, regular updates, and performance enhancements, ensuring long-term software efficiency and reliability.',
+  },
+];
+
+export const RETAIL_DELIVERY_STEPS: DeliveryProcessStep[] = PROVEN_DELIVERY_STEPS.map(
+  (baseStep, index) => ({
+    ...baseStep,
+    title: RETAIL_STEP_DESCRIPTIONS[index]?.title ?? baseStep.title,
+    description: RETAIL_STEP_DESCRIPTIONS[index]?.description ?? baseStep.description,
+  })
+);
+
+/**
+ * 9. Measurable Business Outcomes
  */
 export const RETAIL_OUTCOMES: OutcomeItem[] = [
   {
-    id: 'conversion-lift',
+    id: 'checkout-completion',
     number: '01',
-    title: '35% Higher Checkout Conversions',
+    title: 'Checkout Completion',
     description:
-      'Sub-second page speeds, frictionless 1-click wallet payments, and transparent shipping costs slash cart abandonment rates.',
+      'Compare paid orders with checkout starts and group exits by payment method and device.',
     image: checkoutImg,
-    imageAlt: 'Checkout conversion lift 3D illustration',
+    imageAlt: 'Checkout completion 3D illustration',
   },
   {
-    id: 'inventory-precision',
+    id: 'stock-accuracy',
     number: '02',
-    title: '99.4% Real-Time Inventory Accuracy',
+    title: 'Stock Accuracy',
     description:
-      'Unified distributed order management prevents costly stockouts and accidental overselling across all physical and online sales channels.',
+      'Check whether available-to-sell quantities match physical counts after reservations and returns.',
     image: fulfillmentImg,
-    imageAlt: 'Real-time inventory accuracy 3D illustration',
+    imageAlt: 'Stock accuracy 3D illustration',
   },
   {
-    id: 'search-revenue',
+    id: 'search-performance',
     number: '03',
-    title: '4.2x Search-to-Cart Conversion',
+    title: 'Search Performance',
     description:
-      'AI semantic vector search understands shopper intent, surfacing relevant products and personalized bundles that increase order value.',
+      'Identify searches that lead to purchases and those that repeatedly return no results.',
     image: catalogSearchImg,
-    imageAlt: 'AI search and product recommendation lift 3D illustration',
+    imageAlt: 'Search performance 3D illustration',
   },
   {
-    id: 'peak-resilience',
+    id: 'peak-trading-reliability',
     number: '04',
-    title: 'Zero Downtime During Flash Sales',
+    title: 'Peak Trading Reliability',
     description:
-      'Serverless auto-scaling cloud architecture handles massive sudden spikes during viral marketing campaigns and holiday flash sales.',
+      'Measure checkout errors and response times during campaigns against an ordinary trading day.',
     image: storefrontImg,
-    imageAlt: 'Zero downtime and high scalability 3D illustration',
+    imageAlt: 'Peak trading reliability 3D illustration',
   },
 ];
 
 /**
- * 9. Frequently Asked Questions
+ * 10. Frequently Asked Questions
  */
 export const RETAIL_FAQS: FAQItemData[] = [
   {
     id: 'faq-1',
-    question: 'What is headless commerce and why is it beneficial for retail brands?',
+    question: 'What is retail software development?',
     answer:
-      'Headless commerce decouples the frontend digital storefront (built with Next.js/React) from the backend commerce and inventory engine. This gives brands complete creative control over user experience, delivers sub-second page loads, enables seamless omnichannel updates across mobile and web, and improves Google Core Web Vitals scores without being limited by monolithic template constraints.',
+      'Retail software development involves designing, developing, and deploying customized software solutions for the retail industry. It helps businesses manage inventory, sales, customer relationships, and operations efficiently while driving growth, enhancing customer experiences, and boosting profitability.',
     isApproved: true,
   },
   {
     id: 'faq-2',
-    question: 'Can your platform connect to our existing ERP and warehouse systems?',
+    question: 'Why do retail businesses need custom retail software solutions?',
     answer:
-      'Yes. We specialize in building robust bidirectional API integrations with enterprise ERPs (SAP, NetSuite, Microsoft Dynamics), Warehouse Management Systems (Manhattan, Infor, custom WMS), and physical Point-of-Sale (POS) systems to ensure real-time inventory and order synchronization.',
+      'Custom retail software solutions address specific business needs, offering seamless inventory management, automated workflows, personalized customer experiences, and real-time insights. This boosts operational efficiency, reduces costs, and improves overall business performance in a competitive retail market.',
     isApproved: true,
   },
   {
     id: 'faq-3',
-    question: 'How do you handle sudden traffic spikes during Black Friday or flash sales?',
+    question: 'How long does it take to develop a custom retail software solution?',
     answer:
-      'We architect cloud-native serverless systems using AWS/GCP auto-scaling groups, edge CDN caching (Cloudflare/Fastly), distributed Redis caching, and asynchronous order queuing with Apache Kafka or AWS SQS. This guarantees that your checkout process remains responsive even when concurrent user traffic surges by 100x.',
+      'The development timeline varies based on project complexity, required features, and third-party integrations. Simple retail solutions may take 3-6 months, while complex enterprise-level retail software can take 12 months or longer to ensure high performance and scalability.',
     isApproved: true,
   },
   {
     id: 'faq-4',
-    question: 'What payment methods and gateways do you support?',
+    question: 'Do you offer post-launch support and maintenance?',
     answer:
-      'We integrate all major global and regional payment rails, including Stripe, Adyen, PayPal, Apple Pay, Google Pay, Buy Now Pay Later services (Klarna, Afterpay, Affirm), and regional payment switches, complete with automated chargeback defense and PCI-DSS Level 1 tokenization.',
+      'Yes, we provide 24/7 post-launch support, including software updates, bug fixes, performance monitoring, and feature enhancements to ensure seamless retail operations. Our maintenance services help your software stay updated and optimized for business growth.',
     isApproved: true,
   },
   {
     id: 'faq-5',
-    question: 'What is the typical timeline to launch a custom retail e-commerce platform?',
+    question: 'What technologies do you use for retail software development?',
     answer:
-      'A production-grade headless e-commerce storefront with custom payment integrations, PIM catalog setup, and ERP inventory sync typically launches in 10 to 14 weeks, followed by comprehensive load testing before launch.',
+      'We utilize advanced technologies like Artificial Intelligence (AI), Machine Learning (ML), Internet of Things (IoT), Cloud Computing, Blockchain, and Predictive Analytics to develop scalable, secure, and future-ready retail software solutions.',
+    isApproved: true,
+  },
+  {
+    id: 'faq-6',
+    question: 'Can retail software optimize inventory management and reduce stockouts?',
+    answer:
+      'Yes, our retail software solutions provide real-time inventory tracking, demand forecasting, and automated stock replenishment. This minimizes stockouts, prevents overstocking, and optimizes inventory management to reduce operational costs and boost profitability.',
     isApproved: true,
   },
 ];

@@ -36,6 +36,7 @@ import {
   RETAIL_CHALLENGES,
   RETAIL_AI_USE_CASES,
   RETAIL_PARTNER_CAPABILITIES,
+  RETAIL_DELIVERY_STEPS,
   catalogSearchImg,
   storefrontImg,
 } from './retailEcommerceData';
@@ -47,7 +48,7 @@ export const RetailEcommercePage: React.FC = () => {
     updateSEOMetadata({
       title: 'Retail & E-Commerce Software Development | Webkorps',
       description:
-        'Build high-converting headless digital commerce storefronts, distributed order management, AI product discovery, and omnichannel retail platforms.',
+        'Build connected storefronts, retail apps and order management software for online sales, store pickup, inventory and returns.',
       canonicalUrl: 'https://www.webkorps.com/industries/retail-ecommerce',
     });
   }, []);
@@ -77,12 +78,12 @@ export const RetailEcommercePage: React.FC = () => {
       <main id="retail-main-content" tabIndex={-1} className="wk-retail-page__main">
         {/* SECTION 01: Hero Section */}
         <ServiceHero
-          badge="Retail & E-Commerce Solutions"
+          badge="Retail & E-Commerce Development"
           titleLine1={
             <span className="wk-retail-hero-title">
-              Next-Gen{' '}
+              Connect Online{' '}
               <span className="wk-retail-hero-word">
-                R
+                Sh
                 <span className="wk-retail-hero-svg-badge" aria-hidden="true">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -109,17 +110,17 @@ export const RetailEcommercePage: React.FC = () => {
                     />
                   </svg>
                 </span>
-                etail for
+                pping
               </span>
             </span>
           }
           titleLine2={
             <>
-              Connected <span className="wk-service-hero__title-accent">Omnichannel Commerce</span>
+              With <span className="wk-service-hero__title-accent">In-Store Service</span>
             </>
           }
-          description="Build high-converting headless digital commerce storefronts, distributed order management, AI product discovery, and omnichannel retail platforms."
-          ctaText="Discuss Your Commerce Project"
+          description="Webkorps develops storefronts, retail apps and order management systems that keep product availability, payments and returns consistent across every sales channel."
+          ctaText="Discuss Your Retail Project"
           ctaHref="/contact-us"
         />
 
@@ -128,10 +129,11 @@ export const RetailEcommercePage: React.FC = () => {
           id="retail-stats"
           title={
             <>
-              Retail &amp; Digital Commerce <span className="wk-logistics-stats__title-accent">at a Glance</span>
+              What Happens Between{' '}
+              <span className="wk-logistics-stats__title-accent">Search and Delivery?</span>
             </>
           }
-          subtitle="Real-time checkout conversion benchmarks, inventory accuracy metrics, and mobile commerce engagement rates shaping modern retail."
+          subtitle="Explore a sample retail order funnel to see where shoppers need help and where staff need better stock information."
           featured={RETAIL_STATS.featured}
           items={RETAIL_STATS.secondary}
         />
@@ -141,10 +143,11 @@ export const RetailEcommercePage: React.FC = () => {
           id="retail-ecosystem"
           title={
             <>
-              How Modern <span className="wk-logistics-eco__title-accent">Omnichannel Commerce Works</span>
+              From Product Search to{' '}
+              <span className="wk-logistics-eco__title-accent">Repeat Purchase</span>
             </>
           }
-          subtitle="From headless storefront discovery and AI search to frictionless checkout, multi-hub fulfillment, and automated loyalty retention."
+          subtitle="Keep product, order and loyalty information available whether customers shop online, in an app or at the counter."
           stages={RETAIL_ECOSYSTEM_STAGES}
         />
 
@@ -153,10 +156,11 @@ export const RetailEcommercePage: React.FC = () => {
           id="retail-challenges"
           title={
             <>
-              Why Modern Commerce <span className="wk-logistics-ch__title-accent">Gets Complex</span>
+              What Gets in the Way{' '}
+              <span className="wk-logistics-ch__title-accent">of a Sale?</span>
             </>
           }
-          subtitle="Monolithic legacy platforms, inventory sync delays between online and physical stores, and cart abandonment hurt retail margins."
+          subtitle="A shopper may find the right product online and still leave when the delivery date or price changes at checkout."
           items={RETAIL_CHALLENGES}
         />
 
@@ -165,11 +169,11 @@ export const RetailEcommercePage: React.FC = () => {
           id="retail-solutions"
           title={
             <>
-              Modular Technology for{' '}
-              <span className="wk-capabilities__title-accent">High-Growth Retail Brands</span>
+              Retail Software Built{' '}
+              <span className="wk-capabilities__title-accent">Around the Customer Journey</span>
             </>
           }
-          subtitle="We engineer composable commerce solutions for headless storefronts, distributed order routing, and 1-click digital wallet checkouts."
+          subtitle="Connect digital storefronts to the stock, payment and fulfillment systems your teams already use."
           items={RETAIL_CAPABILITIES}
         />
 
@@ -178,10 +182,11 @@ export const RetailEcommercePage: React.FC = () => {
           id="retail-ai"
           title={
             <>
-              Smarter Retail <span className="wk-logistics-ai__title-accent">with AI</span>
+              How AI Supports{' '}
+              <span className="wk-logistics-ai__title-accent">Retail Decisions</span>
             </>
           }
-          subtitle="AI predicts demand, personalizes product discovery, and optimizes gross margins across omnichannel storefronts."
+          subtitle="Help merchandising teams understand demand, improve product discovery and handle common service requests."
           image={catalogSearchImg}
           useCases={RETAIL_AI_USE_CASES}
         />
@@ -192,11 +197,11 @@ export const RetailEcommercePage: React.FC = () => {
           title={
             <>
               Commerce Platforms for{' '}
-              <span className="wk-domain-sol__title-accent">Every Retail Model</span>
+              <span className="wk-domain-sol__title-accent">Different Sales Models</span>
             </>
           }
-          subtitle="Tailored digital commerce platforms for D2C brands, B2B wholesale portals, and multi-vendor marketplaces."
-          engineeringLabel="Webkorps Commerce Engineering"
+          subtitle="Choose how you sell to see the workflows Webkorps can connect."
+          engineeringLabel="How We Help"
           domains={RETAIL_BUSINESS_DOMAINS}
         />
 
@@ -205,56 +210,80 @@ export const RetailEcommercePage: React.FC = () => {
           id="retail-partner"
           title={
             <>
-              Your Strategic <span className="wk-logistics-pt__title-accent">Commerce Engineering Partner</span>
+              Why Choose Webkorps for{' '}
+              <span className="wk-logistics-pt__title-accent">
+                Custom Retail Software Development Solutions
+              </span>
             </>
           }
-          subtitle="From headless MACH architecture to high-concurrency flash sale performance, Webkorps delivers end-to-end retail software development."
+          subtitle="Webkorps specializes in delivering innovative retail software development solutions that streamline business operations, boost efficiency, and improve customer engagement. Our tailored solutions optimize inventory management, enhance decision-making, and drive business growth, ensuring long-term profitability in a highly competitive retail environment."
           image={storefrontImg}
           capabilities={RETAIL_PARTNER_CAPABILITIES}
         />
 
         {/* SECTION 09: Commerce Delivery Process */}
-        <ProvenDeliveryProcess />
+        <ProvenDeliveryProcess
+          title={
+            <>
+              Step-by-Step Retail Software{' '}
+              <span className="wk-delivery-proc__title-accent">
+                Development Process for Maximum Efficiency
+              </span>
+            </>
+          }
+          subtitle="At Webkorps, our structured retail software development process ensures seamless development, deployment, and optimization of scalable retail solutions. We deliver innovative, AI-driven retail software that enhances demand forecasting, product placement, and operational efficiency, driving business growth and improved customer experiences."
+          steps={RETAIL_DELIVERY_STEPS}
+        />
 
         {/* SECTION 10: Measurable Commerce Outcomes */}
         <ServiceOutcomes
           id="retail-outcomes"
           title={
             <>
-              Drive Conversions with <span className="wk-service-outcomes__title-accent">Ultra-Fast</span> Storefronts
+              Measure Retail{' '}
+              <span className="wk-service-outcomes__title-accent">Performance Across Channels</span>
             </>
           }
-          subtitle="35% higher checkout conversions, 99.4% real-time inventory precision, and zero downtime during peak seasonal promotions."
+          subtitle="Track the customer journey from product search to successful delivery."
           items={RETAIL_OUTCOMES}
         />
 
         {/* SECTION 11: Future-Ready Retail Tech Stack */}
         <TechnologyExpertise
           id="retail-tech-stack"
-          titlePart1="Future-Ready"
-          titlePart2="Retail Tech Stack"
-          subtitle="We leverage headless GraphQL APIs, MACH architecture, and distributed CDN caching to ensure sub-second page loads."
+          titlePart1="Technology Behind Our"
+          titlePart2="Retail & E-Commerce Solutions"
+          subtitle="We select tools to fit your current systems, user needs and operating environment."
         />
 
         {/* SECTION 12: Relevant Case Studies & Client Trust */}
         <BrandTrustStrip variant="services" />
-        <ClientTestimonials />
+        <ClientTestimonials
+          title={
+            <>
+              What <span className="wk-testimonials__title-accent">Our Clients</span> Say About
+              Webkorps
+            </>
+          }
+          subtitle="Clients share how their teams use the software we built together."
+        />
 
         {/* SECTION 13: Frequently Asked Questions & Primary CTA */}
         <FAQ
           id="retail-faq"
           title={
             <>
-              Retail Engineering <span className="wk-faq__title-accent">Questions Answered</span>
+              Everything You Need to Know:{' '}
+              <span className="wk-faq__title-accent">Retail Software Development FAQs</span>
             </>
           }
-          subtitle="Everything you need to know about building, scaling, and modernizing enterprise digital commerce platforms with Webkorps."
+          subtitle="Clear answers to common questions about custom retail software, omnichannel integration, and post-launch support."
           items={RETAIL_FAQS}
           showCta={true}
           ctaProps={{
-            title: 'Ready to elevate your digital commerce experience?',
-            desc: 'Schedule a technical consultation with our senior commerce architects. We analyze checkout drop-offs, review headless architectures, and deliver an engineering roadmap.',
-            buttonText: 'Discuss Your Commerce Project',
+            title: 'Plan Your Next Retail Release',
+            desc: 'Share the channels you sell through and the order, inventory or checkout problem you want to solve first.',
+            buttonText: 'Discuss Your Retail Project',
             buttonHref: '/contact-us',
           }}
         />
