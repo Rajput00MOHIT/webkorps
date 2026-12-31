@@ -11,7 +11,6 @@ import { TechnologyServicesSection } from './TechnologyServicesSection';
 import { TechnologyBenefitsSection } from './TechnologyBenefitsSection';
 import { EventCtaBannerSection } from './EventCtaBannerSection';
 import { TechnologyExpertise } from '@/sections/technologies/TechnologyExpertise/TechnologyExpertise';
-import { TECHNOLOGY_CATEGORIES, TechCategory } from '@/sections/technologies/TechnologyExpertise/technologyData';
 import { ProvenDeliveryProcess } from '@/sections/custom-software/ProvenDeliveryProcess/ProvenDeliveryProcess';
 import { PROVEN_DELIVERY_STEPS } from '@/sections/custom-software/ProvenDeliveryProcess/provenDeliveryProcessData';
 import './TechnologyPageView.css';
@@ -411,51 +410,13 @@ export function TechnologyPageView({
         onSelectTarget={onSelectTarget}
       />
 
-      {/* Future-Ready Technology Section (Reused) */}
+      {/* Future-Ready Technology Section (Reused directly with full 9 categories) */}
       {(() => {
         const fr = tech.futureReadyConfig;
-        if (!fr?.visible) return null;
+        if (fr && !fr.visible) return null;
 
-        const builtinIconMap = new Map<string, React.ReactNode>();
-        for (const cat of TECHNOLOGY_CATEGORIES) {
-          for (const item of cat.technologies) {
-            builtinIconMap.set(item.id, item.icon);
-          }
-        }
-
-        const mappedCategories: TechCategory[] = (fr.categories || [])
-          .filter((c) => c.visible)
-          .map((cat) => ({
-            id: cat.id,
-            name: cat.name,
-            panelTitle: cat.panelTitle,
-            description: cat.description,
-            technologies: (cat.technologies || [])
-              .filter((t) => t.visible)
-              .map((t) => ({
-                id: t.id,
-                name: t.name,
-                label: t.label || undefined,
-                icon: t.logoUrl ? (
-                  <img
-                    src={t.logoUrl}
-                    alt={t.alt || t.name}
-                    style={{ width: '48px', height: '48px', objectFit: 'contain' }}
-                  />
-                ) : (
-                  builtinIconMap.get(t.builtinIconId) || (
-                    <span style={{ fontSize: '13px', fontWeight: 700, color: '#1887C9' }}>
-                      {t.name.slice(0, 4)}
-                    </span>
-                  )
-                ),
-              })),
-          }));
-
-        if (mappedCategories.length === 0) return null;
-
-        const headingText = fr.headingText || 'Future-Ready Technology';
-        const hl = (fr.highlightedText || '').trim();
+        const headingText = fr?.headingText || 'Future-Ready Technology';
+        const hl = (fr?.highlightedText || 'Future-Ready').trim();
         let headingNode: React.ReactNode = <span className="wk-tech-exp__title-dark">{headingText}</span>;
         if (hl) {
           const idx = headingText.toLowerCase().indexOf(hl.toLowerCase());
@@ -482,9 +443,7 @@ export function TechnologyPageView({
             <TechnologyExpertise
               id="future-ready-technology"
               headingNode={headingNode}
-              subtitle={fr.subtitle}
-              categories={mappedCategories}
-              defaultActiveCategoryId={fr.defaultActiveCategoryId}
+              subtitle={fr?.subtitle || 'We use reliable, modern technologies to build secure, scalable software.'}
             />
           </div>
         );
@@ -623,8 +582,10 @@ export function TechnologyPageView({
         }}
       />
 
-      {/* Dynamic Detail Sections */}
-      {(tech.sections || []).filter((sec) => sec.type !== 'services' && sec.type !== 'process').map((sec) => renderSection(sec))}
+      {/* Dynamic Detail Sections (exclude legacy sections superseded by dedicated Figma sections) */}
+      {(tech.sections || [])
+        .filter((sec) => !['overview', 'why_choose', 'advantages', 'services', 'process', 'final_cta'].includes(sec.type))
+        .map((sec) => renderSection(sec))}
     </div>
   );
 }

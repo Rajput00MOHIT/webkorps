@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { NextResponse } from 'next/server';
@@ -37,9 +38,19 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Only PDF, DOC, and DOCX resumes are accepted' }, { status: 400 });
     }
     const cwd = process.cwd();
-    const resumeDir = cwd.endsWith('/frontend')
+    const localResumeDir = cwd.endsWith('/frontend')
       ? path.join(cwd, 'data', 'resumes')
       : path.join(cwd, 'frontend', 'data', 'resumes');
+    let resumeDir = path.join(os.tmpdir(), 'webkorps-cms-resumes');
+    if (!process.env.VERCEL && !process.env.AWS_LAMBDA_FUNCTION_NAME) {
+      try {
+        fs.mkdirSync(localResumeDir, { recursive: true });
+        fs.accessSync(localResumeDir, fs.constants.W_OK);
+        resumeDir = localResumeDir;
+      } catch {
+        // Fall back to OS temp directory if read-only
+      }
+    }
     fs.mkdirSync(resumeDir, { recursive: true });
     const safeFile = `${Date.now()}-${crypto.randomUUID().slice(0, 6)}${ext}`;
     resumePath = path.join(resumeDir, safeFile);

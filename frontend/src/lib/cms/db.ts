@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
@@ -48,11 +49,32 @@ let dbInstance: DatabaseSync | null = null;
 
 function getDbPath(): string {
   const cwd = process.cwd();
-  const dataDir = cwd.endsWith('/frontend')
+  const localDataDir = cwd.endsWith('/frontend')
     ? path.join(cwd, 'data')
     : path.join(cwd, 'frontend', 'data');
-  fs.mkdirSync(dataDir, { recursive: true });
-  return path.join(dataDir, 'webkorps-cms.db');
+  const localDbPath = path.join(localDataDir, 'webkorps-cms.db');
+
+  if (!process.env.VERCEL && !process.env.AWS_LAMBDA_FUNCTION_NAME) {
+    try {
+      fs.mkdirSync(localDataDir, { recursive: true });
+      fs.accessSync(localDataDir, fs.constants.W_OK);
+      return localDbPath;
+    } catch {
+      // Fall back to OS temp directory if local path is read-only
+    }
+  }
+
+  const tmpDir = path.join(os.tmpdir(), 'webkorps-cms');
+  fs.mkdirSync(tmpDir, { recursive: true });
+  const tmpDbPath = path.join(tmpDir, 'webkorps-cms.db');
+  if (!fs.existsSync(tmpDbPath) && fs.existsSync(localDbPath)) {
+    try {
+      fs.copyFileSync(localDbPath, tmpDbPath);
+    } catch {
+      // Ignore copy failure; DatabaseSync will create and seed a fresh DB
+    }
+  }
+  return tmpDbPath;
 }
 
 export function getCmsDb(): DatabaseSync {
@@ -306,6 +328,7 @@ export function getCmsDb(): DatabaseSync {
   dbInstance = db;
   seedDefaultEventIfEmpty(db);
   seedDefaultTechnologiesIfEmpty(db);
+  seedDefaultBlogsIfEmpty(db);
   return db;
 }
 
@@ -3074,6 +3097,101 @@ export function updateTechnology(
   const updated = getTechnologyById(id)!;
   recordTechnologyRevision(db, updated, summary);
   return updated;
+}
+
+function seedDefaultBlogsIfEmpty(db: DatabaseSync) {
+  const count = Number((db.prepare(`SELECT COUNT(*) as c FROM cms_blogs`).get() as any)?.c || 0);
+  if (count > 0) return;
+
+  const now = new Date().toISOString();
+  const seeds = [
+    {
+      id: 'blog_app_cost_2026',
+      title: 'Best NoviSign Alternatives: 9 Digital Signage Platforms Compared',
+      slug: 'best-novisign-alternatives-digital-signage',
+      category: 'Communications',
+      author: 'Webkorps Editorial',
+      excerpt:
+        'If you are evaluating a NoviSign alternative, you are likely weighing cost per screen, security controls, integration depth or how well the platform...',
+      publishedAt: '2026-12-01T00:00:00.000Z',
+    },
+    {
+      id: 'blog_industrial_iot_2026',
+      title: 'Industrial IoT Pilots Are Failing. Here Is Where to Fix Them',
+      slug: 'industrial-iot-pilots-are-failing',
+      category: 'AI-ML Development',
+      author: 'Webkorps Editorial',
+      excerpt:
+        'Most IIoT initiatives stall between proof-of-concept and factory rollout. Learn how edge telemetry, unified data pipelines, and resilient cloud sync...',
+      publishedAt: '2026-11-18T00:00:00.000Z',
+    },
+    {
+      id: 'blog_power_bi_2026',
+      title: 'Power BI Consulting for Enterprise Digital Transformation',
+      slug: 'power-bi-consulting-digital-transformation',
+      category: 'Technology',
+      author: 'Webkorps Editorial',
+      excerpt:
+        'Turn fragmented ERP and CRM data into real-time executive dashboards. Explore governance, row-level security, and semantic modeling patterns...',
+      publishedAt: '2026-11-04T00:00:00.000Z',
+    },
+    {
+      id: 'blog_rails_scale_2026',
+      title: 'Scaling Ruby on Rails Applications for High-Traffic Platforms',
+      slug: 'scaling-ruby-on-rails-applications',
+      category: 'Engineering',
+      author: 'Webkorps Editorial',
+      excerpt:
+        'From database read replicas and Sidekiq worker tuning to fragment caching and zero-downtime migrations, discover proven Rails scaling...',
+      publishedAt: '2026-10-22T00:00:00.000Z',
+    },
+    {
+      id: 'blog_cloud_finops_2026',
+      title: 'Cloud FinOps: Cutting AWS & Kubernetes Spend Without Slowing Teams',
+      slug: 'cloud-finops-aws-kubernetes-spend',
+      category: 'Cloud & DevOps',
+      author: 'Webkorps Editorial',
+      excerpt:
+        'Right-sizing compute, autoscaling spot nodes, and eliminating idle storage can reduce monthly cloud bills by 30%+ without sacrificing...',
+      publishedAt: '2026-10-08T00:00:00.000Z',
+    },
+    {
+      id: 'blog_ai_agents_2026',
+      title: 'Production AI Workflows: Guardrails, Evals & Latency Optimization',
+      slug: 'production-ai-workflows-guardrails-evals',
+      category: 'AI-ML Development',
+      author: 'Webkorps Editorial',
+      excerpt:
+        'Moving generative AI from demo to production requires deterministic tool contracts, automated evaluation suites, and strict cost controls...',
+      publishedAt: '2026-09-25T00:00:00.000Z',
+    },
+  ];
+
+  const stmt = db.prepare(
+    `INSERT INTO cms_blogs (
+      id, title, slug, category, author, excerpt, featuredImage, blocksJson,
+      status, seoTitle, seoDescription, publishedAt, updatedAt
+    ) VALUES (?, ?, ?, ?, ?, ?, '', ?, 'PUBLISHED', ?, ?, ?, ?)`
+  );
+
+  for (const s of seeds) {
+    const blocks = [
+      { id: `${s.id}_p1`, type: 'paragraph', content: s.excerpt },
+    ];
+    stmt.run(
+      s.id,
+      s.title,
+      s.slug,
+      s.category,
+      s.author,
+      s.excerpt,
+      JSON.stringify(blocks),
+      `${s.title} | Webkorps`,
+      s.excerpt,
+      s.publishedAt,
+      now
+    );
+  }
 }
 
 export function duplicateTechnology(id: string): CmsTechnology | null {

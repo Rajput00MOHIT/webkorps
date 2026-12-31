@@ -5,6 +5,7 @@ import { Footer } from '@/sections/home/Footer/Footer';
 import { BottomNavigation } from '@/components/BottomNavigation';
 import { BlogHero } from '@/sections/blog/BlogHero';
 import { listBlogs } from '@/lib/cms/db';
+import './BlogPage.css';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,13 +17,15 @@ export const metadata: Metadata = {
 };
 
 export default function BlogPage() {
-  const posts = listBlogs(true).map((b) => ({
-    ...b,
-    shortDescription: b.excerpt,
-    featuredImageUrl: b.featuredImage,
-    featuredImageAlt: b.title,
-    authorName: b.author,
-  }));
+  const posts = listBlogs(true)
+    .slice(0, 6)
+    .map((b) => ({
+      ...b,
+      shortDescription: b.excerpt,
+      featuredImageUrl: b.featuredImage,
+      featuredImageAlt: b.title,
+      authorName: b.author,
+    }));
 
   return (
     <div style={{ minHeight: '100vh', background: '#FFFFFF' }}>
@@ -30,7 +33,7 @@ export default function BlogPage() {
       <main id="blog-main-content" tabIndex={-1}>
         <BlogHero />
 
-        <section style={{ maxWidth: '1200px', margin: '0 auto', padding: '48px 24px 96px' }}>
+        <section className="wk-blog-page-wrap">
           {posts.length === 0 ? (
             <div
               style={{
@@ -64,104 +67,63 @@ export default function BlogPage() {
               </Link>
             </div>
           ) : (
-            <div
-              style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))',
-                gap: '24px',
-              }}
-            >
-              {posts.map((post) => (
-                <Link
-                  key={post.id}
-                  href={`/insights/${post.slug}`}
-                  style={{
-                    display: 'flex',
-                    flexDirection: 'column',
-                    background: '#FFFFFF',
-                    border: '1px solid #E2E8F0',
-                    borderRadius: '18px',
-                    overflow: 'hidden',
-                    textDecoration: 'none',
-                    color: 'inherit',
-                  }}
-                >
-                  {post.featuredImageUrl && (
-                    <img
-                      src={post.featuredImageUrl}
-                      alt={post.featuredImageAlt || post.title}
-                      style={{ width: '100%', height: '200px', objectFit: 'cover', display: 'block' }}
-                    />
-                  )}
-                  <div
-                    style={{
-                      padding: '22px',
-                      display: 'flex',
-                      flexDirection: 'column',
-                      gap: '10px',
-                      flex: 1,
-                    }}
+            <div className="wk-blog-grid">
+              {posts.map((post) => {
+                const formattedDate = post.publishedAt
+                  ? new Date(post.publishedAt).toLocaleDateString('en-US', {
+                      month: 'long',
+                      day: 'numeric',
+                      year: 'numeric',
+                    })
+                  : '';
+
+                return (
+                  <Link
+                    key={post.id}
+                    href={`/insights/${post.slug}`}
+                    className="wk-blog-card-item"
                   >
-                    <div
-                      style={{
-                        display: 'flex',
-                        justifyContent: 'space-between',
-                        alignItems: 'center',
-                        fontSize: '0.78rem',
-                      }}
-                    >
-                      <span
-                        style={{
-                          padding: '3px 10px',
-                          borderRadius: '9999px',
-                          background: 'rgba(24, 135, 201, 0.1)',
-                          color: '#0369A1',
-                          fontWeight: 600,
-                        }}
-                      >
-                        {post.category}
-                      </span>
-                      <span style={{ color: '#64748B' }}>
-                        {post.publishedAt
-                          ? new Date(post.publishedAt).toLocaleDateString('en-US', {
-                              month: 'short',
-                              day: 'numeric',
-                              year: 'numeric',
-                            })
-                          : ''}
-                      </span>
+                    <div className="wk-blog-card-media">
+                      {post.featuredImageUrl ? (
+                        <img
+                          src={post.featuredImageUrl}
+                          alt={post.featuredImageAlt || post.title}
+                        />
+                      ) : (
+                        <div className="wk-blog-card-cover">
+                          <h3 className="wk-blog-card-cover-title">
+                            {post.title.split(':')[0]}
+                            {post.title.includes(':') ? ':' : ''}
+                            {post.title.includes(':') && (
+                              <>
+                                <br />
+                                <span className="wk-blog-card-cover-accent">
+                                  {post.title.split(':').slice(1).join(':').trim()}
+                                </span>
+                              </>
+                            )}
+                          </h3>
+                          {post.shortDescription && (
+                            <p className="wk-blog-card-cover-sub">{post.shortDescription}</p>
+                          )}
+                          <span className="wk-blog-card-cover-bar" aria-hidden="true" />
+                        </div>
+                      )}
                     </div>
-                    <h2
-                      style={{
-                        fontFamily: 'var(--font-family-heading, "Plus Jakarta Sans", sans-serif)',
-                        fontSize: '1.2rem',
-                        fontWeight: 700,
-                        color: '#0F172A',
-                        margin: 0,
-                        lineHeight: 1.35,
-                      }}
-                    >
-                      {post.title}
-                    </h2>
-                    {post.shortDescription && (
-                      <p style={{ margin: 0, fontSize: '0.92rem', color: '#475569', lineHeight: 1.6 }}>
-                        {post.shortDescription}
-                      </p>
-                    )}
-                    <div
-                      style={{
-                        marginTop: 'auto',
-                        paddingTop: '12px',
-                        fontSize: '0.84rem',
-                        color: '#1887C9',
-                        fontWeight: 600,
-                      }}
-                    >
-                      {post.authorName} · Read Article →
+
+                    <div className="wk-blog-card-body">
+                      <span className="wk-blog-card-pill">{post.category}</span>
+                      <h2 className="wk-blog-card-heading">{post.title}</h2>
+                      <div className="wk-blog-card-meta">
+                        {formattedDate ? `${formattedDate} | ${post.category}` : post.category}
+                      </div>
+                      {post.shortDescription && (
+                        <p className="wk-blog-card-excerpt">{post.shortDescription}</p>
+                      )}
                     </div>
-                  </div>
-                </Link>
-              ))}
+                  </Link>
+                );
+              })}
             </div>
           )}
         </section>

@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { NextResponse } from 'next/server';
@@ -11,8 +12,18 @@ function getUploadDir() {
   const dir = cwd.endsWith('/frontend')
     ? path.join(cwd, 'public', 'uploads', 'cms')
     : path.join(cwd, 'frontend', 'public', 'uploads', 'cms');
-  fs.mkdirSync(dir, { recursive: true });
-  return dir;
+  if (!process.env.VERCEL && !process.env.AWS_LAMBDA_FUNCTION_NAME) {
+    try {
+      fs.mkdirSync(dir, { recursive: true });
+      fs.accessSync(dir, fs.constants.W_OK);
+      return dir;
+    } catch {
+      // Fall back to OS temp directory if read-only
+    }
+  }
+  const tmpDir = path.join(os.tmpdir(), 'webkorps-cms-uploads');
+  fs.mkdirSync(tmpDir, { recursive: true });
+  return tmpDir;
 }
 
 export async function GET() {
