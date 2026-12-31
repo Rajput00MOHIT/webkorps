@@ -3,35 +3,57 @@
 import React from 'react';
 import Link from 'next/link';
 import { CASE_STUDIES_NAV_DATA } from './navigationData';
+import { getImgSrc } from '../../utils/image';
+import cignaImg from '../../assets/case-studies/cigna.png';
+import paypalImg from '../../assets/case-studies/paypal.png';
+import acimaImg from '../../assets/brands/acima.png';
+import cryoportImg from '../../assets/brands/cryoport.png';
 
 interface CaseStudiesMenuProps {
   onItemClick?: () => void;
 }
 
+const CASE_STUDY_THUMBS: Record<string, any> = {
+  cigna: cignaImg,
+  paypal: paypalImg,
+  acima: acimaImg,
+  cryoport: cryoportImg,
+};
+
 export const CaseStudiesMenu: React.FC<CaseStudiesMenuProps> = ({ onItemClick }) => {
   return (
     <div className="wk-mega-menu__generic">
       <div className="wk-mega-menu__generic-grid wk-mega-menu__generic-grid--2col">
-        {CASE_STUDIES_NAV_DATA.map((study, idx) => (
-          <Link
-            key={study.id}
-            href={study.href || '/case-studies'}
-            className="wk-mega-menu__item wk-mega-menu__item--card"
-            onClick={onItemClick}
-            style={{ '--item-stagger': `${idx * 40}ms` } as React.CSSProperties}
-          >
-            <div className="wk-mega-menu__item-content">
-              <div className="wk-mega-menu__insight-meta">
-                <span className="wk-mega-menu__category-tag">{study.category}</span>
-                <span className="wk-mega-menu__read-time" style={{ color: '#0066FF', fontWeight: 600 }}>
-                  {study.client}
-                </span>
+        {CASE_STUDIES_NAV_DATA.map((study, idx) => {
+          const thumb = CASE_STUDY_THUMBS[study.id];
+          return (
+            <Link
+              key={study.id}
+              href={study.href || '/case-studies'}
+              className="wk-mega-menu__item wk-mega-menu__item--card wk-mega-menu__case-card"
+              onClick={onItemClick}
+              style={{ '--item-stagger': `${idx * 40}ms` } as React.CSSProperties}
+            >
+              {thumb && (
+                <div className="wk-mega-menu__case-thumb">
+                  <img
+                    src={getImgSrc(thumb)}
+                    alt={study.client}
+                    className="wk-mega-menu__case-thumb-img"
+                  />
+                </div>
+              )}
+              <div className="wk-mega-menu__item-content">
+                <div className="wk-mega-menu__case-meta">
+                  <span className="wk-mega-menu__category-tag">{study.category}</span>
+                  <span className="wk-mega-menu__case-client">{study.client}</span>
+                </div>
+                <span className="wk-mega-menu__item-title">{study.title}</span>
+                <p className="wk-mega-menu__item-desc">{study.description}</p>
               </div>
-              <span className="wk-mega-menu__item-title">{study.title}</span>
-              <p className="wk-mega-menu__item-desc">{study.description}</p>
-            </div>
-          </Link>
-        ))}
+            </Link>
+          );
+        })}
       </div>
 
       <div className="wk-mega-menu__footer">
