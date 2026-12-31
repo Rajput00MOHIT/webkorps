@@ -82,7 +82,7 @@ export const calculateDelay = (angleDeg: number, period: number = ORBIT_PERIOD_S
 export const OEM_PARTNERS_DATA: OEMPartner[] = [
   // =========================================================================
   // LANE 1: OUTER PATH (Radius: var(--r-outer))
-  // Visible: Cisco (-168°), AWS (-128°), Salesforce (-90°), HPE Juniper (-14°)
+  // Evenly spaced 48° apart: -162°, -114°, -66°, -18°
   // =========================================================================
   {
     id: 'cisco-1',
@@ -91,10 +91,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'outer',
     orbitRadiusCss: 'var(--r-outer)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: -168,
-    delaySeconds: calculateDelay(-168),
+    initialAngleDeg: -162,
+    delaySeconds: calculateDelay(-162),
     badgeSize: 116,
-    logoMaxWidth: 78,
+    logoMaxWidth: 96,
   },
   {
     id: 'aws-1',
@@ -103,10 +103,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'outer',
     orbitRadiusCss: 'var(--r-outer)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: -106,
-    delaySeconds: calculateDelay(-106),
+    initialAngleDeg: -114,
+    delaySeconds: calculateDelay(-114),
     badgeSize: 116,
-    logoMaxWidth: 84,
+    logoMaxWidth: 96,
   },
   {
     id: 'salesforce-1',
@@ -115,10 +115,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'outer',
     orbitRadiusCss: 'var(--r-outer)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: -90,
-    delaySeconds: calculateDelay(-90),
+    initialAngleDeg: -66,
+    delaySeconds: calculateDelay(-66),
     badgeSize: 116,
-    logoMaxWidth: 82,
+    logoMaxWidth: 96,
   },
   {
     id: 'hpe-juniper-1',
@@ -127,10 +127,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'outer',
     orbitRadiusCss: 'var(--r-outer)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: -12,
-    delaySeconds: calculateDelay(-12),
+    initialAngleDeg: -18,
+    delaySeconds: calculateDelay(-18),
     badgeSize: 116,
-    logoMaxWidth: 90,
+    logoMaxWidth: 102,
   },
   // Lane 1 Twin Copies (180° offset for instant left re-entry as right copy exits)
   {
@@ -140,10 +140,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'outer',
     orbitRadiusCss: 'var(--r-outer)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: 12,
-    delaySeconds: calculateDelay(12),
+    initialAngleDeg: 18,
+    delaySeconds: calculateDelay(18),
     badgeSize: 116,
-    logoMaxWidth: 78,
+    logoMaxWidth: 96,
   },
   {
     id: 'aws-2',
@@ -152,10 +152,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'outer',
     orbitRadiusCss: 'var(--r-outer)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: 74,
-    delaySeconds: calculateDelay(74),
+    initialAngleDeg: 66,
+    delaySeconds: calculateDelay(66),
     badgeSize: 116,
-    logoMaxWidth: 84,
+    logoMaxWidth: 96,
   },
   {
     id: 'salesforce-2',
@@ -164,10 +164,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'outer',
     orbitRadiusCss: 'var(--r-outer)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: 90,
-    delaySeconds: calculateDelay(90),
+    initialAngleDeg: 114,
+    delaySeconds: calculateDelay(114),
     badgeSize: 116,
-    logoMaxWidth: 82,
+    logoMaxWidth: 96,
   },
   {
     id: 'hpe-juniper-2',
@@ -176,15 +176,15 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'outer',
     orbitRadiusCss: 'var(--r-outer)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: 168,
-    delaySeconds: calculateDelay(168),
+    initialAngleDeg: 162,
+    delaySeconds: calculateDelay(162),
     badgeSize: 116,
-    logoMaxWidth: 90,
+    logoMaxWidth: 102,
   },
 
   // =========================================================================
   // LANE 2: MIDDLE PATH (Radius: var(--r-middle))
-  // Visible: Trellix (-145°), Fortinet (-70°), CloudSEK (-28°)
+  // Evenly spaced 55° apart: -145°, -90°, -35°
   // =========================================================================
   {
     id: 'trellix-1',
@@ -196,7 +196,7 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     initialAngleDeg: -145,
     delaySeconds: calculateDelay(-145),
     badgeSize: 116,
-    logoMaxWidth: 82,
+    logoMaxWidth: 98,
   },
   {
     id: 'fortinet-1',
@@ -205,10 +205,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'middle',
     orbitRadiusCss: 'var(--r-middle)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: -70,
-    delaySeconds: calculateDelay(-70),
+    initialAngleDeg: -90,
+    delaySeconds: calculateDelay(-90),
     badgeSize: 116,
-    logoMaxWidth: 92,
+    logoMaxWidth: 104,
   },
   {
     id: 'cloudsek-1',
@@ -217,10 +217,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'middle',
     orbitRadiusCss: 'var(--r-middle)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: -28,
-    delaySeconds: calculateDelay(-28),
+    initialAngleDeg: -35,
+    delaySeconds: calculateDelay(-35),
     badgeSize: 116,
-    logoMaxWidth: 88,
+    logoMaxWidth: 102,
   },
   // Lane 2 Twin Copies (180° offset for instant left re-entry as right copy exits)
   {
@@ -233,7 +233,7 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     initialAngleDeg: 35,
     delaySeconds: calculateDelay(35),
     badgeSize: 116,
-    logoMaxWidth: 82,
+    logoMaxWidth: 98,
   },
   {
     id: 'fortinet-2',
@@ -242,10 +242,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'middle',
     orbitRadiusCss: 'var(--r-middle)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: 110,
-    delaySeconds: calculateDelay(110),
+    initialAngleDeg: 90,
+    delaySeconds: calculateDelay(90),
     badgeSize: 116,
-    logoMaxWidth: 92,
+    logoMaxWidth: 104,
   },
   {
     id: 'cloudsek-2',
@@ -254,15 +254,15 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'middle',
     orbitRadiusCss: 'var(--r-middle)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: 152,
-    delaySeconds: calculateDelay(152),
+    initialAngleDeg: 145,
+    delaySeconds: calculateDelay(145),
     badgeSize: 116,
-    logoMaxWidth: 88,
+    logoMaxWidth: 102,
   },
 
   // =========================================================================
   // LANE 3: INNER PATH (Radius: var(--r-inner))
-  // Visible: Sysdig (-122°), Adobe (-46°)
+  // Evenly spaced 70° apart: -125°, -55°
   // =========================================================================
   {
     id: 'sysdig-1',
@@ -271,10 +271,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'inner',
     orbitRadiusCss: 'var(--r-inner)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: -122,
-    delaySeconds: calculateDelay(-122),
+    initialAngleDeg: -125,
+    delaySeconds: calculateDelay(-125),
     badgeSize: 116,
-    logoMaxWidth: 86,
+    logoMaxWidth: 100,
   },
   {
     id: 'adobe-1',
@@ -283,10 +283,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'inner',
     orbitRadiusCss: 'var(--r-inner)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: -46,
-    delaySeconds: calculateDelay(-46),
+    initialAngleDeg: -55,
+    delaySeconds: calculateDelay(-55),
     badgeSize: 116,
-    logoMaxWidth: 82,
+    logoMaxWidth: 98,
   },
   // Lane 3 Twin Copies (180° offset for instant left re-entry as right copy exits)
   {
@@ -296,10 +296,10 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'inner',
     orbitRadiusCss: 'var(--r-inner)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: 58,
-    delaySeconds: calculateDelay(58),
+    initialAngleDeg: 55,
+    delaySeconds: calculateDelay(55),
     badgeSize: 116,
-    logoMaxWidth: 86,
+    logoMaxWidth: 100,
   },
   {
     id: 'adobe-2',
@@ -308,9 +308,9 @@ export const OEM_PARTNERS_DATA: OEMPartner[] = [
     orbit: 'inner',
     orbitRadiusCss: 'var(--r-inner)',
     speedSeconds: ORBIT_PERIOD_SECONDS,
-    initialAngleDeg: 134,
-    delaySeconds: calculateDelay(134),
+    initialAngleDeg: 125,
+    delaySeconds: calculateDelay(125),
     badgeSize: 116,
-    logoMaxWidth: 82,
+    logoMaxWidth: 98,
   },
 ];

@@ -18,13 +18,15 @@
 .wk-tech-partner__card {
   position: relative;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: stretch;
-  gap: clamp(2rem, 3vw, 4rem);
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: clamp(1.5rem, 2.5vw, 3rem);
+  max-width: 1120px;
+  margin: 0 auto;
+  border-radius: 20px;
   background: linear-gradient(135deg, #F0F7FD 0%, #FFFFFF 52%, #F4F9FD 100%);
-  padding: clamp(2.5rem, 4.5vw, 4.5rem) 0 0 clamp(2rem, 4.5vw, 5rem);
+  padding: clamp(2rem, 3vw, 3rem) clamp(1.5rem, 3vw, 3rem) 0 clamp(2rem, 3.5vw, 3.5rem);
   overflow: hidden;
-
 }
 
 /* ==========================================================================
@@ -37,15 +39,15 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding-bottom: clamp(2.5rem, 4.5vw, 4.5rem);
+  padding-bottom: clamp(2rem, 3vw, 3rem);
 }
 
 .wk-tech-partner__title {
   font-family: var(--font-family-heading);
-  font-size: clamp(1.35rem, 4.2vw, 3.75rem);
+  font-size: clamp(1.5rem, 3vw, 2.75rem);
   font-weight: 700;
-  line-height: 1.14;
-  letter-spacing: -0.03em;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
   color: var(--color-text-primary, #0F172A);
   margin: 0;
   opacity: 0;
@@ -65,11 +67,11 @@
 
 .wk-tech-partner__subtitle {
   font-family: var(--font-family-sans);
-  font-size: clamp(1.05rem, 1.25vw, 1.25rem);
+  font-size: clamp(0.95rem, 1.05vw, 1.05rem);
   line-height: 1.6;
   color: var(--color-text-secondary, #475569);
-  margin: clamp(1.25rem, 2vw, 1.75rem) 0 0 0;
-  max-width: 520px;
+  margin: 1rem 0 0 0;
+  max-width: 460px;
   opacity: 0;
   transform: translateY(16px);
   transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.12s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.12s;
@@ -147,8 +149,8 @@
   position: relative;
   display: flex;
   align-items: flex-end;
-  justify-content: flex-end;
-  min-height: 380px;
+  justify-content: center;
+  min-height: 260px;
   opacity: 0;
   transform: scale(0.97);
   transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.15s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.15s;
@@ -167,14 +169,14 @@
 .wk-tech-partner__phone-img {
   display: block;
   height: auto;
-  max-height: clamp(430px, 46vw, 580px);
+  max-height: clamp(240px, 28vw, 320px);
   width: auto;
-  max-width: 114%;
+  max-width: 100%;
   object-fit: contain;
-  object-position: bottom right;
+  object-position: bottom center;
   user-select: none;
-  margin-bottom: -10px;
-  margin-right: -10px;
+  margin-bottom: 0;
+  margin-right: 0;
   transition: transform 0.35s ease;
 }
 
@@ -211,7 +213,7 @@
   }
 
   .wk-tech-partner__phone-img {
-    max-height: 400px;
+    max-height: 300px;
     margin-right: 0;
     object-position: bottom center;
   }
