@@ -23,7 +23,7 @@
   gap: clamp(1.5rem, 2.5vw, 3rem);
   max-width: 1120px;
   margin: 0 auto;
-  border-radius: 20px;
+
   background: linear-gradient(135deg, #F0F7FD 0%, #FFFFFF 52%, #F4F9FD 100%);
   padding: clamp(2rem, 3vw, 3rem) clamp(1.5rem, 3vw, 3rem) 0 clamp(2rem, 3.5vw, 3.5rem);
   overflow: hidden;
@@ -111,18 +111,12 @@
   text-decoration: none;
   padding: 1rem 2.25rem;
   border-radius: 9999px;
-  box-shadow: 0 10px 25px rgba(24, 135, 201, 0.32);
+
   transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
   user-select: none;
   cursor: pointer;
 }
 
-.wk-tech-partner__btn:hover {
-  background-color: #1274AF;
-  color: #FFFFFF;
-  transform: translateY(-2px);
-  box-shadow: 0 14px 30px rgba(24, 135, 201, 0.25);
-}
 
 .wk-tech-partner__btn:focus-visible {
   outline: 3px solid #1887C9;

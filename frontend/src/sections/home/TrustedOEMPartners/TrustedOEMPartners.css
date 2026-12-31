@@ -47,6 +47,7 @@
   max-width: 1440px;
   height: clamp(420px, 46vw, 660px);
   margin: 0 auto;
+  overflow: hidden;
   user-select: none;
 
   /* Responsive Orbital Geometric Radii Variables matching SVG exactly */
@@ -261,10 +262,15 @@
 @keyframes wk-badge-depth {
   0% {
     opacity: 0;
+    scale: 0.96;
+  }
+
+  3% {
+    opacity: 0;
     scale: 0.98;
   }
 
-  2% {
+  7% {
     opacity: 1;
     scale: 1;
   }
@@ -274,29 +280,34 @@
     scale: 1;
   }
 
-  48% {
+  43% {
     opacity: 1;
     scale: 1;
   }
 
-  50% {
+  47% {
     opacity: 0;
     scale: 0.98;
+  }
+
+  50% {
+    opacity: 0;
+    scale: 0.96;
   }
 
   50.1% {
     opacity: 0;
-    scale: 0.98;
+    scale: 0.96;
   }
 
   99.9% {
     opacity: 0;
-    scale: 0.98;
+    scale: 0.96;
   }
 
   100% {
     opacity: 0;
-    scale: 0.98;
+    scale: 0.96;
   }
 }
 
