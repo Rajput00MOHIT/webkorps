@@ -1,0 +1,121 @@
+.wk-evt-ctab-outer {
+  width: 100%;
+  padding: 28px 24px;
+  box-sizing: border-box;
+  background: #ffffff;
+}
+
+.wk-evt-ctab-section {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.wk-evt-ctab-inner {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.wk-evt-ctab-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.wk-evt-ctab-heading {
+  margin: 0 0 16px;
+}
+
+.wk-evt-ctab-desc {
+  margin: 0 0 28px;
+}
+
+.wk-evt-ctab-btn-wrap {
+  display: flex;
+}
+
+.wk-evt-ctab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wk-evt-ctab-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.16);
+}
+
+.wk-evt-ctab-media {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+}
+
+.wk-evt-ctab-media img {
+  display: block;
+}
+
+.wk-evt-ctab-media-empty {
+  width: 280px;
+  height: 200px;
+  border: 2px dashed rgba(255, 255, 255, 0.6);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 1024px) {
+  .wk-evt-ctab-heading {
+    font-size: clamp(28px, 4.2vw, 40px) !important;
+  }
+
+  .wk-evt-ctab-media img {
+    max-width: 300px !important;
+    max-height: 240px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .wk-evt-ctab-inner {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 28px;
+  }
+
+  .wk-evt-ctab-content {
+    width: 100% !important;
+  }
+
+  .wk-evt-ctab-media {
+    width: 100%;
+    justify-content: center !important;
+  }
+
+  .wk-evt-ctab-media img {
+    width: 100% !important;
+    max-width: 300px !important;
+    height: auto !important;
+    transform: none !important;
+  }
+}

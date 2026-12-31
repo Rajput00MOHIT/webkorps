@@ -1,0 +1,237 @@
+.wk-techd-page {
+  background: #ffffff;
+  color: #0f172a;
+  font-family: var(--font-inter, Inter, sans-serif);
+  width: 100%;
+  overflow-x: clip;
+}
+
+.wk-techd-hero {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wk-techd-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.wk-techd-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  line-height: 1.2;
+  width: fit-content;
+}
+
+.wk-techd-heading-wrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.wk-techd-icon-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  padding: 8px;
+  flex-shrink: 0;
+}
+
+.wk-techd-icon-pill img {
+  display: block;
+  object-fit: contain;
+}
+
+.wk-techd-heading {
+  margin: 0;
+  letter-spacing: -0.025em;
+}
+
+.wk-techd-cursor {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+.wk-techd-desc {
+  margin: 0;
+}
+
+.wk-techd-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  width: fit-content;
+  box-shadow: 0 10px 26px rgba(24, 135, 201, 0.25);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.wk-techd-cta:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.96);
+}
+
+/* Detail Sections */
+.wk-techd-sec {
+  width: 100%;
+  overflow-x: clip;
+}
+
+.wk-techd-sec-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.wk-techd-sec-head {
+  max-width: 760px;
+  margin-bottom: 36px;
+}
+
+.wk-techd-sec-title {
+  margin: 0 0 10px;
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.wk-techd-sec-sub {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.wk-techd-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.wk-techd-grid.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.wk-techd-grid.cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.wk-techd-grid.cols-1 {
+  grid-template-columns: 1fr;
+}
+
+.wk-techd-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #1887c9;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wk-techd-card h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.wk-techd-card p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #475569;
+}
+
+.wk-techd-split {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.wk-techd-split.is-left {
+  flex-direction: row-reverse;
+}
+
+.wk-techd-split-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.wk-techd-split-img {
+  flex-shrink: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #f1f5f9;
+}
+
+.wk-techd-split-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.wk-techd-banner {
+  border-radius: 20px;
+  padding: 48px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .wk-techd-grid.cols-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wk-techd-heading {
+    font-size: clamp(32px, 5vw, 48px) !important;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .wk-techd-grid.cols-3,
+  .wk-techd-grid.cols-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .wk-techd-split,
+  .wk-techd-split.is-left,
+  .wk-techd-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .wk-techd-split-img {
+    width: 100% !important;
+  }
+
+  .wk-techd-heading {
+    font-size: clamp(28px, 7vw, 38px) !important;
+  }
+}

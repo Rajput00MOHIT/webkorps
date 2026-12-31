@@ -1,0 +1,210 @@
+.wk-evt-meet-section,
+.wk-evt-cred-section,
+.wk-evt-rec-section {
+  background: #ffffff;
+  width: 100%;
+  overflow-x: clip;
+}
+
+.wk-evt-trust-inner {
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 1. Meet Us at the Event */
+.wk-evt-meet-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.wk-evt-meet-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.wk-evt-meet-heading {
+  margin: 0 0 10px;
+  letter-spacing: -0.02em;
+}
+
+.wk-evt-meet-desc {
+  margin: 0;
+}
+
+.wk-evt-meet-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow: 0 8px 20px rgba(24, 135, 201, 0.22);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.wk-evt-meet-cta:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.96);
+}
+
+/* 2. Company Credibility */
+.wk-evt-cred-card {
+  border: 1px solid #f1f5f9;
+}
+
+.wk-evt-cred-icon-wrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.wk-evt-cred-icon-wrap img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.wk-evt-cred-heading {
+  margin: 0 0 8px;
+  letter-spacing: -0.015em;
+}
+
+.wk-evt-cred-desc {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.wk-evt-cred-divider {
+  width: 100%;
+  margin: 28px 0;
+  border: none;
+}
+
+.wk-evt-cred-stats {
+  display: grid;
+  grid-template-columns: repeat(var(--cred-cols, 4), minmax(0, 1fr));
+}
+
+.wk-evt-cred-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.wk-evt-cred-stat-val {
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.wk-evt-cred-stat-label {
+  line-height: 1.4;
+}
+
+.wk-evt-cred-stat-desc {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* 3. Recognised By Top Organizations */
+.wk-evt-rec-divider-top {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 40px;
+}
+
+.wk-evt-rec-header {
+  margin-bottom: 28px;
+}
+
+.wk-evt-rec-title {
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+}
+
+.wk-evt-rec-sub {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.wk-evt-rec-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--rec-cols, 2), minmax(0, 1fr));
+}
+
+.wk-evt-rec-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-top: 1px solid #f1f5f9;
+  border-left: 1px solid #f1f5f9;
+  border-right: 1px solid #f1f5f9;
+  border-bottom-style: solid;
+  text-decoration: none;
+  transition: transform 0.18s ease;
+}
+
+.wk-evt-rec-card:hover {
+  transform: translateY(-1px);
+}
+
+.wk-evt-rec-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wk-evt-rec-img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .wk-evt-cred-stats {
+    grid-template-columns: repeat(min(2, var(--cred-cols, 4)), minmax(0, 1fr));
+  }
+
+  .wk-evt-rec-grid {
+    grid-template-columns: repeat(min(2, var(--rec-cols, 2)), minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .wk-evt-meet-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .wk-evt-cred-card {
+    padding: 28px 20px !important;
+  }
+
+  .wk-evt-cred-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wk-evt-rec-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .wk-evt-cred-stats {
+    grid-template-columns: 1fr;
+  }
+}

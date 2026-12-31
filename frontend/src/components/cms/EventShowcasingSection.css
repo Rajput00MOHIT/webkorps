@@ -1,0 +1,139 @@
+.wk-evt-sc-section {
+  width: 100%;
+  overflow-x: clip;
+}
+
+.wk-evt-sc-inner {
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.wk-evt-sc-header {
+  max-width: 720px;
+}
+
+.wk-evt-sc-title {
+  margin: 0 0 12px;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.wk-evt-sc-subtitle {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.wk-evt-sc-grid {
+  display: flex;
+}
+
+.wk-evt-sc-list {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.wk-evt-sc-item {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-top-style: solid;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: color 0.18s ease, background-color 0.18s ease, padding-left 0.18s ease;
+}
+
+.wk-evt-sc-item:last-child {
+  border-bottom-style: solid;
+}
+
+.wk-evt-sc-item:hover {
+  color: var(--sc-hover-color, #1582c6) !important;
+  padding-left: 6px;
+}
+
+.wk-evt-sc-item.is-active {
+  color: var(--sc-active-color, #1887c9) !important;
+  font-weight: 600 !important;
+}
+
+.wk-evt-sc-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+
+.wk-evt-sc-item-desc {
+  font-size: 14px;
+  font-weight: 400;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.wk-evt-sc-media-col {
+  flex: 1;
+  min-width: 0;
+}
+
+.wk-evt-sc-media-frame {
+  position: relative;
+  overflow: hidden;
+  background: #f1f5f9;
+  width: 100%;
+}
+
+.wk-evt-sc-media-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.wk-evt-sc-media-empty {
+  width: 100%;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+  border: 2px dashed #cbd5e1;
+  background: #f8fafc;
+}
+
+@media (max-width: 1024px) {
+  .wk-evt-sc-grid {
+    gap: 28px !important;
+  }
+
+  .wk-evt-sc-list {
+    width: 48% !important;
+  }
+
+  .wk-evt-sc-media-frame {
+    height: 480px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .wk-evt-sc-grid {
+    flex-direction: column;
+    gap: 24px !important;
+  }
+
+  .wk-evt-sc-list {
+    width: 100% !important;
+  }
+
+  .wk-evt-sc-media-frame {
+    height: 300px !important;
+  }
+}

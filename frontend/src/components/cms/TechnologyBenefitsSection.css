@@ -1,0 +1,154 @@
+.wk-techben-section {
+  width: 100%;
+  padding-left: 24px;
+  padding-right: 24px;
+  box-sizing: border-box;
+}
+
+.wk-techben-inner {
+  margin: 0 auto;
+  width: 100%;
+}
+
+.wk-techben-header {
+  width: 100%;
+}
+
+.wk-techben-heading {
+  margin: 0;
+}
+
+.wk-techben-subtitle {
+  margin: 10px 0 0 0;
+}
+
+.wk-techben-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.wk-techben-row {
+  display: grid;
+  grid-template-columns: minmax(0, var(--wk-ben-left-fr, 1fr)) minmax(0, var(--wk-ben-right-fr, 1fr));
+  width: 100%;
+}
+
+.wk-techben-row.is-text-only {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.wk-techben-text-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.wk-techben-img-col {
+  display: flex;
+  width: 100%;
+}
+
+.wk-techben-row.is-image-left .wk-techben-img-col {
+  order: 1;
+}
+
+.wk-techben-row.is-image-left .wk-techben-text-col {
+  order: 2;
+}
+
+.wk-techben-row.is-text-left .wk-techben-text-col {
+  order: 1;
+}
+
+.wk-techben-row.is-text-left .wk-techben-img-col {
+  order: 2;
+}
+
+.wk-techben-title {
+  margin: 0;
+}
+
+.wk-techben-desc {
+  margin: 14px 0 0 0;
+}
+
+.wk-techben-detail {
+  margin: 10px 0 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #64748B;
+}
+
+.wk-techben-img-frame {
+  background: #F1F5F9;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 390px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.wk-techben-img-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.2s ease;
+}
+
+.wk-techben-img-placeholder {
+  width: 100%;
+  min-height: 220px;
+  border: 2px dashed #CBD5E1;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748B;
+  font-size: 13px;
+  font-weight: 600;
+  background: #F8FAFC;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 960px) {
+  .wk-techben-row {
+    gap: 32px !important;
+  }
+
+  .wk-techben-title {
+    font-size: 26px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .wk-techben-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .wk-techben-heading {
+    font-size: 30px !important;
+  }
+
+  .wk-techben-row {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .wk-techben-row.is-image-left .wk-techben-text-col,
+  .wk-techben-row.is-text-left .wk-techben-text-col {
+    order: 1;
+  }
+
+  .wk-techben-row.is-image-left .wk-techben-img-col,
+  .wk-techben-row.is-text-left .wk-techben-img-col {
+    order: 2;
+  }
+
+  .wk-techben-img-frame {
+    width: 100% !important;
+  }
+}

@@ -11,6 +11,9 @@ node_modules
 dist
 dist-ssr
 *.local
+.pgdata
+.media-storage
+.private-resumes
 .next
 out
 
@@ -26,3 +29,5 @@ out
 *.sw?
 scratch/
 *.tsbuildinfo
+frontend/data/
+docs/cms/backups/*.tar.gz

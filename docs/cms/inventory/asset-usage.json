@@ -1,0 +1,3195 @@
+{
+  "source_sha": "e975b6ecb9e9d135a00b0582b5a5fb2ac80df241",
+  "total_files": 542,
+  "unique_blobs": 441,
+  "ext_counts": {
+    ".mp4": 2,
+    ".png": 507,
+    ".svg": 14,
+    ".txt": 1,
+    ".xml": 1,
+    ".csv": 2,
+    ".html": 2,
+    "": 1,
+    ".jpg": 11,
+    ".md": 1
+  },
+  "missing_references": [],
+  "usage_graph": {
+    "public/favicon.svg": [
+      {
+        "file": "src/app/layout.tsx",
+        "symbol": "/favicon.svg",
+        "kind": "public_path"
+      }
+    ],
+    "src/assets/ai/avatar-center.png": [
+      {
+        "file": "src/components/AIAssistant/AIAvatar.tsx",
+        "symbol": "avatarCenter",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/main logo.png": [
+      {
+        "file": "src/components/BottomNavigation/BottomNavigation.tsx",
+        "symbol": "mainLogo",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/home/Header/Header.tsx",
+        "symbol": "mainLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/industry-spotlight.png": [
+      {
+        "file": "src/components/BottomNavigation/IndustriesMenu.tsx",
+        "symbol": "industrySpotlightImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/insights/trends-tech.png": [
+      {
+        "file": "src/components/BottomNavigation/InsightsMenu.tsx",
+        "symbol": "trendsTechImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/insights/events-webinars.png": [
+      {
+        "file": "src/components/BottomNavigation/InsightsMenu.tsx",
+        "symbol": "eventsWebinarsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/wekorps iconsvg.svg": [
+      {
+        "file": "src/components/BottomNavigation/ServicesMenu.tsx",
+        "symbol": "wekorpsIcon",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Insights/ImpactPanel.tsx",
+        "symbol": "wekorpsIcon",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/tech-spotlight.png": [
+      {
+        "file": "src/components/BottomNavigation/TechnologiesMenu.tsx",
+        "symbol": "techSpotlightImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/Safe-express.png": [
+      {
+        "file": "src/data/caseStudies/safexpress.ts",
+        "symbol": "safeExpressAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/case-studies/CaseStudiesGrid/CaseStudiesGrid.tsx",
+        "symbol": "safeExpressAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/home/CaseStudies/caseStudiesData.ts",
+        "symbol": "safexpressAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/CaseStudyDetail/components/CaseStudyHero.tsx",
+        "symbol": "sfx",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/safeexpress.png": [
+      {
+        "file": "src/data/caseStudies/safexpress.ts",
+        "symbol": "safeExpressLogo",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/about/ClientTestimonials/ClientTestimonials.tsx",
+        "symbol": "safeexpressLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/left_ring_circle.png": [
+      {
+        "file": "src/sections/about/AboutCTA/AboutCTA.tsx",
+        "symbol": "leftRing",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/india/FinalConversion/FinalConversion.tsx",
+        "symbol": "leftRing",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/Right_ring_circle.png": [
+      {
+        "file": "src/sections/about/AboutCTA/AboutCTA.tsx",
+        "symbol": "rightRing",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/india/FinalConversion/FinalConversion.tsx",
+        "symbol": "rightRing",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/inclusive_culture.png": [
+      {
+        "file": "src/sections/about/AboutInsights/AboutInsights.tsx",
+        "symbol": "inclusiveCultureImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/Our_leadership.png": [
+      {
+        "file": "src/sections/about/AboutInsights/AboutInsights.tsx",
+        "symbol": "ourLeadershipImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/infrastructre.png": [
+      {
+        "file": "src/sections/about/AboutInsights/AboutInsights.tsx",
+        "symbol": "infrastructureImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/corporate.png": [
+      {
+        "file": "src/sections/about/AboutInsights/AboutInsights.tsx",
+        "symbol": "corporateImg",
+        "kind": "static_import"
+      }
+    ],
+    "public/about/webkorps_logo_reveal.mp4": [
+      {
+        "file": "src/sections/about/AboutOverview/AboutOverview.tsx",
+        "symbol": "/about/webkorps_logo_reveal.mp4",
+        "kind": "public_path"
+      }
+    ],
+    "src/assets/about/microsoft.png": [
+      {
+        "file": "src/sections/about/BrandTrustStrip/BrandTrustStrip.tsx",
+        "symbol": "microsoftLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/fortinet.png": [
+      {
+        "file": "src/sections/about/BrandTrustStrip/BrandTrustStrip.tsx",
+        "symbol": "fortinetLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/hubspot.png": [
+      {
+        "file": "src/sections/about/BrandTrustStrip/BrandTrustStrip.tsx",
+        "symbol": "hubspotLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/manageengine.png": [
+      {
+        "file": "src/sections/about/BrandTrustStrip/BrandTrustStrip.tsx",
+        "symbol": "manageEngineLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/holypay.png": [
+      {
+        "file": "src/sections/about/ClientTestimonials/ClientTestimonials.tsx",
+        "symbol": "holypayLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/deepakfertilizers.png": [
+      {
+        "file": "src/sections/about/ClientTestimonials/ClientTestimonials.tsx",
+        "symbol": "deepakLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/purvankara.png": [
+      {
+        "file": "src/sections/about/ClientTestimonials/ClientTestimonials.tsx",
+        "symbol": "puravankaraLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/crptoport.png": [
+      {
+        "file": "src/sections/about/ClientTestimonials/ClientTestimonials.tsx",
+        "symbol": "cryoportLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/acima.png": [
+      {
+        "file": "src/sections/about/ClientTestimonials/ClientTestimonials.tsx",
+        "symbol": "acimaLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/engagement-models/fixed-cost.jpg": [
+      {
+        "file": "src/sections/about/FlexibleEngagementModels/FlexibleEngagementModels.tsx",
+        "symbol": "fixedCostImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "fixedCostImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/engagement-models/on-hire.jpg": [
+      {
+        "file": "src/sections/about/FlexibleEngagementModels/FlexibleEngagementModels.tsx",
+        "symbol": "onHireImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "onHireImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/engagement-models/hourly.jpg": [
+      {
+        "file": "src/sections/about/FlexibleEngagementModels/FlexibleEngagementModels.tsx",
+        "symbol": "hourlyImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "hourlyImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/engagement-models/bucket-hours.jpg": [
+      {
+        "file": "src/sections/about/FlexibleEngagementModels/FlexibleEngagementModels.tsx",
+        "symbol": "bucketHoursImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "bucketHoursImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/engagement-models/discovery-phase.jpg": [
+      {
+        "file": "src/sections/about/FlexibleEngagementModels/FlexibleEngagementModels.tsx",
+        "symbol": "discoveryPhaseImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "discoveryPhaseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/customer_centric.png": [
+      {
+        "file": "src/sections/about/OurValues/OurValues.tsx",
+        "symbol": "customerCentricImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/innovation_exelence.png": [
+      {
+        "file": "src/sections/about/OurValues/OurValues.tsx",
+        "symbol": "innovationExcellenceImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/integrity.png": [
+      {
+        "file": "src/sections/about/OurValues/OurValues.tsx",
+        "symbol": "integrityImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/collebration.png": [
+      {
+        "file": "src/sections/about/OurValues/OurValues.tsx",
+        "symbol": "collaborationImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/learning_groawth.png": [
+      {
+        "file": "src/sections/about/OurValues/OurValues.tsx",
+        "symbol": "learningGrowthImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/commitment.png": [
+      {
+        "file": "src/sections/about/OurValues/OurValues.tsx",
+        "symbol": "commitmentImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Map_image.png": [
+      {
+        "file": "src/sections/about/TrustedPartner/TrustedPartner.tsx",
+        "symbol": "mapImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/home/Stats/Stats.tsx",
+        "symbol": "mapImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/about/logo_icon.png": [
+      {
+        "file": "src/sections/about/TrustedPartner/TrustedPartner.tsx",
+        "symbol": "logoIcon",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/01-ai-ml-consulting.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "consultingImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/02-machine-learning-model-development.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "predictiveImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/03-natural-language-processing-solutions.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "nlpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/04-generative-ai-deep-learning.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "genAiImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/05-ai-product-development-integration.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "productDevImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "aiProductImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/06-ai-powered-chatbots-virtual-assistants.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "agenticImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/07-ai-driven-data-analytics-forecasting.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "analyticsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "analyticsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/08-ai-ml-solutions-for-automation.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "automationImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "inventoryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/09-computer-vision-image-recognition.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "visionImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/10-ai-ml-for-personalized-recommendations.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "recommendationsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/11-ai-enabled-fraud-detection.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "fraudImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ai-ml-development/12-ai-ml-powered-cybersecurity-solutions.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAISolutions/EnterpriseAISolutions.tsx",
+        "symbol": "cybersecurityImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/ai-solutions/ai-cloud-stack/image 399.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAIStack/EnterpriseAIStack.tsx",
+        "symbol": "chatgptImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/ai-solutions/ai-cloud-stack/image 400.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAIStack/EnterpriseAIStack.tsx",
+        "symbol": "claudeImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/ai-solutions/ai-cloud-stack/image 401.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAIStack/EnterpriseAIStack.tsx",
+        "symbol": "perplexityImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/ai-solutions/ai-cloud-stack/image 402.png": [
+      {
+        "file": "src/sections/ai-solutions/EnterpriseAIStack/EnterpriseAIStack.tsx",
+        "symbol": "notebooklmImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/real-world-ai-results/AI health care.png": [
+      {
+        "file": "src/sections/ai-solutions/RealWorldAIResults/RealWorldAIResults.tsx",
+        "symbol": "healthcareImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Healthcare/healthcareData.ts",
+        "symbol": "aiHealthImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/real-world-ai-results/Ai payment solution.png": [
+      {
+        "file": "src/sections/ai-solutions/RealWorldAIResults/RealWorldAIResults.tsx",
+        "symbol": "paymentImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/real-world-ai-results/AI mental welness.png": [
+      {
+        "file": "src/sections/ai-solutions/RealWorldAIResults/RealWorldAIResults.tsx",
+        "symbol": "wellnessImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/ai-solutions/talk to use.png": [
+      {
+        "file": "src/sections/ai-solutions/SmarterProjectsBanner/SmarterProjectsBanner.tsx",
+        "symbol": "talkToUseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/careers/our_hiring.png": [
+      {
+        "file": "src/sections/careers/OurHiringProcess/OurHiringProcess.tsx",
+        "symbol": "hiringIllustration",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/Cigma.png": [
+      {
+        "file": "src/sections/case-studies/CaseStudiesGrid/CaseStudiesGrid.tsx",
+        "symbol": "cignaAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/CaseStudyDetail/components/CaseStudyRelatedAndCTA.tsx",
+        "symbol": "cignaAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/Sonic healthcare.png": [
+      {
+        "file": "src/sections/case-studies/CaseStudiesGrid/CaseStudiesGrid.tsx",
+        "symbol": "sonicHealthcareAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/CaseStudyDetail/components/CaseStudyRelatedAndCTA.tsx",
+        "symbol": "sonicHealthcareAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/paypal.png": [
+      {
+        "file": "src/sections/case-studies/CaseStudiesGrid/CaseStudiesGrid.tsx",
+        "symbol": "paypalAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/home/CaseStudies/caseStudiesData.ts",
+        "symbol": "paypalAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/india/RelevantWork/RelevantWork.tsx",
+        "symbol": "paypalAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/CaseStudyDetail/components/CaseStudyRelatedAndCTA.tsx",
+        "symbol": "paypalAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/Pebble.png": [
+      {
+        "file": "src/sections/case-studies/CaseStudiesGrid/CaseStudiesGrid.tsx",
+        "symbol": "pebbleAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/canopie.png": [
+      {
+        "file": "src/sections/case-studies/CaseStudiesGrid/CaseStudiesGrid.tsx",
+        "symbol": "canopieAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/home/CaseStudies/caseStudiesData.ts",
+        "symbol": "canopieAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/india/RelevantWork/RelevantWork.tsx",
+        "symbol": "canopieAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/Medhost.png": [
+      {
+        "file": "src/sections/case-studies/CaseStudiesGrid/CaseStudiesGrid.tsx",
+        "symbol": "medhostAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/Scoutr.png": [
+      {
+        "file": "src/sections/case-studies/CaseStudiesGrid/CaseStudiesGrid.tsx",
+        "symbol": "scoutrAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/Pebble web.png": [
+      {
+        "file": "src/sections/case-studies/CaseStudiesGrid/CaseStudiesGrid.tsx",
+        "symbol": "pebbleWebAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/hero element.png": [
+      {
+        "file": "src/sections/case-studies/CaseStudiesHero/CaseStudiesHero.tsx",
+        "symbol": "heroElementImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/custom-software-development/01-custom-software-development.png": [
+      {
+        "file": "src/sections/custom-software/CustomSoftwareServices/customSoftwareServicesData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "discoveryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/custom-software-development/02-web-development.png": [
+      {
+        "file": "src/sections/custom-software/CustomSoftwareServices/customSoftwareServicesData.ts",
+        "symbol": "webAppsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/custom-software-development/03-mobile-app-development.png": [
+      {
+        "file": "src/sections/custom-software/CustomSoftwareServices/customSoftwareServicesData.ts",
+        "symbol": "mobileAppsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/custom-software-development/04-dedicated-development-team.png": [
+      {
+        "file": "src/sections/custom-software/CustomSoftwareServices/customSoftwareServicesData.ts",
+        "symbol": "itStaffImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/custom-software-development/05-product-development.png": [
+      {
+        "file": "src/sections/custom-software/CustomSoftwareServices/customSoftwareServicesData.ts",
+        "symbol": "discoveryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/custom-software-development/06-e-commerce-development.png": [
+      {
+        "file": "src/sections/custom-software/CustomSoftwareServices/customSoftwareServicesData.ts",
+        "symbol": "customSoftwareImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/custom-software-development/07-ui-ux-design.png": [
+      {
+        "file": "src/sections/custom-software/CustomSoftwareServices/customSoftwareServicesData.ts",
+        "symbol": "integrationsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/custom-software-development/08-software-testing-and-quality-assurance.png": [
+      {
+        "file": "src/sections/custom-software/CustomSoftwareServices/customSoftwareServicesData.ts",
+        "symbol": "cloudDevopsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/industries/hospital.png": [
+      {
+        "file": "src/sections/custom-software/IndustrySolutionsForGrowth/industrySolutionsData.ts",
+        "symbol": "hospitalImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Healthcare/healthcareData.ts",
+        "symbol": "hospitalImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/industries/logistic.png": [
+      {
+        "file": "src/sections/custom-software/IndustrySolutionsForGrowth/industrySolutionsData.ts",
+        "symbol": "logisticImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/industries/fintech.png": [
+      {
+        "file": "src/sections/custom-software/IndustrySolutionsForGrowth/industrySolutionsData.ts",
+        "symbol": "fintechImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/industries/e-com.png": [
+      {
+        "file": "src/sections/custom-software/IndustrySolutionsForGrowth/industrySolutionsData.ts",
+        "symbol": "ecomImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/industries/education.png": [
+      {
+        "file": "src/sections/custom-software/IndustrySolutionsForGrowth/industrySolutionsData.ts",
+        "symbol": "educationImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/industries/manufacting.png": [
+      {
+        "file": "src/sections/custom-software/IndustrySolutionsForGrowth/industrySolutionsData.ts",
+        "symbol": "manufacturingImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/custom-software-development/outcomes/01-automate-business-operations.png": [
+      {
+        "file": "src/sections/custom-software/OurChallenge/OurChallenge.tsx",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Healthcare/healthcareData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/custom-software-development/outcomes/02-make-smarter-business-decisions.png": [
+      {
+        "file": "src/sections/custom-software/OurChallenge/OurChallenge.tsx",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Healthcare/healthcareData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/custom-software-development/outcomes/03-create-connected-experiences.png": [
+      {
+        "file": "src/sections/custom-software/OurChallenge/OurChallenge.tsx",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Healthcare/healthcareData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/custom-software-development/outcomes/04-scale-with-confidence.png": [
+      {
+        "file": "src/sections/custom-software/OurChallenge/OurChallenge.tsx",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Healthcare/healthcareData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/ai/ai-how-we-use.png": [
+      {
+        "file": "src/sections/home/AIInnovation/AIInnovation.tsx",
+        "symbol": "aiHowWeUse",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/ai/ai-helps-business.png": [
+      {
+        "file": "src/sections/home/AIInnovation/AIInnovation.tsx",
+        "symbol": "aiHelpsBusiness",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/ai/ai-dlc-method.png": [
+      {
+        "file": "src/sections/home/AIInnovation/AIInnovation.tsx",
+        "symbol": "aiDlcMethod",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/ai/ai-saas-smarter.png": [
+      {
+        "file": "src/sections/home/AIInnovation/AIInnovation.tsx",
+        "symbol": "aiSaasSmarter",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/deepak fetilizer.png": [
+      {
+        "file": "src/sections/home/CaseStudies/caseStudiesData.ts",
+        "symbol": "deepakFertilisersAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/cigna.png": [
+      {
+        "file": "src/sections/home/CaseStudies/caseStudiesData.ts",
+        "symbol": "cignaAsset",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/sections/india/RelevantWork/RelevantWork.tsx",
+        "symbol": "cignaAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/case-studies/peble.png": [
+      {
+        "file": "src/sections/home/CaseStudies/caseStudiesData.ts",
+        "symbol": "pebbleAsset",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/talktoourexpert.png": [
+      {
+        "file": "src/sections/home/Contact/ContactVisual.tsx",
+        "symbol": "talkToExpertImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/herobgdot.png": [
+      {
+        "file": "src/sections/home/Hero/Hero.css",
+        "symbol": "../../../assets/herobgdot.png",
+        "kind": "css_url"
+      }
+    ],
+    "src/assets/cardimage.png": [
+      {
+        "file": "src/sections/home/Hero/Hero.tsx",
+        "symbol": "cardImage",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/manufacturing.png": [
+      {
+        "file": "src/sections/home/Industries/Industries.tsx",
+        "symbol": "manufacturingArt",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/manufacturingConfig.tsx",
+        "symbol": "mfg3dImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics.png": [
+      {
+        "file": "src/sections/home/Industries/Industries.tsx",
+        "symbol": "logisticsArt",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/education.png": [
+      {
+        "file": "src/sections/home/Industries/Industries.tsx",
+        "symbol": "educationArt",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/educationConfig.tsx",
+        "symbol": "edu3dImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/healthcare.png": [
+      {
+        "file": "src/sections/home/Industries/Industries.tsx",
+        "symbol": "healthcareArt",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/fintech.png": [
+      {
+        "file": "src/sections/home/Industries/Industries.tsx",
+        "symbol": "fintechArt",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "banking3dHero",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/realestate.png": [
+      {
+        "file": "src/sections/home/Industries/Industries.tsx",
+        "symbol": "realestateArt",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "realEstate3dImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Blog/image 368.png": [
+      {
+        "file": "src/sections/home/Insights/insightsData.ts",
+        "symbol": "imgBlog1",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Blog/image 369.png": [
+      {
+        "file": "src/sections/home/Insights/insightsData.ts",
+        "symbol": "imgBlog2",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/integrations/integration-iot.png": [
+      {
+        "file": "src/sections/home/Integrations/Integrations.tsx",
+        "symbol": "integrationIot",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/integrations/integration-rpa.png": [
+      {
+        "file": "src/sections/home/Integrations/Integrations.tsx",
+        "symbol": "integrationRpa",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/integrations/integration-aiml.png": [
+      {
+        "file": "src/sections/home/Integrations/Integrations.tsx",
+        "symbol": "integrationAiml",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/integrations/integration-cybersecurity.png": [
+      {
+        "file": "src/sections/home/Integrations/Integrations.tsx",
+        "symbol": "integrationCybersecurity",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/integrations/integration-dataanalytics.png": [
+      {
+        "file": "src/sections/home/Integrations/Integrations.tsx",
+        "symbol": "integrationDataanalytics",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/integrations/integration-blockchain.png": [
+      {
+        "file": "src/sections/home/Integrations/Integrations.tsx",
+        "symbol": "integrationBlockchain",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/leadership/Chirag.png": [
+      {
+        "file": "src/sections/home/Leadership/Leadership.tsx",
+        "symbol": "chiragPhoto",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/leadership/amul.png": [
+      {
+        "file": "src/sections/home/Leadership/Leadership.tsx",
+        "symbol": "amulPhoto",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/leadership/parakh.png": [
+      {
+        "file": "src/sections/home/Leadership/Leadership.tsx",
+        "symbol": "parakhPhoto",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/leadership/swapnil.png": [
+      {
+        "file": "src/sections/home/Leadership/Leadership.tsx",
+        "symbol": "swapnilPhoto",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/leadership/ankur.png": [
+      {
+        "file": "src/sections/home/Leadership/Leadership.tsx",
+        "symbol": "ankurPhoto",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/leadership/vikas.png": [
+      {
+        "file": "src/sections/home/Leadership/Leadership.tsx",
+        "symbol": "vikasPhoto",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/leadership/mehul.png": [
+      {
+        "file": "src/sections/home/Leadership/Leadership.tsx",
+        "symbol": "mehulPhoto",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/leadership/aakash.png": [
+      {
+        "file": "src/sections/home/Leadership/Leadership.tsx",
+        "symbol": "aakashPhoto",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/leadership/ajay.png": [
+      {
+        "file": "src/sections/home/Leadership/Leadership.tsx",
+        "symbol": "ajayPhoto",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/brands/verizon.png": [
+      {
+        "file": "src/sections/home/LeadingBrands/LeadingBrands.tsx",
+        "symbol": "verizonLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/brands/acima.png": [
+      {
+        "file": "src/sections/home/LeadingBrands/LeadingBrands.tsx",
+        "symbol": "acimaLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/brands/bhai-bandhu.png": [
+      {
+        "file": "src/sections/home/LeadingBrands/LeadingBrands.tsx",
+        "symbol": "bhaiBandhuLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/brands/cryoport.png": [
+      {
+        "file": "src/sections/home/LeadingBrands/LeadingBrands.tsx",
+        "symbol": "cryoportLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/brands/puravankara.png": [
+      {
+        "file": "src/sections/home/LeadingBrands/LeadingBrands.tsx",
+        "symbol": "puravankaraLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/brands/property-finder.png": [
+      {
+        "file": "src/sections/home/LeadingBrands/LeadingBrands.tsx",
+        "symbol": "propertyFinderLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/brands/cloudshot.png": [
+      {
+        "file": "src/sections/home/LeadingBrands/LeadingBrands.tsx",
+        "symbol": "cloudshotLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/brands/InKind.png": [
+      {
+        "file": "src/sections/home/LeadingBrands/LeadingBrands.tsx",
+        "symbol": "inKindLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/brands/Shreelaxmi.png": [
+      {
+        "file": "src/sections/home/LeadingBrands/LeadingBrands.tsx",
+        "symbol": "shreeLaxmiLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technology-partner/Entrepreneur_giving_positive_fee…_202609081049 1.png": [
+      {
+        "file": "src/sections/home/NeedPartnerCallout/NeedPartnerCallout.tsx",
+        "symbol": "technologyPartnerImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/service-mobile.png": [
+      {
+        "file": "src/sections/home/Services/Services.tsx",
+        "symbol": "serviceMobile",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/service-web.png": [
+      {
+        "file": "src/sections/home/Services/Services.tsx",
+        "symbol": "serviceWeb",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/service-custom.png": [
+      {
+        "file": "src/sections/home/Services/Services.tsx",
+        "symbol": "serviceCustom",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/service-IOT.png": [
+      {
+        "file": "src/sections/home/Services/Services.tsx",
+        "symbol": "serviceIoT",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/service-enterprise.png": [
+      {
+        "file": "src/sections/home/Services/Services.tsx",
+        "symbol": "serviceEnterprise",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/service-aiml.png": [
+      {
+        "file": "src/sections/home/Services/Services.tsx",
+        "symbol": "serviceAiml",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/oem/logo_webkorps.png": [
+      {
+        "file": "src/sections/home/TrustedOEMPartners/TrustedOEMPartners.tsx",
+        "symbol": "logoWebkorps",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/oem/logo_salesforce.png": [
+      {
+        "file": "src/sections/home/TrustedOEMPartners/oemPartnersData.ts",
+        "symbol": "logoSalesforce",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/oem/logo_aws.png": [
+      {
+        "file": "src/sections/home/TrustedOEMPartners/oemPartnersData.ts",
+        "symbol": "logoAws",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/oem/logo_fortinet.png": [
+      {
+        "file": "src/sections/home/TrustedOEMPartners/oemPartnersData.ts",
+        "symbol": "logoFortinet",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/oem/logo_trellix.png": [
+      {
+        "file": "src/sections/home/TrustedOEMPartners/oemPartnersData.ts",
+        "symbol": "logoTrellix",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/oem/logo_sysdig.png": [
+      {
+        "file": "src/sections/home/TrustedOEMPartners/oemPartnersData.ts",
+        "symbol": "logoSysdig",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/oem/logo_adobe.png": [
+      {
+        "file": "src/sections/home/TrustedOEMPartners/oemPartnersData.ts",
+        "symbol": "logoAdobe",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/oem/logo_cloudsek.png": [
+      {
+        "file": "src/sections/home/TrustedOEMPartners/oemPartnersData.ts",
+        "symbol": "logoCloudsek",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/oem/logo_cisco.png": [
+      {
+        "file": "src/sections/home/TrustedOEMPartners/oemPartnersData.ts",
+        "symbol": "logoCisco",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/oem/logo_hpe_juniper.png": [
+      {
+        "file": "src/sections/home/TrustedOEMPartners/oemPartnersData.ts",
+        "symbol": "logoHpeJuniper",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/hero ind element.png": [
+      {
+        "file": "src/sections/industries/IndustriesHero/IndustriesHero.tsx",
+        "symbol": "heroIndElementImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/hero-visuals/Banking.png": [
+      {
+        "file": "src/sections/industries/IndustriesList/IndustriesList.tsx",
+        "symbol": "bankingImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "fintechHeroImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/hero-visuals/Healthcare.png": [
+      {
+        "file": "src/sections/industries/IndustriesList/IndustriesList.tsx",
+        "symbol": "healthcareImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/Healthcare/healthcareData.ts",
+        "symbol": "healthcareHeroImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/hero-visuals/Retail ecom.png": [
+      {
+        "file": "src/sections/industries/IndustriesList/IndustriesList.tsx",
+        "symbol": "retailImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/RetailEcommerce/retailEcommerceData.ts",
+        "symbol": "retailHeroImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/hero-visuals/Manufacturing.png": [
+      {
+        "file": "src/sections/industries/IndustriesList/IndustriesList.tsx",
+        "symbol": "manufacturingImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/manufacturingConfig.tsx",
+        "symbol": "mfgHeroImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/hero-visuals/Logistic.png": [
+      {
+        "file": "src/sections/industries/IndustriesList/IndustriesList.tsx",
+        "symbol": "logisticsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/hero-visuals/Education.png": [
+      {
+        "file": "src/sections/industries/IndustriesList/IndustriesList.tsx",
+        "symbol": "educationImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/educationConfig.tsx",
+        "symbol": "eduHeroImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/hero-visuals/Real state.png": [
+      {
+        "file": "src/sections/industries/IndustriesList/IndustriesList.tsx",
+        "symbol": "realEstateImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "realEstateHeroImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/hero-visuals/Travel.png": [
+      {
+        "file": "src/sections/industries/IndustriesList/IndustriesList.tsx",
+        "symbol": "travelImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/travelConfig.tsx",
+        "symbol": "travelHeroImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/hero-visuals/Automation.png": [
+      {
+        "file": "src/sections/industries/IndustriesList/IndustriesList.tsx",
+        "symbol": "automotiveImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/IndustryTemplate/data/automotiveConfig.tsx",
+        "symbol": "automotiveHeroImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/insights/blog_banner.png": [
+      {
+        "file": "src/sections/insights/FeaturedArticle/FeaturedArticle.tsx",
+        "symbol": "blogBannerImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/insights/Hero_element.png": [
+      {
+        "file": "src/sections/insights/InsightsHero/InsightsHero.tsx",
+        "symbol": "heroElementImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/insights/quote_mark.png": [
+      {
+        "file": "src/sections/insights/InsightsQuote/InsightsQuote.tsx",
+        "symbol": "quoteMarkImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/insights/ces_event_photo.png": [
+      {
+        "file": "src/sections/insights/RecentEvent/RecentEvent.tsx",
+        "symbol": "cesEventPhoto",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/insights/ces_logo.png": [
+      {
+        "file": "src/sections/insights/RecentEvent/RecentEvent.tsx",
+        "symbol": "cesLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/insights/Women.png": [
+      {
+        "file": "src/sections/insights/WomenInLeadership/WomenInLeadership.tsx",
+        "symbol": "womenImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/Agile_workflow.png": [
+      {
+        "file": "src/sections/services/AgileWorkflow/AgileWorkflow.tsx",
+        "symbol": "agileWorkflowImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/custom_software.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "customSoftwareImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/web development.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "webDevImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/Mobile_app_development.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "mobileDevImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/AI_ML_development.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "aiMlImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/Cloud_application_development.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "cloudAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/Enterprice_sofware.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/IOT.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "iotImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/IT_Staff.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "itStaffImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/IT_service.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "managedItImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/blockchain.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "blockchainImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/services-overview/cyber cecurity.png": [
+      {
+        "file": "src/sections/services/ServicesGrid/ServicesGrid.tsx",
+        "symbol": "cybersecurityImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/Rails.png": [
+      {
+        "file": "src/sections/technologies/CoreTechnologies/CoreTechnologies.tsx",
+        "symbol": "railsLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/Java.png": [
+      {
+        "file": "src/sections/technologies/CoreTechnologies/CoreTechnologies.tsx",
+        "symbol": "javaLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/Android.png": [
+      {
+        "file": "src/sections/technologies/CoreTechnologies/CoreTechnologies.tsx",
+        "symbol": "androidLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/IOS.png": [
+      {
+        "file": "src/sections/technologies/CoreTechnologies/CoreTechnologies.tsx",
+        "symbol": "iosLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/Python.png": [
+      {
+        "file": "src/sections/technologies/CoreTechnologies/CoreTechnologies.tsx",
+        "symbol": "pythonLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/dotnet.png": [
+      {
+        "file": "src/sections/technologies/CoreTechnologies/CoreTechnologies.tsx",
+        "symbol": "dotNetLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/React.png": [
+      {
+        "file": "src/sections/technologies/CoreTechnologies/CoreTechnologies.tsx",
+        "symbol": "reactLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/Php.png": [
+      {
+        "file": "src/sections/technologies/CoreTechnologies/CoreTechnologies.tsx",
+        "symbol": "phpLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/Angularjs.png": [
+      {
+        "file": "src/sections/technologies/CoreTechnologies/CoreTechnologies.tsx",
+        "symbol": "angularLogo",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/our-offerings/full-stack-engineering.png": [
+      {
+        "file": "src/sections/technologies/OurOfferings/OurOfferings.tsx",
+        "symbol": "fullStackImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/our-offerings/cloud-solutions.png": [
+      {
+        "file": "src/sections/technologies/OurOfferings/OurOfferings.tsx",
+        "symbol": "cloudSolutionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/our-offerings/api-development.png": [
+      {
+        "file": "src/sections/technologies/OurOfferings/OurOfferings.tsx",
+        "symbol": "apiDevImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/our-offerings/technology-consulting.png": [
+      {
+        "file": "src/sections/technologies/OurOfferings/OurOfferings.tsx",
+        "symbol": "techConsultingImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/technologies/Hero_img.png": [
+      {
+        "file": "src/sections/technologies/TechnologiesHero/TechnologiesHero.tsx",
+        "symbol": "heroImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/blockchain-development/01-smart-contract-architecture-audits.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "blockchainImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/blockchain-development/02-enterprise-distributed-ledgers-dlt.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "serviceBlockchainImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/blockchain-development/03-web3-dapps-wallet-integration.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "customWebImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/blockchain-development/04-rwa-tokenization-platforms.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/blockchain-development/05-layer-2-rollups-cross-chain-bridges.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "integrationsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/blockchain-development/06-chainlink-oracles-decentralized-data.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "cloudDevopsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/01-custom-web-app-development.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "webDevImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "webAppsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/01-android-app-development.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "mobileDevImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "mobileAppCustomImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/05-cloud-native-development.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "cloudNativeImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "cloudDevopsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/07-cloud-security-risk-management.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "securityImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "cyberSecurityImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ecommerce-solutions/05-e-commerce-website-design-and-development.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "ecommerceImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "webDevImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/07-enterprise-data-management.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "fintechInfraImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "enterpriseDataImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/07-full-stack-development.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "fullStackImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "fullStackImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/blockchain-development/outcomes/01-immutable-trust.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/blockchain-development/outcomes/02-autonomous-smart-contracts.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/blockchain-development/outcomes/03-real-world-asset-tokenization.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/blockchain-development/outcomes/04-audited-smart-security.png": [
+      {
+        "file": "src/views/BlockchainDevelopment/blockchainDevelopmentData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/careers/busniess.png": [
+      {
+        "file": "src/views/Careers/CareersPage.tsx",
+        "symbol": "businessImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/01-cloud-strategy-consulting.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "discoveryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/02-cloud-app-development.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "cloudAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/03-cloud-migration.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "cloudMigrationImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/04-cloud-integration.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "integrationsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/06-cloud-based-saas-development.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/08-managed-cloud-services.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "itServiceImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/09-cloud-computing-architecture.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "cloudArchImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/10-cloud-app-containerization.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "cloudContainerImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/11-cloud-infrastructure-management.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "customSoftwareImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/12-cloud-deployment.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "cloudDeploymentImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/cloud-application-development/13-cloud-support-maintenance.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "cloudSupportImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/cloud-application-development/outcomes/01-scalable-cloud-infrastructure.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/cloud-application-development/outcomes/02-faster-software-delivery.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/cloud-application-development/outcomes/03-optimized-cloud-spending.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/cloud-application-development/outcomes/04-secure-cloud-environments.png": [
+      {
+        "file": "src/views/CloudApplicationDevelopment/cloudApplicationDevelopmentData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ecommerce-solutions/01-e-commerce-consulting.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "discoveryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ecommerce-solutions/02-e-commerce-mobile-app-development.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "mobileAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ecommerce-solutions/03-e-commerce-front-end-development.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "customWebImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ecommerce-solutions/04-e-commerce-back-end-development.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ecommerce-solutions/06-e-commerce-integration.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "integrationsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "orderMgmtImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ecommerce-solutions/07-platform-based-development.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "ecomImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ecommerce-solutions/08-e-commerce-migration-and-upgrades.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "cloudDevopsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/ecommerce-solutions/09-e-commerce-support-and-optimization.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "itServiceImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/ecommerce-solutions/outcomes/01-optimized-shopping-experiences.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/ecommerce-solutions/outcomes/02-connected-commerce-operations.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/ecommerce-solutions/outcomes/03-scalable-commerce-infrastructure.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/ecommerce-solutions/outcomes/04-global-commerce-capabilities.png": [
+      {
+        "file": "src/views/EcommerceSolutions/ecommerceSolutionsData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/01-enterprise-software-consulting.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "discoveryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/02-custom-enterprise-software-development.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/03-enterprise-mobile-app-development.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "mobileAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/04-enterprise-web-development.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "customWebImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/05-software-integration-services.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "integrationsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/06-legacy-application-modernization.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "enterprisePageImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/08-enterprise-mobility-services.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "enterpriseMobilityImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/09-enterprise-software-testing.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "cloudDevopsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/10-digital-transformation-services.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "digitalTransformImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/11-cybersecurity-services.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "cyberSecurityImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "complianceImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/enterprise-software-development/12-application-maintenance-support.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "itServiceImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/enterprise-software-development/outcomes/01-streamlined-business-operations.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/enterprise-software-development/outcomes/02-unified-business-intelligence.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/enterprise-software-development/outcomes/03-seamless-system-integration.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/enterprise-software-development/outcomes/04-enterprise-security-governance.png": [
+      {
+        "file": "src/views/EnterpriseSoftwareDevelopment/enterpriseSoftwareData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/fintech/ecosystem/Digital Onboarding & eKYC.png": [
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "ekycImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/fintech/ecosystem/Core Account & Ledger.png": [
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "ledgerImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/fintech/ecosystem/Real-Time Payments.png": [
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "paymentsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/fintech/ecosystem/Fraud Detection & AML.png": [
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "fraudImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/fintech/ecosystem/Wealth & Algorithmic Investment.png": [
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "wealthImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/fintech/ecosystem/Open Banking & Partner APIs.png": [
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "openBankingImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/custom-software-capabilities/Enterprise software & platforms.png": [
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "aiPreviewImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/custom-software-capabilities/Cloud & DevOps solutions.png": [
+      {
+        "file": "src/views/Fintech/fintechData.ts",
+        "symbol": "partnerVisualImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/healthcare/ecosystem/Patient Intake & EHR.png": [
+      {
+        "file": "src/views/Healthcare/healthcareData.ts",
+        "symbol": "ehrImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/healthcare/ecosystem/Clinical Diagnostics & Telehealth.png": [
+      {
+        "file": "src/views/Healthcare/healthcareData.ts",
+        "symbol": "clinicalImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/healthcare/ecosystem/Smart Pharmacy & Dispensing.png": [
+      {
+        "file": "src/views/Healthcare/healthcareData.ts",
+        "symbol": "pharmacyImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/it-staff-augmentation/01-short-term-long-term-it-staffing.png": [
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "itStaffImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/it-staff-augmentation/02-dedicated-development-teams.png": [
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/it-staff-augmentation/03-full-time-part-time-it-professionals.png": [
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "webAppsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/it-staff-augmentation/04-on-demand-it-experts-for-critical-projects.png": [
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "cloudDevopsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/it-staff-augmentation/05-remote-on-site-it-staffing-solutions.png": [
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "mobileAppsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/it-staff-augmentation/06-on-demand-staff-augmentation.png": [
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "discoveryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/it-staff-augmentation/outcomes/01-faster-access-to-skilled-developers.png": [
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/it-staff-augmentation/outcomes/02-technical-skills-you-can-rely-on.png": [
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/it-staff-augmentation/outcomes/03-seamless-team-integration.png": [
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/it-staff-augmentation/outcomes/04-flexible-team-scaling.png": [
+      {
+        "file": "src/views/ITStaffAugmentation/itStaffAugmentationData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/automotive/ecosystem/stage-1.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/automotiveConfig.tsx",
+        "symbol": "stage1Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/automotive/ecosystem/stage-2.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/automotiveConfig.tsx",
+        "symbol": "stage2Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/automotive/ecosystem/stage-3.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/automotiveConfig.tsx",
+        "symbol": "stage3Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/automotive/ecosystem/stage-4.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/automotiveConfig.tsx",
+        "symbol": "stage4Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/automotive/ecosystem/stage-5.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/automotiveConfig.tsx",
+        "symbol": "stage5Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/automotive/ecosystem/stage-6.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/automotiveConfig.tsx",
+        "symbol": "stage6Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/education-illustration.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/educationConfig.tsx",
+        "symbol": "eduIllustImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/education/ecosystem/stage-1.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/educationConfig.tsx",
+        "symbol": "stage1Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/education/ecosystem/stage-2.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/educationConfig.tsx",
+        "symbol": "stage2Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/education/ecosystem/stage-3.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/educationConfig.tsx",
+        "symbol": "stage3Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/education/ecosystem/stage-4.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/educationConfig.tsx",
+        "symbol": "stage4Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/education/ecosystem/stage-5.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/educationConfig.tsx",
+        "symbol": "stage5Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/education/ecosystem/stage-6.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/educationConfig.tsx",
+        "symbol": "stage6Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/manufacturing-illustration.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/manufacturingConfig.tsx",
+        "symbol": "mfgIllustImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/manufacturing/ecosystem/stage-1.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/manufacturingConfig.tsx",
+        "symbol": "stage1Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/manufacturing/ecosystem/stage-2.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/manufacturingConfig.tsx",
+        "symbol": "stage2Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/manufacturing/ecosystem/stage-3.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/manufacturingConfig.tsx",
+        "symbol": "stage3Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/manufacturing/ecosystem/stage-4.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/manufacturingConfig.tsx",
+        "symbol": "stage4Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/manufacturing/ecosystem/stage-5.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/manufacturingConfig.tsx",
+        "symbol": "stage5Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/manufacturing/ecosystem/stage-6.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/manufacturingConfig.tsx",
+        "symbol": "stage6Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/real-estate/ecosystem/stage-1.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "stage1Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/real-estate/ecosystem/stage-2.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "stage2Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/real-estate/ecosystem/stage-3.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "stage3Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/real-estate/ecosystem/stage-4.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "stage4Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/real-estate/ecosystem/stage-5.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "stage5Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/real-estate/ecosystem/stage-6.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/realEstateConfig.tsx",
+        "symbol": "stage6Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/travel-hospitality/ecosystem/stage-1.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/travelConfig.tsx",
+        "symbol": "stage1Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/travel-hospitality/ecosystem/stage-2.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/travelConfig.tsx",
+        "symbol": "stage2Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/travel-hospitality/ecosystem/stage-3.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/travelConfig.tsx",
+        "symbol": "stage3Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/travel-hospitality/ecosystem/stage-4.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/travelConfig.tsx",
+        "symbol": "stage4Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/travel-hospitality/ecosystem/stage-5.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/travelConfig.tsx",
+        "symbol": "stage5Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/travel-hospitality/ecosystem/stage-6.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/travelConfig.tsx",
+        "symbol": "stage6Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/Warehouse Management.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/warehouseConfig.tsx",
+        "symbol": "warehouseHeroImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "wmsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/warehouse/ecosystem/stage-1.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/warehouseConfig.tsx",
+        "symbol": "stage1Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/warehouse/ecosystem/stage-2.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/warehouseConfig.tsx",
+        "symbol": "stage2Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/warehouse/ecosystem/stage-3.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/warehouseConfig.tsx",
+        "symbol": "stage3Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/warehouse/ecosystem/stage-4.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/warehouseConfig.tsx",
+        "symbol": "stage4Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/warehouse/ecosystem/stage-5.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/warehouseConfig.tsx",
+        "symbol": "stage5Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/warehouse/ecosystem/stage-6.png": [
+      {
+        "file": "src/views/IndustryTemplate/data/warehouseConfig.tsx",
+        "symbol": "stage6Img",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/01-iot-consulting-services.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "discoveryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/02-iot-software-development.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "iotPageImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "iotAssetImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/03-iot-mobile-application-development.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "mobileAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/04-iot-web-application-development.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "webAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/05-iot-wearable-application-development-services.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "serviceIotImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/06-artificial-intelligence-of-things.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "aiMlImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/07-iot-integration-implementation.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "integrationsImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "routeOptImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/08-iot-product-development.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/09-industrial-iot-services-solutions.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "industrialIotImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/10-iot-application-upgrade-modernization.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "cloudDevopsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/iot-application-development/11-iot-application-management-support.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "itServiceImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/iot-application-development/outcomes/01-real-time-operational-visibility.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/iot-application-development/outcomes/02-predictive-maintenance-asset-health.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/iot-application-development/outcomes/03-intelligent-automation.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/iot-application-development/outcomes/04-secure-device-connectivity.png": [
+      {
+        "file": "src/views/IoTApplicationDevelopment/iotApplicationDevelopmentData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/logistic eco system/Procurement & Inbound.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/components/LogisticsEcosystem.tsx",
+        "symbol": "procurementImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "procurementEcoImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/logistic eco system/Warehouse & Inventory.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/components/LogisticsEcosystem.tsx",
+        "symbol": "warehouseImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "warehouseEcoImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/logistic eco system/Order Processing.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/components/LogisticsEcosystem.tsx",
+        "symbol": "orderImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "orderEcoImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/logistic eco system/Freight & Transportation.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/components/LogisticsEcosystem.tsx",
+        "symbol": "freightImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "freightEcoImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/logistic eco system/Shipment Tracking.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/components/LogisticsEcosystem.tsx",
+        "symbol": "trackingImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "trackingEcoImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/logistic eco system/Last-Mile Delivery.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/components/LogisticsEcosystem.tsx",
+        "symbol": "lastMileImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "lastMileEcoImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/indresties glance section/logistic cost gdp.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/components/LogisticsIndustryStats.tsx",
+        "symbol": "indiaGdpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/indresties glance section/supply chain.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/components/LogisticsIndustryStats.tsx",
+        "symbol": "visibilityImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/indresties glance section/Commercial.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/components/LogisticsIndustryStats.tsx",
+        "symbol": "emptyMilesImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/indresties glance section/opt cost.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/components/LogisticsIndustryStats.tsx",
+        "symbol": "aiCostImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/services/logistics-software-development/logistics-demo-placeholder.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "demoPlaceholder",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/Transportation Management.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "tmsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/Fleet Management Software.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "fleetImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/Supply Chain Management.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "supplyChainImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/Shipment Tracking.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "trackingImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/Freight Management.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "freightImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Logistic.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "logisticsHeroImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/03-on-demand-app-development.png": [
+      {
+        "file": "src/views/LogisticsSoftwareDevelopment/logisticsSoftwareData.ts",
+        "symbol": "dispatchImg",
+        "kind": "static_import"
+      },
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "onDemandAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/managed-it-services/01-managed-infrastructure-and-application-monitoring.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "managedItImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/managed-it-services/02-managed-services-desk.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "discoveryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/managed-it-services/03-multi-cloud-and-hybrid-infrastructure-management-services.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "cloudAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/managed-it-services/04-compute-managed-services.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "cloudDevopsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/managed-it-services/05-non-compute-managed-services.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/managed-it-services/06-application-managed-support-services.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "customSoftwareImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/managed-it-services/07-managed-security-services.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "cyberSecurityImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/managed-it-services/08-database-managed-services.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "integrationsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/managed-it-services/outcomes/01-improved-infrastructure-reliability.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/managed-it-services/outcomes/02-faster-it-incident-resolution.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/managed-it-services/outcomes/03-stronger-cybersecurity-protection.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/managed-it-services/outcomes/04-predictable-it-management-costs.png": [
+      {
+        "file": "src/views/ManagedITServices/managedITServicesData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/02-ios-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "mobileDevImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/04-enterprise-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/05-flutter-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "flutterAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/06-react-native-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "reactNativeAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/07-native-mobile-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "nativeMobileAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/08-cross-platform-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "crossPlatformAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/09-e-commerce-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "ecommerceAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/10-progressive-web-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "webDevImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/11-iot-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "iotImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/12-wearable-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "serviceMobileImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/13-ar-vr-app-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "arVrAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/mobile-app-development/14-app-migration-modernization.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "integrationsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/mobile-app-development/outcomes/01-high-performance-user-experience.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/mobile-app-development/outcomes/02-cross-platform-development.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/mobile-app-development/outcomes/03-seamless-offline-functionality.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/mobile-app-development/outcomes/04-secure-mobile-architecture.png": [
+      {
+        "file": "src/views/MobileAppDevelopment/mobileAppDevelopmentData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/retail/ecosystem/Omnichannel Storefront.png": [
+      {
+        "file": "src/views/RetailEcommerce/retailEcommerceData.ts",
+        "symbol": "storefrontImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/retail/ecosystem/AI Smart Catalog Search.png": [
+      {
+        "file": "src/views/RetailEcommerce/retailEcommerceData.ts",
+        "symbol": "catalogSearchImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/retail/ecosystem/Frictionless Checkout & Payments.png": [
+      {
+        "file": "src/views/RetailEcommerce/retailEcommerceData.ts",
+        "symbol": "checkoutImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/retail/ecosystem/Multi-Hub Inventory Fulfillment.png": [
+      {
+        "file": "src/views/RetailEcommerce/retailEcommerceData.ts",
+        "symbol": "fulfillmentImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/retail/ecosystem/Last-Mile Delivery & Dispatch.png": [
+      {
+        "file": "src/views/RetailEcommerce/retailEcommerceData.ts",
+        "symbol": "lastMileImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/industries/logistics/ecosystem_cart.png": [
+      {
+        "file": "src/views/RetailEcommerce/retailEcommerceData.ts",
+        "symbol": "cartImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/salesforce-development/01-salesforce-consulting.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "discoveryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/salesforce-development/02-salesforce-customization.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "customWebImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/salesforce-development/03-salesforce-integration.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "integrationsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/salesforce-development/04-salesforce-implementation.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/salesforce-development/05-salesforce-support.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "itServiceImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/salesforce-development/06-salesforce-app-development.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "customSoftwareImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/salesforce-development/07-force-com-development.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "cloudDevopsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/salesforce-development/outcomes/01-faster-sales-processes.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/salesforce-development/outcomes/02-a-unified-customer-view.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/salesforce-development/outcomes/03-connected-enterprise-systems.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/salesforce-development/outcomes/04-better-data-control-security.png": [
+      {
+        "file": "src/views/SalesforceDevelopment/salesforceDevelopmentData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/02-web-portal-development.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "webPortalImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/03-progressive-web-applications.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "mobileAppImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/04-enterprise-web-development.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "enterpriseImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/05-frontend-development.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "frontendDevImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/06-backend-development.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "cloudDevopsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/08-website-development.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "webDevImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/09-cms-development.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "discoveryImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/10-e-commerce-platform-development.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "customSoftwareImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/11-api-development-and-integration.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "integrationsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps/web-development/12-website-maintenance-and-support.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "webMaintenanceImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/web-development/outcomes/01-high-performance-web-applications.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "automateImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/web-development/outcomes/03-enterprise-grade-security.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "smarterDecisionsImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/web-development/outcomes/02-seamless-user-experiences.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "seamlessExpImg",
+        "kind": "static_import"
+      }
+    ],
+    "src/assets/Webkorps 3/web-development/outcomes/04-scalable-web-architecture.png": [
+      {
+        "file": "src/views/WebDevelopment/webDevelopmentData.ts",
+        "symbol": "scaleLimitsImg",
+        "kind": "static_import"
+      }
+    ]
+  }
+}

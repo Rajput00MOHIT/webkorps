@@ -1,0 +1,20 @@
+{
+  "sourceSha": "e975b6ecb9e9d135a00b0582b5a5fb2ac80df241",
+  "reconciledAt": "2026-12-29T11:51:07.753Z",
+  "totals": {
+    "expectedEntries": 37,
+    "matchedEntries": 37,
+    "missingEntries": 0,
+    "checksumMismatches": 0,
+    "expectedAssets": 542,
+    "matchedAssets": 542,
+    "missingAssets": 0,
+    "expectedRedirects": 47,
+    "matchedRedirects": 47,
+    "missingRedirects": 0
+  },
+  "missingEntries": [],
+  "checksumMismatches": [],
+  "missingAssets": [],
+  "missingRedirects": []
+}

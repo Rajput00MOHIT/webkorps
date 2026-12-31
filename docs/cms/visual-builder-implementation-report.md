@@ -1,0 +1,30 @@
+# Webkorps CMS — Visual Website Builder Implementation Report
+
+## 1. Summary
+
+Implemented a unified **WordPress + Figma-style Visual Website Builder** powered by one shared `VisualDocument` (`VisualNode` tree) engine across **Pages**, **Case Studies**, **Blogs / Insights**, and **Careers / Jobs**, connected directly to the PostgreSQL backend (`backend/`) and public Next.js frontend (`frontend/`).
+
+## 2. Architecture & Files Created / Updated
+
+### Backend (`backend/src/`)
+- [pages.ts](file:///Users/webkorps/Desktop/Webkorps%20website/backend/src/pages.ts): Added `sanitizeVisualDocument`, `sanitizeVisualNode`, Pages CRUD (`listAdminPages`, `getAdminPageDetail`, `createAdminPage`, `saveAdminPageDraft`, `publishAdminPage`, `deleteAdminPage`, `getPublicPageBySlug`), shared `saveVisualDocumentForEntry`, `restoreRevisionToDraft`, `listVisualBuilderPresets`, and `saveVisualBuilderPreset`.
+- [server.ts](file:///Users/webkorps/Desktop/Webkorps%20website/backend/src/server.ts): Mounted `/api/v1/public/pages/:slug`, `/api/v1/admin/pages*`, `/api/v1/admin/visual-builder/presets`, `/api/v1/admin/visual-builder/:kind/:id/draft`, and `/api/v1/admin/visual-builder/:id/restore/:revId`.
+- [blogs.ts](file:///Users/webkorps/Desktop/Webkorps%20website/backend/src/blogs.ts), [caseStudies.ts](file:///Users/webkorps/Desktop/Webkorps%20website/backend/src/caseStudies.ts), [careers.ts](file:///Users/webkorps/Desktop/Webkorps%20website/backend/src/careers.ts): Exposed `visualDocument` in admin detail and public slug DTOs.
+
+### Shared Visual Builder Engine (`frontend/src/cms/builder/`)
+- [types.ts](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/cms/builder/types.ts): `VisualNode`, `VisualStyleProps`, `ResponsiveStyles`, `VisualDocument`, `COMPONENT_CATALOG`, `BUTTON_PRESETS`, `CARD_PRESETS`, `APPROVED_FONTS`, `APPROVED_COLOR_TOKENS`, `SHADOW_PRESETS`, and `createVisualNode`.
+- [migrate.ts](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/cms/builder/migrate.ts): Immutable tree operations (`findNodeById`, `updateNodeById`, `removeNodeById`, `duplicateNodeById`, `insertNodeRelative`, `moveNodeRelative`, `getNodePath`) and non-destructive converters (`caseStudyToVisualDocument`, `blogToVisualDocument`, `jobToVisualDocument`, `createBlankVisualDocument`).
+- [VisualDocumentRenderer.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/cms/builder/VisualDocumentRenderer.tsx) & [VisualDocumentRenderer.css](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/cms/builder/VisualDocumentRenderer.css): Shared canvas + preview + public renderer with scoped `@media (max-width: 1024px)` and `@media (max-width: 640px)` responsive CSS rules, interactive `accordion` & `tabs`, image crop/focal-point transforms, and `domain_section` preservation bridge.
+- [VisualBuilderWorkspace.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/cms/builder/VisualBuilderWorkspace.tsx) & [VisualBuilderWorkspace.css](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/cms/builder/VisualBuilderWorkspace.css): 4-area studio (Top Toolbar with Undo/Redo, Viewport Switcher, Zoom/Pan, Compare Live, Revisions, Save Draft, Publish; Left Sidebar with Layers tree & searchable Components/Presets library; Center Zoomable Canvas with inline text editing, drag-and-drop move/reorder, visual corner/edge resize handles, floating contextual toolbar, and non-destructive Image Crop & Focal Point modal; Right Sidebar with Content, Design, Responsive, and Settings & SEO tabs).
+- [VisualBuilderEntityBridge.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/cms/builder/VisualBuilderEntityBridge.tsx): Connects Case Studies, Blogs, and Jobs to `VisualBuilderWorkspace` while keeping a one-click toggle to the Classic Metadata Form.
+
+### Admin & Public Routes (`frontend/src/app/`)
+- [AdminShell.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/admin/AdminShell.tsx) & [adminClient.ts](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/lib/backend/adminClient.ts): Added **Pages** navigation item and page backend fetchers.
+- Pages routes: [admin/pages/page.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/admin/pages/page.tsx), [PagesDashboard.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/admin/pages/PagesDashboard.tsx), [admin/pages/[id]/page.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/admin/pages/%5Bid%5D/page.tsx), [admin/pages/[id]/preview/page.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/admin/pages/%5Bid%5D/preview/page.tsx), and public [p/[slug]/page.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/p/%5Bslug%5D/page.tsx).
+- Connected [admin/case-studies/[id]/page.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/admin/case-studies/%5Bid%5D/page.tsx), [admin/blogs/[id]/page.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/admin/blogs/%5Bid%5D/page.tsx), [admin/careers/jobs/[id]/page.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/admin/careers/jobs/%5Bid%5D/page.tsx), and public [case-studies/[slug]/page.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/case-studies/%5Bslug%5D/page.tsx), [insights/[slug]/page.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/insights/%5Bslug%5D/page.tsx), [careers/[slug]/page.tsx](file:///Users/webkorps/Desktop/Webkorps%20website/frontend/src/app/careers/%5Bslug%5D/page.tsx).
+
+## 3. Verification Results
+
+- `npm --workspace=backend run build`: Passed (`tsc --noEmit`, exit code 0).
+- `npm --workspace=frontend run build`: Passed (`next build`, 40/40 static pages + all dynamic routes, exit code 0).
+- `node backend/scripts/test-visual-builder.mjs`: **11/11 checks passed** (RBAC, login + CSRF, page create, XSS 422 rejection, VisualDocument draft save with responsive overrides, revision recording, custom preset save/list, publish, public API, live `/p/[slug]` SSR rendering, Case Studies integration, and cleanup).
